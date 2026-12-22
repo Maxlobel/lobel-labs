@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/projects/apres-boston/",
+      "destination": "https://apresboston.app/",
+      "permanent": true
+    },
+    {
       "source": "/projects/apres-boston/:path*",
       "destination": "https://apresboston.app/",
       "permanent": true
