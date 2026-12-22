@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video value calculator | Max Lobel</title>
+<meta name="description" content="Compare two video buys at the same budget. Find the break even CPM and forecast completed views.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at top right,#102039,transparent 55%),#060a12;color:#f3f7ff;font:16px/1.5 system-ui,sans-serif}
+main{max-width:880px;margin:auto;padding:30px 20px 64px}
+nav,.row,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+a,summary{color:#57d6ff;text-decoration:none}
+a:hover{text-decoration:underline}
+small,nav,p,label,details{color:#afbed1}
+nav,small{font-size:14px}
+h1{font-size:clamp(34px,6vw,54px);letter-spacing:-.05em;line-height:1.06;margin:48px 0 12px}
+p{margin:0 0 24px}
+section,article{border:1px solid #253449;background:#0c1422;border-radius:18px;padding:clamp(16px,3vw,28px)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+label{display:block;font-size:14px}
+input,button{font:inherit;color:inherit;border-radius:9px;border:1px solid #34455d;padding:10px 12px}
+input{width:100%;font-size:18px;background:#070e19;color:white;margin:6px 0 12px;font-variant-numeric:tabular-nums}
+#budget{width:145px;margin:0 0 0 8px}
+button,summary{cursor:pointer}
+button{background:transparent;font-size:14px}
+button:hover,input:focus{border-color:#57d6ff}
+h2{font-size:18px;margin:18px 0 10px}
+.a{color:#52d9ff}.b{color:#b29aff}
+article{margin:16px 0;background:linear-gradient(120deg,#0c1e2d,#101425)}
+strong{font-size:clamp(21px,4vw,30px);letter-spacing:-.035em}
+.track{height:10px;background:#202d40;border-radius:8px;margin:7px 0 16px}
+.track div{height:100%;border-radius:8px;background:currentColor}
+article p{margin:8px 0 22px}
+article p:last-child{margin:0}
+footer button{background:#54d5ff;color:#061322;font-weight:650}
+button:disabled{opacity:.5;cursor:default}
+details{margin-top:24px;font-size:14px}
+details p{margin:12px 0}
+[aria-invalid=true]{border-color:#ff958e}
+@media(max-width:540px){.grid{gap:12px}#budget{display:block;margin:6px 0 0;width:132px}input{padding:9px}h1{margin-top:32px}label{font-size:13px}.row span{font-size:14px}}
+</style>
+<main>
+<nav><a href="/#projects">← Max Lobel</a><span>Media planning</span></nav>
+<h1>Video value calculator</h1>
+<p>Is a higher completion rate worth the extra cost? Compare two buys on the same budget.</p>
+<section aria-label="Buy assumptions">
+<div class="row"><label>Budget (USD) <input id="budget" type="number" min="0.01" max="1000000000" step=".01" inputmode="decimal" value="10000" required></label><button id="reset">Reset example</button></div>
+<div class="grid">
+<div><h2 class="a">Buy A</h2>
+<label>CPM ($)<input id="ca" aria-label="Buy A CPM" type="number" inputmode="decimal" value="12" step=".01" min=".01" max="100000" required></label>
+<label>Completion (%)<input id="ra" aria-label="Buy A completion percent" type="number" inputmode="decimal" value="60" step=".01" min="0" max="100" required></label></div>
+<div><h2 class="b">Buy B</h2>
+<label>CPM ($)<input id="cb" aria-label="Buy B CPM" type="number" inputmode="decimal" value="15" step=".01" min=".01" max="100000" required></label>
+<label>Completion (%)<input id="rb" aria-label="Buy B completion percent" type="number" inputmode="decimal" value="80" step=".01" min="0" max="100" required></label></div>
+</div>
+<small>Use completions divided by impressions. If your report uses video starts, recalculate first.</small>
+</section>
+<article aria-live="polite" aria-atomic="true">
+<strong id="headline"></strong>
+<p id="insight"></p>
+<div id="chart">
+<div class="row"><b class="a">Buy A</b><span id="a"></span></div>
+<div class="track"><div class="a" id="barA"></div></div>
+<div class="row"><b class="b">Buy B</b><span id="b"></span></div>
+<div class="track"><div class="b" id="barB"></div></div>
+<p id="price"></p>
+</div>
+</article>
+<footer><small>Calculations stay in this tab.</small><button id="save">Download CSV ↓</button></footer>
+<details><summary>How the math works</summary>
+<p>CPM is the cost of 1,000 impressions. Divide budget by CPM and multiply by 1,000 to estimate impressions. Multiply by the completion percentage to estimate completed views.</p>
+<p>The break even CPM for B equals A’s CPM times B’s completion rate divided by A’s. Estimates use unrounded inputs. Compare similar audiences, video lengths and formats. A completion alone cannot establish attention or sales impact.</p></details>
+</main>
+<script>
+const el = id => document.getElementById(id)
+const inputs = [...document.querySelectorAll('input')]
+const count = n => Math.round(n).toLocaleString('en-US')
+const usd = n => n > 0 && n < .01 ? 'under $0.01' : n.toLocaleString('en-US',{style:'currency',currency:'USD'})
+let csv
+function render(){
+  inputs.forEach(i => i.setAttribute('aria-invalid', String(!i.validity.valid)))
+  const bad = inputs.find(i => !i.validity.valid)
+  el('save').disabled = el('chart').hidden = Boolean(bad)
+  if(bad){
+    el('headline').textContent = 'Check ' + (bad.getAttribute('aria-label') || 'budget')
+    el('insight').textContent = 'Enter a value from ' + bad.min + ' to ' + bad.max + ' with up to two decimal places.'
+    return
+  }
+  const [budget,ca,ra,cb,rb] = inputs.map(i => i.valueAsNumber)
+  const views = [budget*1000*ra/100/ca,budget*1000*rb/100/cb]
+  const [a,b] = views
+  const gap = Math.abs(a-b)
+  const winner = a>b ? 'A' : 'B'
+  el('headline').textContent = gap < .5 ? 'Roughly equal completed views' : 'Buy '+winner+' delivers about '+count(gap)+' more completions'
+  el('insight').textContent = 'Estimated completed views at '+usd(budget)+' per buy'
+  csv = ['Buy,Budget USD,CPM USD,Completion percent,Estimated impressions,Estimated completions,USD per 1000 completions']
+  views.forEach((v,i)=>{
+    const key = i ? 'B':'A'
+    const cost = i ? cb:ca
+    el(key.toLowerCase()).textContent = count(v)+(v ? ' · '+usd(budget*1000/v)+' per 1k completions':' · No completions')
+    el('bar'+key).style.width = (v ? 100*v/Math.max(a,b):0)+'%'
+    csv.push([key,budget,cost,i?rb:ra,budget*1000/cost,v,v?budget*1000/v:''].join(','))
+  })
+  el('price').textContent = ra && rb ? 'Buy B breaks even with A at a CPM of about '+usd(ca*rb/ra)+'. Below that price, B delivers more completions.' : 'Both rates must be above zero to calculate a break even price.'
+}
+document.addEventListener('input',render)
+el('reset').onclick = () => { inputs.forEach(i=>i.value=i.defaultValue); render() }
+el('save').onclick = () => {
+  const a = document.createElement('a')
+  a.href = URL.createObjectURL(new Blob([csv.join('\r\n')],{type:'text/csv'}))
+  a.download = 'video-value.csv'
+  a.click()
+  setTimeout(()=>URL.revokeObjectURL(a.href),10000)
+}
+render()
+</script>
+</html>

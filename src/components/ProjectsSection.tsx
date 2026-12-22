@@ -86,6 +86,21 @@ export default function ProjectsSection() {
             );
           })}
         </div>
+        <article className="project-card mt-6 flex flex-col gap-5 rounded-2xl p-6 sm:p-8 md:flex-row md:items-center md:justify-between lg:mt-8">
+          <div>
+            <p className="eyebrow">Free tool · Media planning</p>
+            <h3 className="mt-3 text-2xl font-semibold">Video value calculator</h3>
+            <p className="mt-2 text-muted-foreground">
+              Compare two video buys and see how much more you can pay for a higher completion rate.
+            </p>
+          </div>
+          <Button asChild variant="outline" className="shrink-0 border-primary/30">
+            <a href="/video-value.html">
+              Open calculator
+              <ArrowUpRight className="ml-2 h-4 w-4" aria-hidden="true" />
+            </a>
+          </Button>
+        </article>
         <div className="mt-10 text-center">
           <Button asChild variant="outline" className="border-primary/30">
             <a href={site.github} target="_blank" rel="noopener noreferrer">
