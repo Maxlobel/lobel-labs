@@ -86,12 +86,32 @@ export default function ProjectsSection() {
             );
           })}
         </div>
+        <div className="mt-10 text-center">
+          <Button asChild variant="outline" className="border-primary/30">
+            <a href={site.github} target="_blank" rel="noopener noreferrer">
+              <Github className="mr-2 h-4 w-4" aria-hidden="true" />
+              View public projects on GitHub
+            </a>
+          </Button>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export function FreeToolsSection() {
+  return (
+    <section id="tools" aria-labelledby="free-tools-heading" className="scroll-mt-16">
+      <div className="section-shell">
+        <h2 id="free-tools-heading" className="section-title text-center">
+          Free <span className="text-gradient-primary">Tools</span>
+        </h2>
         <article className="project-card mt-6 flex flex-col gap-5 rounded-2xl p-6 sm:p-8 md:flex-row md:items-center md:justify-between lg:mt-8">
           <div>
-            <p className="eyebrow">Free tool · Media planning</p>
+            <p className="eyebrow">Media planning</p>
             <h3 className="mt-3 text-2xl font-semibold">Video value calculator</h3>
             <p className="mt-2 text-muted-foreground">
-              Compare two video buys and see how much more you can pay for a higher completion rate.
+              Compare two video buys, find the break even CPM and download the estimates as a CSV.
             </p>
           </div>
           <Button asChild variant="outline" className="shrink-0 border-primary/30">
@@ -101,14 +121,6 @@ export default function ProjectsSection() {
             </a>
           </Button>
         </article>
-        <div className="mt-10 text-center">
-          <Button asChild variant="outline" className="border-primary/30">
-            <a href={site.github} target="_blank" rel="noopener noreferrer">
-              <Github className="mr-2 h-4 w-4" aria-hidden="true" />
-              View public projects on GitHub
-            </a>
-          </Button>
-        </div>
       </div>
     </section>
   );

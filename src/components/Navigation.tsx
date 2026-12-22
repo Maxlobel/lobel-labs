@@ -22,6 +22,7 @@ export default function Navigation() {
   const links = [
     { label: "About", href: "/#about" },
     { label: "Projects", href: "/#projects" },
+    { label: "Free tools", href: "/#tools" },
     { label: "Services", href: "/#services" },
     { label: "Private lab", href: "/lab" },
   ];
@@ -74,7 +75,7 @@ export default function Navigation() {
           >
             Max Lobel
           </a>
-          <div className="hidden items-center gap-7 md:flex">
+          <div className="hidden items-center gap-4 md:flex lg:gap-7">
             {links.map((l) => (
               <a
                 key={l.href}

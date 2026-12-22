@@ -33,7 +33,7 @@ export const projects: Project[] = [
     current:
       "A working beta with sign in and community features. Testing and refinement are ongoing.",
     tools: ["React", "TypeScript", "Supabase"],
-    href: "/projects/apres-boston/",
+    href: "https://apresboston.app/",
   },
   {
     slug: "casting-support",
