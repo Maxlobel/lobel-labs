@@ -38,10 +38,6 @@ export const funFacts = [
     text: "Before Digitas, my career included software development, business analytics, and pharmacy reimbursement analytics.",
   },
   {
-    id: "support",
-    text: "Some of my most practical client work has been fixing WordPress and email problems for casting businesses.",
-  },
-  {
     id: "teaching",
     text: "I enjoy showing people how to use AI and technology, as well as building with it.",
   },

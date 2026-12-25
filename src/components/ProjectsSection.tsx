@@ -2,7 +2,6 @@ import {
   ArrowUpRight,
   Fish,
   Mountain,
-  Database,
   Code2,
   Clock3,
   Github,
@@ -10,7 +9,7 @@ import {
 import { projects } from "@/data/projects";
 import { site } from "@/lib/site";
 import { Button } from "@/components/ui/button";
-const icons = [Mountain, Fish, Database, Code2, Clock3];
+const icons = [Mountain, Fish, Code2, Clock3];
 export default function ProjectsSection() {
   return (
     <section
@@ -23,8 +22,7 @@ export default function ProjectsSection() {
             Featured <span className="text-gradient-primary">Projects</span>
           </h2>
           <p className="section-intro mx-auto">
-            A mix of things I've built for work, for clients, and just because I
-            wanted to see what was possible.
+            A mix of personal projects and collaborations, built to see what was possible.
           </p>
         </div>
         <div className="grid gap-6 md:grid-cols-2 lg:gap-8">

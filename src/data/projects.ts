@@ -52,21 +52,6 @@ export const projects: Project[] = [
     href: "/projects/the-cure-club",
   },
   {
-    slug: "casting-support",
-    title: "Casting business technical support",
-    category: "Client work · Websites & operations",
-    status: "Complete",
-    summary:
-      "Website, WordPress, and email support for Boston Casting and TriState Casting.",
-    problem:
-      "Website errors, account issues, and outdated content can interrupt a team's everyday work.",
-    contribution:
-      "Handled website and reCAPTCHA fixes, email setup and forwarding, content updates, and WordPress troubleshooting involving Elementor and hosting configuration.",
-    current:
-      "Completed support engagements. The work focused on specific technical issues and requested updates.",
-    tools: ["WordPress", "Elementor", "Email configuration"],
-  },
-  {
     slug: "rolevista",
     title: "RoleVista",
     category: "Personal project · Career exploration",
