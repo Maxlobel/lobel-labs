@@ -13,6 +13,10 @@
   ],
   "rewrites": [
     {
+      "source": "/projects/the-cure-club",
+      "destination": "/projects/the-cure-club/index.html"
+    },
+    {
       "source": "/projects/clockmeister",
       "destination": "/projects/clockmeister/index.html"
     },
@@ -21,7 +25,7 @@
       "destination": "/projects/clockmeister/index.html"
     },
     {
-      "source": "/((?!api/|assets/|projects/apres-boston/|projects/clockmeister/).*)",
+      "source": "/((?!api/|assets/|projects/the-cure-club/|projects/apres-boston/|projects/clockmeister/).*)",
       "destination": "/index.html"
     }
   ],

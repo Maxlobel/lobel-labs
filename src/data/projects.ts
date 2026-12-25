@@ -36,6 +36,22 @@ export const projects: Project[] = [
     href: "https://apresboston.app/",
   },
   {
+    slug: "the-cure-club",
+    title: "The Cure Club",
+    category: "Personal project · Brand design",
+    status: "In progress",
+    summary:
+      "A Boston cured salmon storefront concept. Explore a four flavor tasting flight and a home curing kit.",
+    problem:
+      "How do you help someone choose a salmon cure they’ve never tasted?",
+    contribution:
+      "Designed the brand and built a storefront with tasting notes, serving ideas and an interactive shopping bag.",
+    current:
+      "A working storefront demo with sample pricing. Orders and payments are disabled.",
+    tools: ["HTML", "CSS", "JavaScript"],
+    href: "/projects/the-cure-club",
+  },
+  {
     slug: "casting-support",
     title: "Casting business technical support",
     category: "Client work · Websites & operations",

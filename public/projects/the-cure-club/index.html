@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Cure Club | Storefront Concept by Max Lobel</title>
+<meta name="description" content="Explore four flavors of cured salmon in a Boston tasting flight, or discover our home curing kit.">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#112d50;--cream:#fff9eb;--pink:#ffb59b;--blue:#bedcf1}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.5 Arial,sans-serif}
+a,button{color:inherit;text-decoration:none;font:inherit;cursor:pointer}
+button{border:none;padding:0;background:none}
+header,nav,.brand,.bag,.row,footer{display:flex;align-items:center;justify-content:space-between;gap:16px}
+header{padding:19px 5%;border-bottom:1.5px solid;font-weight:bold;font-size:15px}
+.brand,h1,h2,h3{font-family:Georgia,'Times New Roman',serif;line-height:1;letter-spacing:-.055em;margin:0}
+.brand{font-size:clamp(26px,2.5vw,46px);gap:10px;font-weight:bold}
+.brand svg{width:2em;height:1.2em}
+nav{gap:3vw}
+nav a:hover,footer a:hover{text-decoration:underline;text-underline-offset:5px}
+.bag{gap:8px;border:1.5px solid;padding:9px 20px;border-radius:40px}
+.bag:hover,.btn{background:var(--ink);color:var(--cream)}
+.split{display:grid;grid-template-columns:48% 52%;background:var(--pink);border-bottom:1.5px solid}
+.copy{padding:6vw;align-self:center}
+.label{font:bold 13px/1.4 Arial;letter-spacing:.14em;text-transform:uppercase}
+h1{font-size:clamp(68px,8.35vw,170px);line-height:.91;margin:26px 0}
+em{font-weight:normal}
+p{max-width:38ch;margin:22px 0 30px;font-size:clamp(17px,1.32vw,23px)}
+.btn{display:inline-flex;justify-content:center;align-items:center;padding:16px 30px;font-weight:bold;border-radius:60px;font-size:16px}
+.btn:hover{background:#254b76}
+.photo{position:relative;min-height:45vw;border-left:1.5px solid}
+.photo img{position:absolute;width:100%;height:100%;object-fit:cover}
+.seal{position:absolute;bottom:5%;right:5%;width:24%;transform:rotate(12deg);color:var(--cream)}
+section{padding:6vw 5%}
+h2{font-size:clamp(48px,5.7vw,118px)}
+h3{font-size:clamp(28px,2.6vw,52px)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2vw;margin:3vw 0}
+.flavor{background:url(/projects/the-cure-club/flavors.webp) 0 0/200% 200%;aspect-ratio:1.1;border-radius:50% 50% 4px 4px;margin-bottom:20px;border:1.5px solid}
+article p{font-size:16px;margin:12px 0}
+#flight .row{align-items:end}
+#kit{background:var(--blue);grid-template-columns:50% 50%;border-top:1.5px solid}
+#kit .photo{border:0;border-right:1.5px solid;min-height:36vw}
+#kit h2{margin-top:20px}
+#faq{max-width:1000px;margin:auto}
+details{border-bottom:1px solid;padding:20px 0}
+summary{cursor:pointer;font-size:20px;font-weight:bold}
+details p{max-width:62ch;margin-bottom:0}
+footer{background:var(--ink);color:var(--cream);padding:35px 5%;font-size:14px}
+dialog{background:var(--cream);color:inherit;border:none;width:min(450px,100%);height:100dvh;max-height:none;max-width:none;padding:28px;margin:0 0 0 auto}
+dialog::backdrop{background:#08193377}
+dialog .row{border-bottom:1px solid;padding:20px 0}
+dialog p{font-size:16px}
+dialog button:not(.btn){font-size:24px;min-width:35px}
+dialog .btn{width:100%}
+small{display:block;font-size:14px;margin:14px 0}
+@media(max-width:760px){
+header{padding:14px 5%;flex-wrap:wrap;gap:13px}
+nav{order:3;width:100%;justify-content:space-around;font-size:14px}
+.bag{font-size:14px;padding:6px 12px}
+.split,#kit{grid-template-columns:100%}
+.copy,section{padding:40px 6%}
+h1{font-size:18vw;margin:20px 0}
+.photo,#kit .photo{min-height:88vw;border:0;border-top:1px solid}
+#kit .photo{order:2;min-height:68vw}
+.grid{grid-template-columns:1fr 1fr;gap:24px 14px;margin:28px 0}
+#flight .row,footer{flex-direction:column;align-items:start}
+article p{font-size:15px}
+h3{font-size:25px}
+}
+</style></head><body id="top"><div style="background:var(--ink);color:var(--cream);padding:8px 5%;font-size:14px" class="row"><a href="/#projects" style="text-decoration:underline">Max Lobel Projects</a>Storefront demo</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="fish" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5">
+<path d="M4 30Q32 1 82 27L98 15L94 30L98 44L82 33Q34 57 4 30ZM24 18Q36 29 25 41M5 30L18 31M36 16L51 6L60 19M54 42L66 48L67 39M30 32L46 28L38 37Z"/>
+<path d="M34 22Q52 21 79 30M48 32L68 32M40 16L51 11M57 42L63 44M89 29L96 20M88 31L96 40"/>
+<circle cx="18" cy="26" r="1.6" fill="currentColor"/><path d="M34 26h1M40 25h1M47 25h1M52 28h1M59 28h1M44 38h1M51 36h1" stroke-width="3"/></g></defs></svg>
+<header><a class="brand" href="#top"><svg viewBox="0 0 102 56"><use href="#fish"/></svg>The Cure Club</a>
+<nav><a href="#flight">The Flight</a><a href="#kit">Curing Kit</a><a href="#faq">FAQ</a></nav>
+<button class="bag" onclick="openBag()"><svg width="18" height="20" viewBox="0 0 20 22" stroke="currentColor" stroke-width="1.7" fill="none"><path d="M3 7H17L19 21H1ZM6 10V5a4 4 0 0 1 8 0V10"/></svg><span id="count">Bag (0)</span></button></header>
+<main>
+<div class="split"><div class="copy"><div class="label">Boston, Massachusetts</div>
+<h1>Salmon,<br><em>four ways.</em></h1>
+<p>From fresh dill to ruby beet, our cured salmon tasting flight brings four flavors to your brunch table.</p>
+<a class="btn" href="#flight">Explore the flight</a></div>
+<div class="photo"><img src="/projects/the-cure-club/flight.webp" alt="A platter of sliced cured salmon with lemon, dill and capers">
+<svg class="seal" viewBox="0 0 160 160" aria-label="The Cure Club Boston, MA"><defs><path id="ring" d="M20 80a60 60 0 1 1 120 0a60 60 0 1 1 -120 0"/></defs>
+<circle cx="80" cy="80" r="79" fill="var(--ink)"/><circle cx="80" cy="80" r="74" stroke="currentColor" fill="none"/><text fill="currentColor" font-size="14" font-weight="bold" letter-spacing="2.5" text-anchor="middle"><textPath href="#ring" startOffset="25%">THE CURE CLUB</textPath><textPath href="#ring" startOffset="75%">BOSTON, MA</textPath></text><use href="#fish" transform="translate(29 52)"/><text x="11" y="86" fill="currentColor">✦</text><text x="135" y="86" fill="currentColor">✦</text></svg></div></div>
+<section id="flight"><div class="row"><h2>The tasting flight</h2><span class="label">Four cures &nbsp; / &nbsp; $55</span></div>
+<div class="grid">
+<article><div class="flavor"></div><h3>Classic Dill</h3><p>Fresh and herbal. Try it on rye with a dab of mustard.</p></article>
+<article><div class="flavor" style="background-position:100% 0"></div><h3>Ruby Beet</h3><p>Earthy and a little sweet. Add a spoonful of horseradish cream.</p></article>
+<article><div class="flavor" style="background-position:0 100%"></div><h3>Citrus</h3><p>Bright lemon and orange zest. Pair with cucumber and labneh.</p></article>
+<article><div class="flavor" style="background-position:100% 100%"></div><h3>Maple Pepper</h3><p>Maple sweetness with a black pepper finish. Serve with warm biscuits.</p></article></div>
+<button class="btn" onclick="change(0,1)">Add flight to bag · $55</button><small>Concept pricing. Preview only.</small></section>
+<div id="kit" class="split"><div class="photo"><img loading="lazy" src="/projects/the-cure-club/kit.webp" alt="The Cure Club box and four colorful seasoning packets"></div><div class="copy"><div class="label">The home curing kit</div><h2>Try your<br><em>own cure.</em></h2><p>Bring your own salmon. The kit pairs our four seasoning blends with curing bags, a digital scale and a printed guide.</p><button class="btn" onclick="change(1,1)">Add kit to bag · $49</button></div></div>
+<section id="faq"><h2>Good to know</h2>
+<details><summary>When can I order?</summary><p>This is a concept for a Boston salmon brand. Prices are estimates and the bag lets you save a selection on this device. Orders and payments are closed.</p></details>
+<details><summary>Can I choose my four flavors?</summary><p>The first flight comes as a set of Classic Dill, Ruby Beet, Citrus and Maple Pepper so you can taste them side by side.</p></details>
+<details><summary>Does the kit include salmon?</summary><p>No. The kit includes seasonings and equipment. Choose the flight if you want sliced salmon for the table.</p></details>
+<details><summary>Where can I find ingredient and allergen details?</summary><p>The flight contains fish. Full ingredients and allergen information for both products are unavailable for this concept.</p></details></section>
+</main><footer><a href="#top" class="brand">The Cure Club</a>Boston, Massachusetts<a href="#top">Back to top</a></footer>
+<dialog id="drawer" aria-labelledby="heading"><div class="row"><h3 id="heading">Your bag</h3><button aria-label="Close bag" onclick="drawer.close()">×</button></div><div id="items" aria-live="polite"></div><p>Preview only. Orders are disabled. You can download your selection for later.</p><button id="save" class="btn">Save my selection</button></dialog>
+<script>
+const names=['Tasting flight','Home curing kit'],prices=[55,49];let qty=[0,0];
+try{const a=JSON.parse(localStorage.cureBag);if(a.length===2&&a.every(n=>Number.isInteger(n)&&n>=0&&n<=99))qty=a}catch{}
+function render(){
+ count.textContent='Bag ('+(qty[0]+qty[1])+')';
+ const total=qty[0]*55+qty[1]*49;
+ items.innerHTML=total?names.map((name,i)=>qty[i]?'<div class="row"><div><b>'+name+'</b><br><button aria-label="Remove one '+name+'" onclick="change('+i+',-1)">−</button> '+qty[i]+' <button aria-label="Add one '+name+'" onclick="change('+i+',1)" '+(qty[i]>=99?'disabled':'')+'>+</button></div>$'+prices[i]*qty[i]+'</div>':'').join('')+'<div class="row"><b>Estimated subtotal</b>$'+total+'</div>':'<p>Your bag is empty.</p><a class="btn" href="#flight" onclick="drawer.close()">Explore the flight</a>';
+ save.hidden=!total;save.style.display=total?'flex':'none';save.previousElementSibling.hidden=!total
+}
+function openBag(){if(!drawer.open)drawer.showModal()}
+function change(i,n){qty[i]=Math.max(0,Math.min(99,qty[i]+n));try{localStorage.cureBag=JSON.stringify(qty)}catch{}render();openBag()}
+save.onclick=()=>{const a=document.createElement('a');a.href='data:text/plain;charset=utf-8,'+encodeURIComponent('The Cure Club | Preview only\n'+names.map((name,i)=>qty[i]?qty[i]+' × '+name+' $'+qty[i]*prices[i]:'').join('\n')+'\nEstimated subtotal $'+(qty[0]*55+qty[1]*49));a.download='CureClub.txt';a.click()};render()
+</script></body></html>

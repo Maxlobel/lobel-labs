@@ -1,5 +1,6 @@
 import {
   ArrowUpRight,
+  Fish,
   Mountain,
   Database,
   Code2,
@@ -9,7 +10,7 @@ import {
 import { projects } from "@/data/projects";
 import { site } from "@/lib/site";
 import { Button } from "@/components/ui/button";
-const icons = [Mountain, Database, Code2, Clock3];
+const icons = [Mountain, Fish, Database, Code2, Clock3];
 export default function ProjectsSection() {
   return (
     <section
@@ -32,7 +33,7 @@ export default function ProjectsSection() {
             return (
               <article
                 key={p.slug}
-                className="project-card group flex flex-col rounded-2xl p-6 sm:p-8"
+                className="project-card group flex flex-col rounded-2xl p-6 sm:p-8 last:odd:md:col-span-2"
               >
                 <div className="flex items-start justify-between gap-4">
                   <div
@@ -74,7 +75,9 @@ export default function ProjectsSection() {
                         ? "Open Après Boston"
                         : p.slug === "clockmiester"
                           ? "Open ClockMiester studio"
-                          : "Explore the project"}
+                          : p.slug === "the-cure-club"
+                            ? "View storefront demo"
+                            : "Explore the project"}
                       <ArrowUpRight
                         className="ml-2 h-4 w-4"
                         aria-hidden="true"
