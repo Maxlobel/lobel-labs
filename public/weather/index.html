@@ -18,6 +18,10 @@
 <table><thead><tr><th>Model</th><th>Avg. error</th><th>Bias</th><th>Within 2°F</th></tr></thead><tbody id="ranking"></tbody></table><p class="sub" id="note"></p></section>
 <section class="card"><h2>Forecast vs. observed</h2><div class="legend"><span>Observed</span><span id="selected"></span></div><div id="plot"></div><p class="sub" id="miss"></p></section></div>
 <details><summary>Inspect daily forecasts</summary><div class="scroll"><table><thead><tr><th>Date · UTC</th><th>Observed</th><th>GFS</th><th>IFS</th><th>ICON</th><th>Blend</th></tr></thead><tbody id="daily"></tbody></table></div><a class="download" id="csv">Download CSV ↓</a></details></section>
+<details id="archive"><summary>National Weather Service archive</summary>
+<p>These forecasts were saved before the weather happened. Capture times vary, so we score them separately from fixed lead times. Choose a UTC collection date to inspect the original record for this airport.</p>
+<p><label>Collection date <input type="date" id="capture" min="2026-12-28" style="font:inherit;color:inherit;padding:6px;border:1px solid #ccd6db;border-radius:6px"></label></p>
+<div id="record" aria-live="polite"></div></details>
 <details id="method"><summary>How scoring works</summary>
 <p>One reading per day, in °F. We match each forecast for 18:00 UTC (1 pm EST or 2 pm EDT) to the closest routine airport report within ten minutes. This tests afternoon temperature only. Snow, rain and daily highs are separate questions.</p>
 <p>We compare NOAA GFS, ECMWF IFS at 0.25° and DWD ICON Global using the same lead time from the <a href="https://open-meteo.com/en/docs/previous-runs-api">Open Meteo archive</a> and observations from the <a href="https://mesonet.agron.iastate.edu/request/download.phtml">Iowa Environmental Mesonet</a>. We use the latest 30 complete comparisons from a 46 day window. Missing readings are skipped. At least 10 scored days are required. These are descriptive rankings. Small differences may be chance.</p>
@@ -80,18 +84,54 @@ function render(){
 }
 async function refresh(){
  const code=$('station').value,n=++seq;
- data=snapshots[code];archived=true;render();
+ data=snapshots[code];archived=true;render();readArchive();
  try{
   const res=await fetch('/api/forecast-audit?station='+code);
   if(!res.ok)return;
   const d=await res.json();
   if(n!==seq||d.code!==code||d.asOf<data.asOf||d.rows.at(-1)[0]<data.rows.at(-1)[0]||[1,2,3].some(l=>score(d.rows,l).recent.length<10))return;
-  data=d;archived=false;render();
+  data=d;archived=false;render();showRecord();
  }catch{/* Keep the dated snapshot visible. */}
 }
 $('station').onchange=refresh;
 $('ranking').onclick=e=>{if(e.target.dataset.index!==undefined){selected=+e.target.dataset.index;render();$('ranking').querySelector('[aria-pressed=true]').focus({preventScroll:true})}};
 Array.from($('leads').children).forEach((b,i)=>b.onclick=()=>{lead=i+1;for(const el of $('leads').children)el.setAttribute('aria-pressed',el===b);render()});
 if(location.hash==='#method')$('method').open=true;
+let record,request=0;
+const today=new Date().toISOString().slice(0,10);
+$('capture').max=today<'2026-12-28'?'2026-12-28':today;
+$('capture').value=$('capture').max;
+$('capture').onchange=()=>readArchive(false);
+async function readArchive(fallback=true){
+ const id=++request,day=$('capture').value;
+ record=null;
+ $('record').textContent='Checking saved forecasts…';
+ try{
+  if(!day||day<$('capture').min||day>$('capture').max)throw Error();
+  const path='/weather/archive/'+data.code+'-'+day+'.json';
+  const r=await fetch(path);
+  if(!r.ok)throw Error();
+  const obj=await r.json();
+  if(id!==request||obj.station!==data.code)return;
+  record={...obj,path};showRecord();
+ }catch{
+  if(id!==request)return;
+  if(fallback&&day>$('capture').min){
+   $('capture').value=new Date(Date.parse(day)-86400000).toISOString().slice(0,10);
+   return readArchive(false);
+  }
+  $('record').textContent='No snapshot available for this date. Try another collection day.';
+ }
+}
+function showRecord(){
+ if(!record||record.station!==data.code)return;
+ const results=record.forecasts.map(f=>{
+  const day=f.valid.slice(0,10),matched=data.rows.find(r=>r[0].startsWith(day));
+  const lead=(Date.parse(f.valid)-Date.parse(record.captured))/3600000;
+  const status=Date.parse(f.valid)>Date.now()?'Pending':'Unavailable';
+  return '<tr><td>'+day+'</td><td>'+lead.toFixed(1)+' h</td><td>'+f.temperatureF+'°</td><td>'+(matched?matched[1]+'°':status)+'</td><td>'+(matched?Math.abs(matched[1]-f.temperatureF).toFixed(1)+'°':'')+'</td></tr>';
+ });
+ $('record').innerHTML='<p>'+data.code+' · Captured '+record.captured.slice(0,16).replace('T',' ')+' UTC · <a href="'+record.path+'">Original snapshot</a></p><div class="scroll"><table><thead><tr><th>18 UTC</th><th>Lead</th><th>NWS</th><th>Observed</th><th>Abs. error</th></tr></thead><tbody>'+results.join('')+'</tbody></table></div><p class="sub">Observations are available only in the rolling station window. Lead time starts at capture.</p>';
+}
 refresh();
 </script></body></html>
