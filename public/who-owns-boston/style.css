@@ -127,3 +127,17 @@ article{margin-top:24px}article h2{margin:24px 0 10px}article p{margin:12px 0}ar
 .section-heading p,.fine,.deal small{font-size:13px}
 #context a{margin-left:6px}
 @media(max-width:420px){.search input::placeholder{font-size:13px}.search{padding:0 9px;gap:6px}}
+.sector{background:white;border:1px solid var(--line);border-radius:13px;margin:9px 0;overflow:hidden}
+.sector>summary{display:flex;align-items:center;gap:16px;padding:16px;font-size:17px;font-weight:620;letter-spacing:-.025em}
+.sector>summary span{margin-left:auto;font-size:13px;color:#54685d;font-weight:500}
+.sector>summary .chevron{margin:0 4px 4px 0}
+.sector[open]>summary{background:#e7f1e9;color:#144e3c}
+.sector[open]>summary .chevron{transform:rotate(225deg);margin-top:6px}
+.roleTitle,.untraced>summary{margin:0;padding:13px 16px 6px;font-size:12px;color:#466353;letter-spacing:.045em;text-transform:uppercase;border-top:1px solid var(--line)}
+.untraced>summary{padding:18px 16px;font-weight:650}
+.untraced>summary:after{content:'+';float:right}
+.untraced[open]>summary:after{content:'−'}
+.sector .owner>summary{padding:12px 16px 16px}
+.sector .owner h2{font-size:18px}
+.toolbar{padding:14px 2px 4px}
+.search{margin-top:18px}
