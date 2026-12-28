@@ -97,7 +97,131 @@
    -71.528
   ]
  ],
- "bases": {},
+ "bases": {
+  "Jay Peak": {
+   "date": "2026-12-27",
+   "link": "https://www.skicentral.com/vermont-skireport.html",
+   "low": 12,
+   "high": 36,
+   "pct": 10,
+   "checked": "2026-12-28T05:37:24.546201+00:00"
+  },
+  "Stowe": {
+   "date": "2026-12-27",
+   "link": "https://www.skicentral.com/vermont-skireport.html",
+   "low": 8,
+   "high": 20,
+   "pct": 18
+  },
+  "Sugarbush": {
+   "date": "2026-12-27",
+   "link": "https://www.skicentral.com/vermont-skireport.html",
+   "low": 8,
+   "high": 20,
+   "pct": 16,
+   "checked": "2026-12-28T05:37:24.546201+00:00"
+  },
+  "Killington": {
+   "date": "2026-12-27",
+   "link": "https://www.skicentral.com/vermont-skireport.html",
+   "low": 12,
+   "high": 24,
+   "pct": 16,
+   "checked": "2026-12-28T05:37:24.546201+00:00"
+  },
+  "Mount Snow": {
+   "date": "2026-12-27",
+   "link": "https://www.skicentral.com/vermont-skireport.html",
+   "low": 18,
+   "high": 18,
+   "pct": 12,
+   "checked": "2026-12-28T05:37:24.546201+00:00"
+  },
+  "Loon": {
+   "date": "2026-12-27",
+   "link": "https://www.skicentral.com/newhampshire-skireport.html",
+   "low": 12,
+   "high": 24,
+   "pct": 38,
+   "checked": "2026-12-28T05:37:24.546201+00:00"
+  },
+  "Cannon": {
+   "date": "2026-12-27",
+   "link": "https://www.skicentral.com/newhampshire-skireport.html",
+   "low": 5,
+   "high": 16,
+   "pct": 13,
+   "checked": "2026-12-28T05:37:24.546201+00:00"
+  },
+  "Wildcat": {
+   "date": "2026-12-27",
+   "link": "https://www.skicentral.com/newhampshire-skireport.html",
+   "low": 12,
+   "high": 12,
+   "pct": 13,
+   "checked": "2026-12-28T05:37:24.546201+00:00"
+  },
+  "Bretton Woods": {
+   "date": "2026-12-27",
+   "link": "https://www.skicentral.com/newhampshire-skireport.html",
+   "low": 6,
+   "high": 18,
+   "pct": 14,
+   "checked": "2026-12-28T05:37:24.546201+00:00"
+  },
+  "Sunday River": {
+   "date": "2026-12-27",
+   "link": "https://www.skicentral.com/maine-skireport.html",
+   "low": 20,
+   "high": 20,
+   "pct": 28,
+   "checked": "2026-12-28T05:37:24.546201+00:00"
+  },
+  "Sugarloaf": {
+   "date": "2026-12-27",
+   "link": "https://www.skicentral.com/maine-skireport.html",
+   "low": 16,
+   "high": 32,
+   "pct": 13,
+   "checked": "2026-12-28T05:37:24.546201+00:00"
+  },
+  "Saddleback": {
+   "date": "2026-12-27",
+   "link": "https://www.skicentral.com/maine-skireport.html",
+   "low": 8,
+   "high": 28,
+   "pct": 14,
+   "checked": "2026-12-28T05:37:24.546201+00:00"
+  },
+  "Wachusett": {
+   "date": "2026-12-27",
+   "link": "https://www.skicentral.com/massachusetts-skireport.html",
+   "low": 3,
+   "high": 5,
+   "pct": 11,
+   "checked": "2026-12-28T05:37:24.546201+00:00"
+  },
+  "Jiminy Peak": {
+   "date": "2026-12-27",
+   "link": "https://www.skicentral.com/massachusetts-skireport.html",
+   "low": 6,
+   "high": 18,
+   "pct": 22,
+   "checked": "2026-12-28T05:37:24.546201+00:00"
+  },
+  "Mohawk Mountain": {
+   "date": "2026-12-27",
+   "link": "https://www.skicentral.com/connecticut-skireport.html",
+   "closed": true,
+   "checked": "2026-12-28T05:37:24.546201+00:00"
+  },
+  "Yawgoo Valley": {
+   "date": "2026-12-27",
+   "link": "https://www.skicentral.com/rhodeisland-skireport.html",
+   "closed": true,
+   "checked": "2026-12-28T05:37:24.546201+00:00"
+  }
+ },
  "drives": {
   "Jay Peak": [
    285,
@@ -165,7 +289,7 @@
   ]
  },
  "routingAttempted": true,
- "updated": "2026-12-28T05:35:31.636994+00:00",
+ "updated": "2026-12-28T05:37:24.546201+00:00",
  "outlook": {
   "2026-12-28": [
    0.0,
