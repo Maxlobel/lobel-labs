@@ -1,0 +1,1091 @@
+[
+ {
+  "start": "2026-12-28",
+  "end": "2026-12-29",
+  "reports": {},
+  "calls": [
+   {
+    "station": "Tim Kelley",
+    "by": "",
+    "type": "Local & ski forecasters",
+    "date": "2026-12-25",
+    "url": "https://jaypeakresort.com/skiing-riding/snow-report-maps/weather-tim-kelley",
+    "notes": [
+     {
+      "sites": [
+       "Jay Peak"
+      ],
+      "amount": "About 12″",
+      "scope": "Jay Peak by Tuesday morning if snow averages half an inch per hour. More possible later."
+     }
+    ]
+   },
+   {
+    "station": "Dave Hayes",
+    "by": "",
+    "type": "Local & ski forecasters",
+    "date": "2026-12-27",
+    "url": "https://westernmassweather.com/weathernut-reports/daves-daily-report-at-853-am-on-december-27-2026/",
+    "notes": [
+     {
+      "sites": [
+       "Mount Snow"
+      ],
+      "amount": "4 to 12″",
+      "scope": "Southern Greens above roughly 1,500 to 2,000 feet. Heavy, wet snow."
+     },
+     {
+      "sites": [
+       "Jiminy Peak"
+      ],
+      "amount": "1 to 4″",
+      "scope": "Northern Berkshire high terrain. Rain could mix in."
+     }
+    ],
+    "time": "08:53"
+   },
+   {
+    "station": "Rob Macedo · WX1BOX",
+    "by": "",
+    "type": "Local & ski forecasters",
+    "date": "2026-12-27",
+    "url": "https://wx1box.org/2026/12/",
+    "notes": [
+     {
+      "sites": [
+       "Wachusett",
+       "Jiminy Peak"
+      ],
+      "amount": "Snow or ice possible",
+      "scope": "North central and northwest Massachusetts. Depends on the storm track."
+     }
+    ]
+   },
+   {
+    "station": "Dave Hayes",
+    "by": "",
+    "type": "Local & ski forecasters",
+    "date": "2026-12-26",
+    "url": "https://westernmassweather.com/weathernut-reports/daves-daily-report-at-907-am-on-december-26-2026/",
+    "notes": [
+     {
+      "sites": [
+       "Mount Snow"
+      ],
+      "amount": "Over 12″ possible",
+      "scope": "Earlier outlook flagged Mount Snow as a possible exception to a 5 to 10 inch regional forecast."
+     },
+     {
+      "sites": [
+       "Jiminy Peak"
+      ],
+      "amount": "2 to 5″",
+      "scope": "Earlier range for the northern Berkshires."
+     }
+    ]
+   },
+   {
+    "station": "Eye on the Sky",
+    "by": "",
+    "type": "Local & ski forecasters",
+    "date": "2026-12-27",
+    "url": "https://fairbanksmuseum.org/eye-on-the-sky/",
+    "notes": [
+     {
+      "sites": [
+       "Jay Peak",
+       "Stowe",
+       "Sugarbush",
+       "Killington",
+       "Mount Snow",
+       "Loon",
+       "Cannon",
+       "Wildcat",
+       "Bretton Woods"
+      ],
+      "amount": "Rain to snow",
+      "scope": "Regional outlook for Vermont and New Hampshire. Snow showers ease Tuesday afternoon."
+     }
+    ]
+   },
+   {
+    "station": "Jay Cordeira · OpenSnow",
+    "by": "",
+    "type": "Local & ski forecasters",
+    "date": "2026-12-22",
+    "url": "https://opensnow.com/dailysnow/newengland/post/45830",
+    "notes": [
+     {
+      "sites": [
+       "Jay Peak",
+       "Stowe",
+       "Sugarbush",
+       "Killington",
+       "Mount Snow",
+       "Loon",
+       "Cannon",
+       "Wildcat",
+       "Bretton Woods",
+       "Sunday River",
+       "Sugarloaf",
+       "Saddleback"
+      ],
+      "amount": "Early outlook",
+      "scope": "Northern and eastern New England. Early models put the chance of at least 6 inches anywhere from 10% to 70% across the region."
+     }
+    ]
+   },
+   {
+    "station": "WCAX",
+    "by": "Gunnar Consol",
+    "type": "TV weather",
+    "date": "2026-12-27",
+    "url": "https://www.wcax.com/2026/12/28/town-by-town-snowfall-forecast-with-bullseye-over-adirondacks-monday-into-tuesdays-noreaster/",
+    "notes": [
+     {
+      "sites": [
+       "Jay Peak"
+      ],
+      "amount": "2–4″",
+      "scope": "Mountain forecast for Jay Peak, not a resort measurement."
+     },
+     {
+      "sites": [
+       "Sugarbush"
+      ],
+      "amount": "6–8″",
+      "scope": "Mountain forecast for Sugarbush, not a resort measurement."
+     },
+     {
+      "sites": [
+       "Killington"
+      ],
+      "amount": "12–18″",
+      "scope": "Mountain forecast for Killington Peak, not a resort measurement."
+     }
+    ],
+    "values": {
+     "Stowe": [
+      8,
+      10
+     ],
+     "Mount Snow": [
+      8,
+      10
+     ],
+     "Loon": [
+      2,
+      4
+     ],
+     "Cannon": [
+      4,
+      6
+     ],
+     "Wildcat": [
+      8,
+      10
+     ],
+     "Bretton Woods": [
+      4,
+      6
+     ]
+    },
+    "time": "21:28",
+    "note": "Climavision · Mon through Tue"
+   },
+   {
+    "station": "WCAX",
+    "by": "Dave Busch",
+    "type": "TV weather",
+    "date": "2026-12-26",
+    "url": "https://www.wcax.com/2026/12/27/first-alert-weather-day-monday-tuesday-with-possibility-heavy-wet-and-some-wind/",
+    "notes": [
+     {
+      "sites": [
+       "Jay Peak",
+       "Stowe",
+       "Sugarbush",
+       "Killington",
+       "Mount Snow"
+      ],
+      "amount": "Snow more likely up high",
+      "scope": "This earlier update allows more rain. WCAX favors the Adirondacks for the biggest totals, with potential for all snow in the Greens."
+     }
+    ]
+   },
+   {
+    "station": "WCAX",
+    "by": "",
+    "type": "TV weather",
+    "date": "2026-12-26",
+    "url": "https://www.wcax.com/2026/12/26/first-alert-weather-day-monday-tuesday-due-possible-heavy-wet-snow-noreaster/",
+    "notes": [
+     {
+      "sites": [
+       "Jay Peak",
+       "Stowe",
+       "Sugarbush",
+       "Killington",
+       "Mount Snow"
+      ],
+      "amount": "6 to 16″",
+      "scope": "Mountain range for Monday and Tuesday. The higher totals favor higher elevations."
+     }
+    ]
+   },
+   {
+    "station": "The Weather Channel",
+    "by": "",
+    "type": "TV weather",
+    "date": "2026-12-27",
+    "url": "https://weather.com/2026/12/27/sports-recreation/ski/new-york-new-england-ski-resorts-fresh-powder",
+    "notes": [
+     {
+      "sites": [
+       "Jay Peak",
+       "Stowe",
+       "Sugarbush",
+       "Killington",
+       "Mount Snow"
+      ],
+      "amount": "12″ or more possible",
+      "scope": "Green Mountains. Highest totals could be near Killington and Stowe."
+     },
+     {
+      "sites": [
+       "Sunday River",
+       "Sugarloaf",
+       "Saddleback"
+      ],
+      "amount": "Over 12″ possible",
+      "scope": "Interior Maine. Sunday River, Sugarloaf and Saddleback are on the watch list."
+     }
+    ]
+   },
+   {
+    "station": "WMUR",
+    "by": "Marissa Vigevani",
+    "type": "TV weather",
+    "date": "2026-12-27",
+    "url": "https://www.wmur.com/article/wmur-weather-videocast-evening-122726/74799409",
+    "notes": [
+     {
+      "sites": [
+       "Loon",
+       "Cannon",
+       "Wildcat",
+       "Bretton Woods"
+      ],
+      "amount": "About 6″",
+      "scope": "Highest White Mountain peaks, Monday into Tuesday. Lower slopes could see less."
+     }
+    ],
+    "time": "17:39"
+   },
+   {
+    "station": "WMTW",
+    "by": "Ann Badowsky",
+    "type": "TV weather",
+    "date": "2026-12-27",
+    "url": "https://www.wmtw.com/article/noreaster-arrives-in-maine-on-monday-bringing-another-round-of-hazards/74797823",
+    "notes": [
+     {
+      "sites": [
+       "Sunday River",
+       "Sugarloaf",
+       "Saddleback",
+       "Loon",
+       "Cannon",
+       "Wildcat",
+       "Bretton Woods"
+      ],
+      "amount": "4 to 8″",
+      "scope": "Higher elevations in Maine and New Hampshire. Locally higher totals possible."
+     }
+    ]
+   },
+   {
+    "station": "CNN Weather",
+    "by": "",
+    "type": "TV weather",
+    "date": "2026-12-27",
+    "url": "https://krdo.com/cnn-weather-environment/2026/12/27/noreaster-to-renew-rain-snow-and-wind-threats-in-wake-of-christmas-week-storm/",
+    "notes": [
+     {
+      "sites": [
+       "Jay Peak",
+       "Stowe",
+       "Sugarbush",
+       "Killington",
+       "Mount Snow",
+       "Loon",
+       "Cannon",
+       "Wildcat",
+       "Bretton Woods",
+       "Sunday River",
+       "Sugarloaf",
+       "Saddleback"
+      ],
+      "amount": "Over 12″ possible",
+      "scope": "Highest elevations across the Northeast. A switch to rain could cut totals."
+     }
+    ]
+   },
+   {
+    "station": "Boston 25",
+    "by": "",
+    "type": "TV weather",
+    "date": "2026-12-27",
+    "url": "https://www.boston25news.com/weather/christmas-eve-weather-alert-heavy-rain-strong-winds-possible-flooding-mass/TDNB3M3ZZBGRJD3QTIZDCJIB7I/?outputType=amp",
+    "notes": [
+     {
+      "sites": [
+       "Jay Peak",
+       "Stowe",
+       "Sugarbush",
+       "Killington",
+       "Mount Snow",
+       "Loon",
+       "Cannon",
+       "Wildcat",
+       "Bretton Woods",
+       "Sunday River",
+       "Sugarloaf",
+       "Saddleback"
+      ],
+      "amount": "Snow at elevation",
+      "scope": "Accumulating snow in the high terrain of northern New England."
+     }
+    ]
+   },
+   {
+    "station": "WBZ",
+    "by": "",
+    "type": "TV weather",
+    "date": "2026-12-27",
+    "url": "https://www.cbsnews.com/boston/news/monday-storm-boston-massachusetts-flooding/",
+    "notes": [
+     {
+      "sites": [
+       "Wachusett",
+       "Jiminy Peak",
+       "Mohawk Mountain",
+       "Yawgoo Valley"
+      ],
+      "amount": "Mostly rain",
+      "scope": "Southern New England. Snow is possible at higher elevations."
+     }
+    ]
+   },
+   {
+    "station": "NBC Boston",
+    "by": "Sydney Welch",
+    "type": "TV weather",
+    "date": "2026-12-27",
+    "url": "https://www.nbcboston.com/news/local/noreaster-travel-storm-wind-quiet-sunday-weather-week/4068788/",
+    "notes": [
+     {
+      "sites": [
+       "Wachusett",
+       "Jiminy Peak",
+       "Mohawk Mountain",
+       "Yawgoo Valley"
+      ],
+      "amount": "Heavy rain",
+      "scope": "Southern New England from Monday afternoon into Tuesday morning."
+     }
+    ]
+   },
+   {
+    "station": "7News",
+    "by": "",
+    "type": "TV weather",
+    "date": "2026-12-27",
+    "url": "https://whdh.com/weather-blog/nasty-noreaster-arrives-monday/",
+    "notes": [
+     {
+      "sites": [
+       "Wachusett",
+       "Jiminy Peak"
+      ],
+      "amount": "Wind and rain",
+      "scope": "Boston area broadcast. Strongest impacts expected Monday afternoon into evening."
+     }
+    ]
+   },
+   {
+    "station": "NBC Connecticut",
+    "by": "Alexis Clemons",
+    "type": "TV weather",
+    "date": "2026-12-27",
+    "url": "https://www.nbcconnecticut.com/weather-news/dry-sunday-flooding-and-windy-conditions-expected-with-monday-noreaster/3809000/",
+    "notes": [
+     {
+      "sites": [
+       "Mohawk Mountain"
+      ],
+      "amount": "Rain and wind",
+      "scope": "Connecticut. Heaviest impacts Monday afternoon."
+     }
+    ]
+   },
+   {
+    "station": "Dave Epstein · Boston Globe",
+    "by": "",
+    "type": "Local & ski forecasters",
+    "date": "2026-12-27",
+    "url": "https://www.bostonglobe.com/2026/12/27/metro/noreaster-new-england-rain-snow-storm/",
+    "notes": [
+     {
+      "sites": [
+       "Wachusett",
+       "Jiminy Peak",
+       "Mohawk Mountain",
+       "Yawgoo Valley"
+      ],
+      "amount": "Mostly rain",
+      "scope": "Little snow for most of southern New England. Worcester hills in the 40s."
+     }
+    ]
+   },
+   {
+    "station": "Mount Snow",
+    "by": "",
+    "type": "Resorts",
+    "date": "2026-12-27",
+    "url": "https://www.mountsnow.com/the-mountain/mountain-conditions/weather-report",
+    "notes": [
+     {
+      "sites": [
+       "Mount Snow"
+      ],
+      "amount": "6 to 10″",
+      "scope": "Heavy snow before ice and rain move in. Highest totals near the summit."
+     }
+    ]
+   },
+   {
+    "station": "Jay Peak",
+    "by": "",
+    "type": "Resorts",
+    "date": "2026-12-27",
+    "url": "https://digital.jaypeakresort.com/conditions/",
+    "notes": [
+     {
+      "sites": [
+       "Jay Peak"
+      ],
+      "amount": "12″ or more",
+      "scope": "Monday night into early Wednesday, with some rain possible."
+     }
+    ]
+   },
+   {
+    "station": "Killington",
+    "by": "",
+    "type": "Resorts",
+    "date": "2026-12-27",
+    "url": "https://killington.com/mountain-report?page=6661&season=summer",
+    "notes": [
+     {
+      "sites": [
+       "Killington"
+      ],
+      "amount": "Several inches to over 12″",
+      "scope": "Monday into Tuesday. The resort gave a wide range."
+     }
+    ]
+   },
+   {
+    "station": "Cannon",
+    "by": "",
+    "type": "Resorts",
+    "date": "2026-12-27",
+    "url": "https://www.cannonmt.com/mountain-report",
+    "notes": [
+     {
+      "sites": [
+       "Cannon"
+      ],
+      "amount": "About 4″",
+      "scope": "Snow on the ground by Tuesday morning after an afternoon of rain."
+     }
+    ]
+   },
+   {
+    "station": "Bretton Woods",
+    "by": "",
+    "type": "Resorts",
+    "date": "2026-12-27",
+    "url": "https://www.brettonwoods.com/snow-trail-report/",
+    "notes": [
+     {
+      "sites": [
+       "Bretton Woods"
+      ],
+      "amount": "Summit snow",
+      "scope": "Monday outlook. Snow and mixed precipitation, with accumulation likely up high."
+     }
+    ]
+   },
+   {
+    "station": "Deep Arrival · Rolando Herrera",
+    "by": "",
+    "type": "Ski publications",
+    "date": "2026-12-27",
+    "url": "https://deeparrival.com/news/vermont-green-mountains-winter-storm-december-28-29-2026/",
+    "notes": [
+     {
+      "sites": [
+       "Killington"
+      ],
+      "amount": "9 to 17″",
+      "scope": "Killington through Monday night, then another inch or two possible Tuesday."
+     }
+    ]
+   },
+   {
+    "station": "SnowBrains",
+    "by": "",
+    "type": "Ski publications",
+    "date": "2026-12-23",
+    "url": "https://snowbrains.com/snowbrains-forecast-christmas-eve-rain-turns-to-snow-friday-in-the-northeast/",
+    "notes": [
+     {
+      "sites": [
+       "Loon",
+       "Cannon",
+       "Wildcat",
+       "Bretton Woods"
+      ],
+      "amount": "Upper slopes favored",
+      "scope": "Early outlook for the Whites. A closer track could bring rain higher up the mountain."
+     }
+    ]
+   },
+   {
+    "station": "NWS via Unofficial Networks",
+    "by": "",
+    "type": "National Weather Service",
+    "date": "2026-12-27",
+    "url": "https://unofficialnetworks.com/noreaster-snow-forecast-northeast-ski-resorts/",
+    "notes": [
+     {
+      "sites": [
+       "Killington"
+      ],
+      "amount": "12 to 20″",
+      "scope": "Point near Killington for Monday and Monday night only. Tuesday excluded."
+     },
+     {
+      "sites": [
+       "Sugarbush"
+      ],
+      "amount": "10 to 18″",
+      "scope": "Point near Sugarbush for Monday and Monday night only. Tuesday excluded."
+     },
+     {
+      "sites": [
+       "Sugarloaf"
+      ],
+      "amount": "10 to 16″",
+      "scope": "Point near Sugarloaf for Monday and Monday night only. Tuesday excluded."
+     },
+     {
+      "sites": [
+       "Mount Snow"
+      ],
+      "amount": "8 to 14″",
+      "scope": "Point near Mount Snow for Monday and Monday night only. Tuesday excluded."
+     },
+     {
+      "sites": [
+       "Sunday River"
+      ],
+      "amount": "3 to 7″",
+      "scope": "Point near Sunday River for Monday and Monday night only. Tuesday excluded."
+     },
+     {
+      "sites": [
+       "Bretton Woods"
+      ],
+      "amount": "3 to 6″",
+      "scope": "Point near Bretton Woods for Monday and Monday night only. Tuesday excluded."
+     }
+    ]
+   },
+   {
+    "station": "Skiology Matt · Snowology",
+    "by": "",
+    "type": "Local & ski forecasters",
+    "date": "2026-12-26",
+    "url": "https://snowology.com/261226-storm/",
+    "notes": [
+     {
+      "sites": [
+       "Sugarbush"
+      ],
+      "amount": "≈6″",
+      "scope": "Sugarbush · Upper two thirds of the mountain."
+     },
+     {
+      "sites": [
+       "Jay Peak",
+       "Stowe",
+       "Killington",
+       "Mount Snow",
+       "Loon",
+       "Cannon",
+       "Wildcat",
+       "Bretton Woods",
+       "Sunday River",
+       "Sugarloaf",
+       "Saddleback"
+      ],
+      "amount": "Rain and snow",
+      "scope": "Northeast · Wind and changeover risk."
+     }
+    ]
+   },
+   {
+    "station": "Henry’s Weather Channel",
+    "by": "",
+    "type": "Local & ski forecasters",
+    "date": null,
+    "url": "https://henrysweatherc1.goodbarber.app/",
+    "notes": [
+     {
+      "sites": [
+       "Jay Peak",
+       "Stowe",
+       "Sugarbush",
+       "Killington",
+       "Mount Snow",
+       "Loon",
+       "Cannon",
+       "Wildcat",
+       "Bretton Woods",
+       "Sunday River",
+       "Sugarloaf",
+       "Saddleback",
+       "Wachusett",
+       "Jiminy Peak",
+       "Mohawk Mountain",
+       "Yawgoo Valley"
+      ],
+      "amount": "Total unverified",
+      "scope": ""
+     }
+    ]
+   },
+   {
+    "station": "WMTW",
+    "by": "Ann Badowsky",
+    "date": "2026-12-28",
+    "time": "14:15",
+    "type": "TV weather",
+    "url": "https://www.wmtw.com/article/noreaster-bringing-heavy-precipitation-and-high-winds-to-maine/74801669",
+    "notes": [
+     {
+      "sites": [
+       "Loon",
+       "Cannon",
+       "Wildcat",
+       "Bretton Woods",
+       "Sunday River",
+       "Sugarloaf",
+       "Saddleback"
+      ],
+      "amount": "2–7″",
+      "scope": "Higher elevations of NH and Maine. Locally more possible."
+     }
+    ]
+   },
+   {
+    "station": "Skiology Matt · Snowology",
+    "date": "2026-12-28",
+    "type": "Local & ski forecasters",
+    "url": "https://snowology.com/261228-storm3/",
+    "notes": [
+     {
+      "sites": [
+       "Loon",
+       "Cannon",
+       "Wildcat",
+       "Bretton Woods",
+       "Sunday River",
+       "Sugarloaf",
+       "Saddleback"
+      ],
+      "amount": "Snow to mix",
+      "scope": "White Mountains and Maine · Changeover early Tuesday."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "start": "2026-12-16",
+  "end": "2026-12-17",
+  "reports": {
+   "Bretton Woods": [
+    10,
+    12,
+    "https://www.wcax.com/2026/12/17/snow-reports-vermont-north-country-wednesday/?outputType=amp"
+   ],
+   "Cannon": [
+    13,
+    13,
+    "https://www.wcax.com/2026/12/17/snow-reports-vermont-north-country-wednesday/?outputType=amp"
+   ],
+   "Loon": [
+    9,
+    9,
+    "https://www.wcax.com/2026/12/17/snow-reports-vermont-north-country-wednesday/?outputType=amp"
+   ],
+   "Wildcat": [
+    6,
+    6,
+    "https://www.wcax.com/2026/12/17/snow-reports-vermont-north-country-wednesday/?outputType=amp"
+   ],
+   "Smugglers’ Notch": [
+    4,
+    4,
+    "https://www.wcax.com/2026/12/17/snow-reports-vermont-north-country-wednesday/?outputType=amp"
+   ],
+   "Jay Peak": [
+    4,
+    6,
+    "https://www.wcax.com/2026/12/17/snow-reports-vermont-north-country-wednesday/?outputType=amp"
+   ],
+   "Killington": [
+    9,
+    9,
+    "https://www.wcax.com/2026/12/17/snow-reports-vermont-north-country-wednesday/?outputType=amp"
+   ],
+   "Sugarloaf": [
+    14,
+    14,
+    "https://www.powder.com/news/foot-snow-transform-northeast-ski-resorts"
+   ],
+   "Sunday River": [
+    12,
+    12,
+    "https://www.powder.com/news/foot-snow-transform-northeast-ski-resorts"
+   ],
+   "Mount Snow": [
+    2,
+    2,
+    "https://www.wcax.com/2026/12/17/snow-reports-vermont-north-country-wednesday/?outputType=amp"
+   ],
+   "Bolton Valley": [
+    6,
+    8,
+    "https://www.wcax.com/2026/12/17/snow-reports-vermont-north-country-wednesday/?outputType=amp"
+   ],
+   "Bromley": [
+    6,
+    6,
+    "https://www.wcax.com/2026/12/17/snow-reports-vermont-north-country-wednesday/?outputType=amp"
+   ],
+   "Mad River Glen": [
+    3,
+    5,
+    "https://www.wcax.com/2026/12/17/snow-reports-vermont-north-country-wednesday/?outputType=amp"
+   ],
+   "Magic Mountain": [
+    2,
+    4,
+    "https://www.wcax.com/2026/12/17/snow-reports-vermont-north-country-wednesday/?outputType=amp"
+   ],
+   "Okemo": [
+    6,
+    6,
+    "https://www.wcax.com/2026/12/17/snow-reports-vermont-north-country-wednesday/?outputType=amp"
+   ],
+   "Pico": [
+    9,
+    9,
+    "https://www.wcax.com/2026/12/17/snow-reports-vermont-north-country-wednesday/?outputType=amp"
+   ],
+   "Attitash": [
+    2,
+    2,
+    "https://www.wcax.com/2026/12/17/snow-reports-vermont-north-country-wednesday/?outputType=amp"
+   ],
+   "Black Mountain": [
+    10,
+    10,
+    "https://www.wcax.com/2026/12/17/snow-reports-vermont-north-country-wednesday/?outputType=amp"
+   ],
+   "Cranmore": [
+    1,
+    1,
+    "https://www.wcax.com/2026/12/17/snow-reports-vermont-north-country-wednesday/?outputType=amp"
+   ],
+   "Gunstock": [
+    4,
+    4,
+    "https://www.wcax.com/2026/12/17/snow-reports-vermont-north-country-wednesday/?outputType=amp"
+   ],
+   "Mount Sunapee": [
+    5,
+    5,
+    "https://www.wcax.com/2026/12/17/snow-reports-vermont-north-country-wednesday/?outputType=amp"
+   ],
+   "Ragged Mountain": [
+    3,
+    3,
+    "https://www.wcax.com/2026/12/17/snow-reports-vermont-north-country-wednesday/?outputType=amp"
+   ],
+   "Tenney": [
+    5,
+    5,
+    "https://www.wcax.com/2026/12/17/snow-reports-vermont-north-country-wednesday/?outputType=amp"
+   ],
+   "Waterville Valley": [
+    4,
+    6,
+    "https://www.wcax.com/2026/12/17/snow-reports-vermont-north-country-wednesday/?outputType=amp"
+   ],
+   "Whaleback": [
+    2,
+    2,
+    "https://www.wcax.com/2026/12/17/snow-reports-vermont-north-country-wednesday/?outputType=amp"
+   ]
+  },
+  "calls": [
+   {
+    "station": "WCAX",
+    "by": "Gunnar Consol",
+    "type": "TV weather",
+    "date": "2026-12-15",
+    "url": "https://www.wcax.com/2026/12/15/town-by-town-snowfall-forecast-wednesdays-snowfall-vermont-north-country/",
+    "values": {
+     "Bretton Woods": [
+      8,
+      10
+     ],
+     "Cannon": [
+      10,
+      12
+     ],
+     "Loon": [
+      4,
+      6
+     ],
+     "Wildcat": [
+      6,
+      8
+     ],
+     "Smugglers’ Notch": [
+      8,
+      10
+     ],
+     "Mount Snow": [
+      2,
+      4
+     ],
+     "Bolton Valley": [
+      6,
+      8
+     ],
+     "Bromley": [
+      2,
+      4
+     ],
+     "Mad River Glen": [
+      6,
+      8
+     ],
+     "Magic Mountain": [
+      1,
+      2
+     ],
+     "Okemo": [
+      2,
+      4
+     ],
+     "Pico": [
+      4,
+      6
+     ],
+     "Attitash": [
+      2,
+      4
+     ],
+     "Black Mountain": [
+      2,
+      4
+     ],
+     "Cranmore": [
+      1,
+      2
+     ],
+     "Gunstock": [
+      1,
+      2
+     ],
+     "Mount Sunapee": [
+      1,
+      2
+     ],
+     "Ragged Mountain": [
+      1,
+      2
+     ],
+     "Tenney": [
+      2,
+      4
+     ],
+     "Waterville Valley": [
+      4,
+      6
+     ],
+     "Whaleback": [
+      6,
+      8
+     ]
+    }
+   },
+   {
+    "station": "SnowBrains",
+    "by": "",
+    "type": "Ski publications",
+    "date": "2026-12-14",
+    "url": "https://snowbrains.com/snowbrains-forecast-4-7-inches-for-northern-vermont-wednesday-as-winter-returns-to-the-northeast/",
+    "values": {
+     "Bretton Woods": [
+      1,
+      1
+     ],
+     "Cannon": [
+      1,
+      1
+     ],
+     "Loon": [
+      0,
+      0
+     ],
+     "Wildcat": [
+      0,
+      0
+     ],
+     "Smugglers’ Notch": [
+      5,
+      7
+     ],
+     "Jay Peak": [
+      4,
+      6
+     ],
+     "Killington": [
+      1,
+      2
+     ],
+     "Sugarloaf": [
+      0,
+      0
+     ],
+     "Sunday River": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "station": "SnowBrains",
+    "by": "",
+    "type": "Ski publications",
+    "date": "2026-12-16",
+    "url": "https://snowbrains.com/snowbrains-forecast-up-to-12-inches-tonight-in-the-northeasts-white-mountains/",
+    "values": {
+     "Bretton Woods": [
+      10,
+      12
+     ],
+     "Cannon": [
+      8,
+      9
+     ],
+     "Loon": [
+      7,
+      9
+     ],
+     "Wildcat": [
+      8,
+      10
+     ],
+     "Smugglers’ Notch": [
+      5,
+      6
+     ],
+     "Jay Peak": [
+      4,
+      5
+     ],
+     "Killington": [
+      3,
+      4
+     ],
+     "Sugarloaf": [
+      7,
+      9
+     ],
+     "Sunday River": [
+      6,
+      7
+     ]
+    }
+   },
+   {
+    "station": "WBZ",
+    "by": "Terry Eliasen",
+    "type": "TV weather",
+    "date": "2026-12-16",
+    "url": "https://www.cbsnews.com/boston/news/snow-forecast-new-england-ski-resorts-weather/",
+    "note": "Northern Whites & western Maine · 12″ or more"
+   },
+   {
+    "station": "Boston 25",
+    "by": "",
+    "type": "TV weather",
+    "date": "2026-12-16",
+    "url": "https://www.boston25news.com/news/local/snow-strong-winds-threaten-northern-new-england-today-what-can-mass-expect/ROW5CPZTVZHAJABRYZ3FAYXSUM/",
+    "note": "Coös & northern Grafton · NWS advisory 3–9″"
+   },
+   {
+    "station": "WMUR",
+    "by": "Kevin Skarupa",
+    "type": "TV weather",
+    "date": "2026-12-16",
+    "url": "https://www.wmur.com/article/wmur-weather-videocast-night-12152026/74715296",
+    "note": "Northern NH · Several inches"
+   },
+   {
+    "station": "WMTW",
+    "by": "",
+    "type": "TV weather",
+    "date": "2026-12-16",
+    "url": "https://www.wmtw.com/article/rain-and-snow-impact-maine-wednesday-dec-16-2026/74718126",
+    "note": "Northern Oxford, Franklin, Somerset & Coös · Advisory update"
+   },
+   {
+    "station": "NBC Boston",
+    "by": "Tevin Wooten",
+    "type": "TV weather",
+    "date": "2026-12-16",
+    "url": "https://www.nbcboston.com/news/local/record-warmth-gives-way-to-snow-blustery-cold-in-new-england/4064481/",
+    "note": "Northern New England · Snow showers"
+   },
+   {
+    "station": "7News",
+    "by": "Chris Lambert",
+    "type": "TV weather",
+    "date": "2026-12-16",
+    "url": "https://whdh.com/weather-blog/temp-drop-wind-increase-ahead/",
+    "note": "Greens, Whites & Maine mountains · Several inches"
+   }
+  ]
+ }
+]
