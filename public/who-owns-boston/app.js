@@ -6,7 +6,7 @@ const colors={c:'#006453',p:'#80401e',v:'#562f85',d:'#54626e',s:'#985108',l:'#24
 const symbol={c:'C',p:'I',v:'V',d:'D',s:'S',l:'L',u:'?'};
 const mark=k=>'<span class="mark" style="--ink:'+colors[k]+'">'+symbol[k]+'</span>';
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
-const clean=s=>s.normalize('NFD').toLowerCase().replace(/[^a-z0-9]/g,'');
+const clean=s=>s.normalize('NFD').toLowerCase().replace(/\bsouthie\b/g,'south boston').replace(/\bstreet\b/g,'st').replace(/\bavenue\b/g,'ave').replace(/\bboulevard\b/g,'blvd').replace(/[^a-z0-9]/g,'');
 const owners=p=>[...new Set(p.links.map(l=>l.owner))];
 const path=(key,value)=>'#'+key+'='+encodeURIComponent(value);
 const link=(key,value,title=value)=>'<a href="'+path(key,value)+'">'+esc(title)+'</a>';
@@ -39,7 +39,7 @@ function matchesPath(x){
  const p=x.p, firm=params.get('firm'), area=params.get('area'), category=params.get('category'), type=params.get('type'), q=clean($('query').value);
  const names=[x.root,...x.edges.flatMap(l=>[l.owner,l.child])];
  return (!firm||names.includes(firm))&&(!area||p.area===area)&&(!category||cats[p.category]===category)&&(!type||p.status===type||x.edges.some(l=>l.rel===type))
-  &&(!q||clean([p.name,p.address||'',p.area||'',p.city||'',...names].join(' ')).includes(q));
+  &&(!q||clean([p.name,p.address||'',p.area||'',p.city||'',cats[p.category],...names].join(' ')).includes(q));
 }
 function buildTree(paths){
  const nodes=new Map();
@@ -78,35 +78,45 @@ function dealDetails(places,root){
  if(!deals.length)return '<p class="financial-source">No documented transaction amount for this selection. Unknown does not mean zero.</p>';
  return '<div class="deal-box"><h3>Documented transactions</h3>'+deals.map(d=>'<div class="deal"><div class="deal-value"><strong>'+dollar(d.usdBillions)+'</strong><small>'+esc(scopeLabel(d))+'</small>'+(d.scope==='company'?'<small class="scope-warning">Boston amount unknown</small>':'')+'</div><div><span>'+esc(data.find(p=>p.id===d.id)?.name||'')+' · '+esc(d.type)+'</span><small>'+esc(d.date)+' · '+esc(d.parties.join(' + '))+' · '+sourceAnchor(d.source)+'</small><small>'+esc(d.detail)+'</small><small>Reviewed '+esc(d.checked)+'</small></div></div>').join('')+'</div>';
 }
+
+function answer(p){
+ const roles={c:'Owner',l:'Owner',v:'Funding',p:'Stake size unverified',d:'Lender or fund manager',s:'Proposed buyer',seller:'Seller',fund:'Fund manager'};
+ const rows=p.status==='u'?['Ownership unknown']:[];
+ for(const edge of p.links){
+  rows.push(edge.child===p.name?(roles[edge.rel]||'Connection')+' · '+edge.owner:edge.child+' · '+(roles[edge.rel]||'Connection')+' · '+edge.owner);
+ }
+ return rows.map(row=>'<span>'+esc(row)+'</span>').join('');
+}
+function result(p){
+ const local=forPlace(p).find(d=>d.scope==='boston');
+ return '<a class="result" href="'+path('place',p.id)+'"><div><strong>'+esc(p.name)+'</strong><small>'+esc([p.address,p.area,cats[p.category]].filter(Boolean).join(' · '))+'</small><div class="answer">'+answer(p)+'</div>'+(local?'<small>'+dollar(local.usdBillions)+' whole property price · '+esc(local.date.slice(0,4))+'</small>':'')+'</div><span aria-hidden="true">›</span></a>';
+}
 function companyPreview(g,places){
- const sorted=[...places].sort((a,b)=>Math.max(0,...forPlace(b,g.name).filter(d=>d.scope==='boston').map(d=>d.usdBillions))-Math.max(0,...forPlace(a,g.name).filter(d=>d.scope==='boston').map(d=>d.usdBillions))||a.name.localeCompare(b.name));
- const limit=4,extra=sorted.length-limit;
- return '<div class="preview portfolio-preview">'+sorted.slice(0,limit).map(p=>{
- const deals=forPlace(p,g.name), local=deals.find(d=>d.scope==='boston'), other=deals.find(d=>d.scope!=='boston'), rel=rootRel(g.paths.find(x=>x.p.id===p.id));
- const amount=local?'<div class="preview-amount"><strong>'+dollar(local.usdBillions)+'</strong><small>'+esc(local.type)+' · '+esc(local.date.slice(0,4))+'<br>Whole deal price</small><div class="local-bar" aria-hidden="true"><i style="width:'+local.usdBillions*1000/localScale()*100+'%"></i></div></div>':other?'<div class="preview-amount secondary"><strong>'+dollar(other.usdBillions)+'</strong><small>'+esc(other.type)+'<br>'+esc(scopeLabel(other))+'<br>'+(other.scope==='other'?'Not a Boston city deal':'Boston amount unknown')+'</small></div>':'<span class="no-amount">Amount unknown</span>';
- return '<div class="preview-row"><div class="preview-name"><strong>'+esc(p.name)+'</strong>'+badge(rel)+'</div>'+amount+'</div>';
- }).join('')+(extra>0?'<span class="more-connections">+'+extra+' more connections</span>':'')+'</div>';
+ const deals=forGroup(g).filter(d=>d.scope==='boston').sort((a,b)=>b.usdBillions-a.usdBillions);
+ const names=places.filter(p=>!deals.some(d=>d.id===p.id)).map(p=>p.name);
+ return '<div class="preview">'+deals.map(d=>'<div class="price"><span>'+esc(places.find(p=>p.id===d.id).name)+'<small>'+esc(d.type)+' · '+d.date.slice(0,4)+'</small></span><strong>'+dollar(d.usdBillions)+'</strong></div><div class="local-bar"><i style="width:'+d.usdBillions*1000/localScale()*100+'%"></i></div>').join('')+(names.length?'<div class="names">'+esc(names.slice(0,4).join(' · '))+(names.length>4?' +'+(names.length-4):'')+'</div>':'')+'</div>';
 }
 function render(){
  const q=$('query').value.trim(), scoped=!!(q||params.get('firm')||params.get('area')||params.get('category')||params.get('type'));
  const visible=portfolios.map(g=>({...g,paths:g.paths.filter(matchesPath)})).filter(g=>g.paths.length);
  shown=uniquePlaces(visible.flatMap(g=>g.paths));
- const sections=[{tier:0,title:'Boston property deals',note:'Largest documented whole-property deal first. Prices are historical, not an investor’s own capital.'},{tier:1,title:'Other owners & investors',note:'Company-wide deals and funding are labeled separately from Boston amounts.'},{tier:2,title:'Local & individual owners',note:''},{tier:3,title:'Lenders',note:'Financing connections do not establish ownership.'},{tier:4,title:'Ownership unknown',note:'Not enough evidence to identify an owner.'}];
+ const sections=[{tier:0,title:'Boston property deals',note:'Prices cover the entire property. Joint buyers share the same deal.'},{tier:1,title:'Other owners & investors',note:'Open a firm to see its connections and sources.'},{tier:2,title:'Local & individual owners',note:''},{tier:3,title:'Lenders',note:'Financing connections do not establish ownership.'},{tier:4,title:'Ownership unknown',note:'Not enough evidence to identify an owner.'}];
  const ownerCard=g=>{
   const places=uniquePlaces(g.paths);
   const isOpen=scoped||openOwners.has(g.name);
   const groupName=g.name==='Local or individual owner'?'Local and individual owners':g.name;
   const groupNote=g.name==='Local or individual owner'?'<p class="group-note">Independent owners grouped for privacy. These businesses do not necessarily share an owner.</p>':'';
   const pending=g.paths.every(x=>['s','seller'].includes(x.edges[0]?.rel))?' <span class="badge" data-rel="s">Pending sale</span>':'';
-  return '<details class="owner" data-owner="'+esc(g.name)+'" '+(isOpen?'open':'')+'><summary><div class="owner-text"><h2>'+esc(groupName)+pending+'</h2>'+companyPreview(g,places)+'</div><span class="chevron" aria-hidden="true"></span></summary><div class="portfolio">'+groupNote+dealDetails(places,g.name)+tree(g.paths)+'</div></details>';
+  return '<details class="owner" data-owner="'+esc(g.name)+'" '+(isOpen?'open':'')+'><summary><div class="owner-text"><h2>'+esc(groupName)+pending+'</h2>'+companyPreview(g,places)+'</div><span class="chevron" aria-hidden="true"></span></summary><div class="portfolio">'+groupNote+tree(g.paths)+(forGroup(g).length?dealDetails(places,g.name):'')+'</div></details>';
  };
- $('list').innerHTML=sections.map(section=>{const set=visible.filter(g=>groupTier(g)===section.tier);return set.length?'<section class="directory-section"><div class="section-heading"><h2>'+esc(section.title)+(section.tier===4?' · '+uniquePlaces(set.flatMap(g=>g.paths)).length+' records':'')+'</h2>'+(section.note?'<p>'+esc(section.note)+'</p>':'')+'</div><div class="section-list">'+set.map(ownerCard).join('')+'</div></section>':''}).join('')||'<p class="empty">No matching owners or businesses. Try a different name.</p>';
- if(scoped&&!visible.length)$('context').textContent='No matches';
- else if(scoped)$('context').textContent=[params.get('firm'),params.get('area'),params.get('category'),params.get('type')&&labels[params.get('type')]].filter(Boolean).join(' · ')||'Search results';
- else $('context').textContent='Explore by owner or investor';
- if(params.get('firm')||params.get('area')||params.get('category')||params.get('type')){
-  const a=document.createElement('a');a.href='#';a.textContent=' Clear';$('context').append(a);
- }
+ if(scoped){
+  const exact=p=>clean(p.name)===clean(q)||clean(p.address||'')===clean(q);
+  shown.sort((a,b)=>Number(exact(b))-Number(exact(a))||a.name.localeCompare(b.name));
+  $('list').innerHTML=shown.length?'<div class="section-list">'+shown.map(result).join('')+'</div>':'<p class="empty">No entry found. Coverage is incomplete. Try a shorter name or <a href="'+mail+encodeURIComponent(q)+'">suggest a place</a>.</p>';
+ }else $('list').innerHTML=sections.map(section=>{const set=visible.filter(g=>groupTier(g)===section.tier);return set.length?'<section class="directory-section"><div class="section-heading"><h2>'+esc(section.title)+(section.tier===4?' · '+uniquePlaces(set.flatMap(g=>g.paths)).length+' records':'')+'</h2>'+(section.note?'<p>'+esc(section.note)+'</p>':'')+'</div><div class="section-list">'+set.map(ownerCard).join('')+'</div></section>':''}).join('')||'<p class="empty">No matching owners or businesses. Try a different name.</p>';
+ $('context').textContent=scoped?[params.get('firm')||params.get('area')||'',shown.length+' '+(shown.length===1?'result':'results')].filter(Boolean).join(' · '):data.length+' entries · '+data.filter(p=>p.status==='u').length+' owners unknown';
+ $('examples').hidden=scoped;
+ if(scoped){const clear=document.createElement('a');clear.href='#';clear.textContent=' Clear';$('context').append(clear)}
  const mapMode=params.get('view')==='map';$('atlas').hidden=!mapMode;
  const next=new URLSearchParams(params);if(mapMode)next.delete('view');else next.set('view','map');
  $('view').href='#'+next;$('view').textContent=mapMode?'Hide map':'Map view';
@@ -125,18 +135,21 @@ function draw(){
  map.invalidateSize();group.clearLayers();
  for(const p of located){
   const icon=L.divIcon({html:mark(p.status),className:'pin',iconSize:[30,30]});
-  L.marker(p.point,{icon,title:p.name,alt:p.name}).addTo(group).bindPopup(link('place',p.id,p.name)+'<br>'+badge(p.status)+'<br>'+owners(p).map(firmLink).join(' · '));
+  L.marker(p.point,{icon,title:p.name,alt:p.name}).addTo(group).bindPopup(link('place',p.id,p.name)+'<br>'+badge(p.status)+'<div class="answer">'+answer(p)+'</div>');
  }
  if(located.length)map.fitBounds(group.getBounds(),{padding:[35,35],maxZoom:15,animate:false});
  else map.setView([42.354,-71.062],12);
 }
+let returnY=0;
+document.addEventListener?.('click',e=>{if(e.target.closest('a[href^="#place="],a[href="#method"]')&&!$('explore').hidden)returnY=window.scrollY});
 function route(){
+ const restore=!$('detail').hidden&&location.hash===previous;
  params=new URLSearchParams(location.hash.slice(1));
  const p=data.find(x=>String(x.id)===params.get('place')),detail=p||params.has('method');
  $('intro').hidden=$('explore').hidden=!!detail;
  $('detail').hidden=!detail;
  if(detail){
-  $('detail').innerHTML='<a class="back" href="'+esc(previous||'#')+'">← Back to owners</a>'+(p?profile(p):method());
+  $('detail').innerHTML='<a class="back" href="'+esc(previous||'#')+'">← Back to directory</a>'+(p?profile(p):method());
   document.title=(p?p.name:'Methodology')+' | Who owns Boston?';
  }else{
   if(params.get('firm'))openOwners.add(params.get('firm'));
@@ -144,7 +157,7 @@ function route(){
   render();previous=location.hash;
   document.title='Who owns Boston? | Max Lobel';
  }
- window.scrollTo(0,0);
+ window.scrollTo(0,restore?returnY:0);
 }
 $('query').addEventListener('input',()=>{
  // Typing starts a fresh search while keeping the optional map setting.
@@ -165,13 +178,14 @@ function evidence(s,lead=false){
 }
 function profile(p){
  const verb={c:'Owned by',p:'Minority or undisclosed investment from',v:'Growth funding from',d:'Financed by (not ownership)',s:'Proposed buyer',l:'Owned by',fund:'Fund managed by'};
- return '<h1>'+esc(p.name)+'</h1><p>'+subtitle(p)+'</p>'+badge(p.status)+
+ return '<h1>'+esc(p.name)+'</h1><p>'+subtitle(p)+'</p><div class="answer lead">'+answer(p)+'</div>'+
  '<p>'+(p.category===5||p.category===4&&p.id!==46?'This record covers real estate only. Businesses at this address may have different owners.':'Investment in a brand or company does not establish who operates a particular location.')+'</p>'+
  (p.status==='s'?'<p>A sale was announced. Closing has not been verified.</p>':'')+
- (p.researchNote?'<section class="research-note"><p>'+esc(p.researchNote)+'</p>'+evidence(p.sources[p.researchSource])+'</section>':'')+dealDetails([p])+'<h2>Ownership and financing evidence</h2><p>Links reflect the cited evidence at the time. Later changes may be missing.</p>'+
+ (p.researchNote?'<section class="research-note"><p>'+esc(p.researchNote)+'</p>'+evidence(p.sources[p.researchSource])+'</section>':'')+(forPlace(p).length?dealDetails([p]):'')+'<h2>Ownership and financing evidence</h2><p>Links reflect the cited evidence at the time. Later changes may be missing.</p>'+
  (p.links.map(l=>'<section><p>'+esc(l.child)+'</p>'+ (l.rel==='seller'?'Seller':verb[l.rel])+' <strong>'+firmLink(l.owner)+'</strong><small>'+l.confidence+'</small>'+(l.note?'<p>'+esc(l.note)+'</p>':'')+evidence(p.sources[l.source])+'</section>').join('')||'<section>Unknown. We could not trace ownership with sufficient evidence.'+evidence(p.sources[0],true)+'</section>')+
  (p.links.length? p.sources.map((s,i)=>p.links.some(l=>l.source===i)||i===p.researchSource?'':'<section class="additional-source"><p>Additional research source</p>'+evidence(s,true)+'</section>').join(''):'')+'<p><a href="'+mail+encodeURIComponent(p.name)+'">Report a correction</a></p>'
 }
 function method(){
  return '<h1>How we check ownership</h1><p>This December 2026 directory began with a search for investor holdings. It mixes individual properties, portfolios, businesses and brands. Each counts once. Unknown counts refer only to these entries. No citywide estimate is possible.</p><h2>Reading the dollar amounts</h2><p>Boston property transactions are historical prices for whole properties located in Boston. They may include joint buyers and debt; they do not establish invested equity or current value. Owners with a documented Boston property transaction are listed by their largest documented price. The same joint deal can appear under multiple participants; never add those amounts. The small bars share a scale based on the largest documented Boston property deal. Company acquisitions, financing rounds, commitments, and deals outside Boston appear separately and are not ranked. A company-level amount is not a Boston allocation. Unknown is not zero. We do not use global assets under management as a proxy for Boston investment.</p><h2>How to read the map</h2><p>Pins mark approximate locations. Chains, portfolios and addresses without reliable coordinates stay in the list. An area can represent a Boston neighborhood or a separate municipality. Search an owner to isolate its records.</p><h2>Relationships</h2><p>Control means majority ownership or a source naming the owner. Minority / undisclosed stake means an investment whose control is not established. Growth or venture funding records a financing round. Neither establishes control. Lenders provide debt financing and are shown separately from owners. The loan amount does not establish equity ownership. Pending sales need closing evidence. Local or public groups family, independent and publicly traded owners. We omit private names. Unknown means the available records do not establish an owner.</p><h2>Evidence</h2><p>Confirmed means a participant or primary record documents that event. Reported means secondary coverage. Likely means indirect evidence. We have held back tax mailing matches for further review. A lender, manager or tax contact alone cannot establish ownership.</p><p>Dates beside sources refer to an event or reporting period where known. The review date records when we checked the evidence, not a guarantee of present ownership. Please send a record name, a supporting document and its date.</p><a href="'+mail+'">Send a correction</a>';
 }
+
