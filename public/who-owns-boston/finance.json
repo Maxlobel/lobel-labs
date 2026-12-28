@@ -1,0 +1,244 @@
+{
+  "reviewed": "2026-12-28",
+  "aum": {
+    "BlackRock": [
+      15500,
+      "2026-09-30",
+      "https://www.sec.gov/Archives/edgar/data/2012383/000119312526447043/blk-20260930.htm",
+      ""
+    ],
+    "Blackstone": [
+      1400,
+      "2026-09-30",
+      "https://www.sec.gov/Archives/edgar/data/1404073/000119312526437754/d135307d424b5.htm",
+      "~"
+    ],
+    "KKR": [
+      804,
+      "2026-09-30",
+      "https://ir.kkr.com/media/document/39297093-8255-4c8f-aae0-597950d1d2e8/assets/KKR_Q326_Earnings_Release.pdf?disposition=inline#page=12",
+      "~"
+    ],
+    "Mubadala": [
+      385,
+      "2025-12-31",
+      "https://www.mubadala.com/en/news/strong-performance-by-uae-portfolio-drives-mubadalas-growth-in-2025?trk=article-ssr-frontend-pulse_little-text-block",
+      ""
+    ],
+    "Bain Capital": [
+      230,
+      null,
+      "https://www.baincapital.com/people/david-gross",
+      "~"
+    ],
+    "Partners Group": [
+      186,
+      "2026-06-30",
+      "https://www.partnersgroup.com/news-and-views/press-releases/corporate-news/detail?news_id=92e4c08c-6c4e-48d8-88df-ee5389b89641",
+      ""
+    ],
+    "Thoma Bravo": [
+      175,
+      "2026-09-30",
+      "https://www.thomabravo.com/press-releases/thoma-bravo-completes-strategic-growth-investment-in-tanda",
+      "+"
+    ],
+    "Sixth Street": [
+      140,
+      "2026-09-30",
+      "https://www.sec.gov/Archives/edgar/data/1925309/000119312526447172/ck0001925309-20260930.htm",
+      "+"
+    ],
+    "General Atlantic": [
+      135,
+      "2026-09-30",
+      "https://www.generalatlantic.com/media-article/odoo-becomes-europes-latest-decacorn-with-e300m-follow-on-investment-from-general-atlantic-and-summit-partners/?trk=organization_guest_main-feed-card-text",
+      "~"
+    ],
+    "Hellman & Friedman": [
+      115,
+      "2025-12-31",
+      "https://hf.com/the-ai-native-enterprise-services-firm-backed-by-anthropic-blackstone-and-hellman-friedman-announces-acquisition-of-fractional-ai/",
+      "+"
+    ],
+    "Harrison Street Asset Management": [
+      110,
+      "2026-09-22",
+      "https://harrisonst.com/harrison-street-asset-management-appoints-jon-glass-as-managing-director-alongside-additional-asset-management-hires-to-support-expansion-of-industry-leading-healthcare-real-estate-platform/",
+      "~"
+    ],
+    "Leonard Green & Partners": [
+      85,
+      null,
+      "https://www.leonardgreen.com/about-lgp/",
+      "~"
+    ],
+    "Elliott": [
+      80.3,
+      "2026-06-30",
+      "https://www.elliottmgmt.com/about-elliott/",
+      "~"
+    ],
+    "Lightspeed": [
+      65,
+      null,
+      "https://www.lsvp.com/?investments=lsvp%2Clsip&location=all&sector=all",
+      "+"
+    ],
+    "Veritas Capital": [
+      55,
+      "2026-09-30",
+      "https://www.veritascapital.com/strategies/",
+      "+"
+    ],
+    "Roark Capital": [
+      41,
+      null,
+      "https://mob.roarkcapital.com/about",
+      ""
+    ],
+    "L Catterton": [
+      40,
+      null,
+      "https://www.lcatterton.com/",
+      "~"
+    ],
+    "NEA": [
+      35,
+      "2025-12-31",
+      "https://www.nea.com/news/press-releases/nea-names-philip-chopin-managing-director-head-of-europe-and-promotes-two-investors",
+      "+"
+    ],
+    "Strategic Value Partners": [
+      23,
+      null,
+      "https://www.svpglobal.com/?trk=organization_guest_main-feed-card-text",
+      "~"
+    ],
+    "American Securities": [
+      23,
+      null,
+      "https://www.american-securities.com/news/press-release/apollo-funds-reach-agreement-with-american-securities-to-acquire-trace3-a-leading-technology-solutions-provider-driving-adoption-of-next-generation-technology-and-ai/",
+      "~"
+    ],
+    "RedBird Capital": [
+      21,
+      null,
+      "https://redbirdcap.com/about/",
+      ""
+    ],
+    "Audax Private Equity": [
+      20.1,
+      "2026-07",
+      "https://audaxprivateequity.com/",
+      "",
+      "Regulatory AUM"
+    ],
+    "Sycamore Partners": [
+      18,
+      null,
+      "https://www.sycamorepartners.com/home",
+      "~"
+    ],
+    "Flagship Pioneering": [
+      14,
+      "2024-07",
+      "https://www.flagshippioneering.com/news/press-release/flagship-pioneering-unveils-etiome-to-pioneer-preemptive-healthcare?trk=article-ssr-frontend-pulse_little-text-block",
+      ""
+    ],
+    "Certares": [
+      6.4,
+      "2025-12-31",
+      "https://certares.com/news/certares-closes-single-asset-continuation-fund-of-guardian-alarm/",
+      "~",
+      "Regulatory AUM"
+    ],
+    "Left Lane": [
+      4,
+      null,
+      "https://www.leftlane.com/",
+      "+"
+    ],
+    "Collaborative Fund": [
+      1.8,
+      null,
+      "https://collabfund.com/about/craig-shapiro",
+      "+"
+    ],
+    "Denali Growth Partners": [
+      0.8,
+      "2026",
+      "https://events.ipem-market.com/e/ipem-global-2026/speaker/a38ae54a-12a6-f111-9b32-000d3a20b1f9/jesse-lane",
+      "+",
+      "Regulatory AUM"
+    ]
+  },
+  "other": {
+    "Act III Holdings": [
+      "$2B+",
+      "Investment vehicle size",
+      null,
+      "https://www.act3holdings.com/"
+    ],
+    "GTCR": [
+      "~$60B",
+      "Equity capital managed",
+      "2026-12",
+      "https://www.gtcr.com/gtcr-announces-15-7-billion-fund-xv/"
+    ],
+    "PSP Investments": [
+      "C$320.6B",
+      "Net AUM (CAD)",
+      "2026-03-31",
+      "https://www.investpsp.com/en/investors/"
+    ],
+    "Antin Infrastructure Partners": [
+      "€33B+",
+      "AUM (EUR)",
+      "2026-06",
+      "https://www.antin-ip.com/wp-content/uploads/2026/09/Availability-of-the-HY-2026-Financial-Report-PR.pdf#page=1"
+    ]
+  },
+  "deals": [
+    {
+      "id": 42,
+      "usdBillions": 0.332,
+      "date": "2021-07",
+      "type": "Purchase price",
+      "source": "https://www.bisnow.com/news/boston/multifamily/kkr-buys-seaport-residential-tower-from-crescent-heights-for-332m-109528",
+      "municipality": "Boston"
+    },
+    {
+      "id": 76,
+      "usdBillions": 0.2345,
+      "date": "2021-12",
+      "type": "Purchase price",
+      "source": "https://www.skanska.com/group/en/media/press-releases/2021/skanska-divests-the-office-building-two-drydock-in-boston-usa-for-usd-234.5m-about-sek-2.0-billion",
+      "municipality": "Boston"
+    },
+    {
+      "id": 48,
+      "usdBillions": 0.171,
+      "date": "2024-04",
+      "type": "Purchase price (joint acquisition)",
+      "source": "https://irei.com/news/hilton-boston-back-bay-sells-for-171m/",
+      "municipality": "Boston"
+    },
+    {
+      "id": 44,
+      "usdBillions": 0.26,
+      "date": "2026-10-27",
+      "type": "Foreclosure auction price",
+      "source": "https://www.bisnow.com/news/boston/office/rockpoint-holds-onto-downtown-office-tower-during-auction-for-260m",
+      "municipality": "Boston"
+    },
+    {
+      "id": 106,
+      "usdBillions": 1.7,
+      "date": "2022-12-01",
+      "type": "Land and real estate sale-leaseback",
+      "source": "https://investors.wynnresorts.com/news-releases/news-release-details/wynn-completes-previously-announced-17-billion-encore-boston",
+      "municipality": "Everett"
+    }
+  ]
+}

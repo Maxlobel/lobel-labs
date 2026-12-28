@@ -61,16 +61,6 @@ article{margin-top:24px}article h2{margin:24px 0 10px}article p{margin:12px 0}ar
 
 .group-note{font-size:12px;margin:0 0 8px;color:#687970}.owner h2 .badge{vertical-align:middle;letter-spacing:0}
 
-/* Comparable, shared-scale portfolio bars. No asset or market-share estimates. */
-.scale-note{font-size:12px;color:#63746a;margin:0 1px 11px}
-.owner>summary{align-items:flex-start;gap:12px;padding:18px}
-.owner-text{flex:1;min-width:0}
-.chevron{margin-top:7px}
-.footprint{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px;margin:9px 0 9px;max-width:480px}
-.scale{height:7px;background:#e8eee9;border-radius:10px;overflow:hidden}
-.scale>span{height:100%;display:block;border-radius:10px;background:#23846a}
-.connection-count{font-size:12px;font-weight:650;white-space:nowrap;font-variant-numeric:tabular-nums;color:#2f6150;min-width:92px;text-align:right}
-.grouped{display:flex}.grouped .connection-count{color:#6a756e;text-align:left}
 .company-chips{display:flex;align-items:center;flex-wrap:wrap;gap:5px;margin:0}
 .company-chip{display:inline-block;max-width:100%;overflow-wrap:anywhere;font-size:12px;line-height:1.3;background:#f2f5f1;border:1px solid #e2e9e2;padding:4px 8px;border-radius:5px;color:#344c40;font-weight:500}
 .company-chip.more{background:transparent;border-color:transparent;color:#566a60}
@@ -82,3 +72,31 @@ article{margin-top:24px}article h2{margin:24px 0 10px}article p{margin:12px 0}ar
 .branch .tree{padding-left:5px}
 .place small.peers{font-size:11px;color:#356a59;margin:3px 0 0}
 @media(max-width:480px){.owner>summary{padding:15px 13px}.footprint{gap:8px}.connection-count{font-size:11px;min-width:78px}.company-chip{font-size:11px;padding:4px 6px}.portfolio>.tree>li>.branch{padding:0 9px 3px}.branch-count{margin-left:0}.toolbar{font-size:12px}}
+
+/* Financial scale */
+.scale-note{font-size:12px;color:#61786c;margin:0 1px 10px;line-height:1.5}
+.scale-note strong{font-weight:650;color:#264b3d;display:block;font-size:13px}
+.scale-note span{display:block}
+.scale-key{display:flex;justify-content:space-between;color:#6a7d71;font-size:11px;font-variant-numeric:tabular-nums;margin:0 44px 7px 20px}
+#list{border-radius:14px;background:#fff}
+.owner>summary{align-items:flex-start;gap:16px;padding:21px 19px}
+.owner-text{flex:1;min-width:0}
+.owner h2{font-size:20px}
+.chevron{margin-top:8px}
+.financial-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px;margin:7px 0 3px}
+.financial-head strong{color:#146347;font-size:clamp(27px,5.2vw,35px);line-height:1.15;font-weight:650;letter-spacing:-.055em;font-variant-numeric:tabular-nums}
+.financial-head span{font-size:11px;color:#65786d;font-weight:600}
+.money-ruler{padding:6px 0 5px;margin:0 0 12px}
+.money-track{position:relative;height:6px;border-radius:5px;background:linear-gradient(90deg,#edf1eb,#cfe5d8);display:flex;justify-content:space-between;align-items:center}
+.money-track i{height:10px;width:1px;background:#aebfb3;position:relative}
+.money-track b{position:absolute;top:50%;width:13px;height:13px;border:2px solid white;box-shadow:0 0 0 1px #2b735a;background:#187555;border-radius:50%;transform:translate(-50%,-50%)}
+.financial-unavailable{font-size:12px;color:#687970;margin:8px 0 10px}
+.financial-source{font-size:12px;color:#607369;margin:0 0 15px;line-height:1.5;overflow-wrap:anywhere}
+.deal-box{background:#f1f6f1;border:1px solid #dce8df;border-radius:10px;padding:13px;margin:0 0 14px}
+.deal-box h3{font-size:13px;margin:0 0 9px;color:#2c5544}
+.deal{display:flex;align-items:flex-start;gap:12px;padding:8px 0;border-top:1px solid #dfe7df}
+.deal>strong{font-size:20px;letter-spacing:-.04em;white-space:nowrap;min-width:80px;color:#176247}
+.deal>div{min-width:0;font-size:13px;font-weight:600}
+.deal small{display:block;font-size:11px;font-weight:400;color:#65786d}
+.deal-box p{font-size:11px;color:#65786d;margin:6px 0 0}
+@media(max-width:480px){.owner>summary{padding:17px 14px;gap:12px}.owner h2{font-size:19px}.scale-key{margin-left:15px;margin-right:35px}.financial-head strong{font-size:29px}.deal>strong{min-width:66px;font-size:18px}}
