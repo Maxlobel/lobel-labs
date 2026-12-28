@@ -90,47 +90,38 @@ try:
 except Exception as e:print('::warning::Forecast archive',repr(e))
 hist.sort(key=lambda h:h['date'],reverse=True)
 print('Matched dates:',len(hist))
-# Keep the source reporting date. Do not renew it when a page is fetched again.
+# Parse each state's dated resort reports separately from model guidance.
 from bs4 import BeautifulSoup
 from zoneinfo import ZoneInfo
 import re, time
 today=now.astimezone(ZoneInfo("America/New_York")).date()
-bases=old.get("bases",{})
-def keep(name,lo,hi,dt,link):
-    if not 0 <= (today-dt).days <= 2 or not 0<int(lo)<=int(hi or lo)<=300:return
-    record=dict(low=int(lo),high=int(hi or lo),date=dt.isoformat(),link=link)
-    if bases.get(name,{}).get("date","")<=record["date"]:bases[name]=record
-def soup(link):
-    res=requests.get(link,timeout=7,headers={'User-Agent':'ForecastAudit (https://maxlobel.com/weather)'})
-    res.raise_for_status()
-    return BeautifulSoup(res.content,'html.parser')
-nh="https://www.skinh.com/conditions?resortType=AL"
-try:
-    doc=soup(nh)
-    for block in doc.select('h3,h2'):
-        label=block.get_text(" ",strip=True)
-        for name,st,*_ in sites:
-            if st!='NH' or not label.startswith(name):continue
-            for parent in block.parents:
-                raw=' '.join(parent.stripped_strings)
-                if raw.count('Last Updated')>1:break
-                m=re.search(r'Base:\s*(\d+)(?:\s*[-–]\s*(\d+))?\s*["″].*?Last Updated:\s*(\d+\.\d+\.\d+)',raw)
-                if m:
-                    keep(name,*m.groups()[:2],datetime.strptime(m[3],'%m.%d.%Y').date(),nh)
-                    break
-except Exception as err:print('Ski NH',repr(err))
-slugs='jay-peak-resort stowe-mountain-resort sugarbush-resort killington-resort mount-snow-resort loon-mountain-resort cannon-mountain wildcat-mountain bretton-woods sunday-river sugarloaf saddleback-mountain-resort wachusett-mountain-ski-area jiminy-peak-mountain-resort mohawk-mountain-ski-area yawgoo-valley-ski-area'.split()
-states=dict(VT='vermont',ME='maine',MA='massachusetts',CT='connecticut',RI='rhode-island',NH='new-hampshire')
-for (name,st,*_),slug in zip(sites,slugs):
-    if st=='NH' and bases.get(name,{}).get("link")==nh and bases[name]["date"]>=(today-timedelta(days=1)).isoformat():continue
-    link='https://snocountry.com/snow-report/'+states[st]+'/'+slug+'/'
+bases=old.get('bases') or json.loads((path.parent/'initial-bases.json').read_text())
+states=dict(VT='vermont',ME='maine',MA='massachusetts',CT='connecticut',RI='rhodeisland',NH='newhampshire')
+for state,slug in states.items():
+    link='https://www.skicentral.com/'+slug+'-skireport.html'
     try:
         time.sleep(1)
-        raw=' '.join(soup(link).stripped_strings)
-        m=re.search(r'Base Depth\s*(\d+)(?:\s*[-–]\s*(\d+))?\s*["″]',raw,re.I)
-        d=re.search(r'Updated on:\s*(\d+/\d+/\d+)',raw,re.I)
-        if m and d:keep(name,m[1],m[2],datetime.strptime(d[1],'%m/%d/%Y').date(),link)
-    except Exception as err:print(name,repr(err))
+        res=requests.get(link,timeout=12,headers={'User-Agent':'ForecastAudit (https://maxlobel.com/weather)'})
+        res.raise_for_status()
+        doc=BeautifulSoup(res.content,'html.parser')
+        raw=' '.join(' '.join(doc.stripped_strings).split())
+        segments=re.split(r'Last updated\s+(\d{4}-\d\d-\d\d)',raw,flags=re.I)
+        for k in range(1,len(segments)-1,2):
+            when,body=segments[k:k+2]
+            if not 0<=(today-datetime.fromisoformat(when).date()).days<=2:continue
+            before=segments[k-1][-210:]
+            matches=[(before.lower().rfind(name.lower()),name) for name,st,*_ in sites if st==state]
+            pos,name=max(matches)
+            if pos<0 or not re.match(r'^.{1,60}?\s+(?:open|closed|reopen|temp(?:orarily)? closed|weekends only)\b',before[pos:],re.I):continue
+            if bases.get(name,{}).get('date','')>when:continue
+            info=dict(date=when,link=link)
+            m=re.search(r'Percent[\s-]*Open\s*(\d+)\s*(?:[-–]\s*(\d+))?\s*["″]\s+(\d+|-)\s+(\d+%|-)',body[:180],re.I)
+            if 'closed for snow sports' in body[:190].lower():info.update(closed=True)
+            elif m and 0<int(m[1])<=int(m[2] or m[1])<=300:
+                info.update(low=int(m[1]),high=int(m[2] or m[1]))
+                if m[4]!='-' and int(m[4][:-1])<=100:info.update(pct=int(m[4][:-1]))
+            else:continue
+            bases[name]=dict(info,checked=now.isoformat())
+    except Exception as err:print('Base report',state,repr(err))
 bases={n:r for n,r in bases.items() if (today-datetime.fromisoformat(r["date"]).date()).days<=2}
-
 path.write_text(json.dumps(dict(sites=sites,bases=bases,drives=drives,routingAttempted=True,updated=now.isoformat(),outlook=outlook,history=hist[:30]),allow_nan=False,indent=1)+'\n')
