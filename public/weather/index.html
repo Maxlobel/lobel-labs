@@ -3,14 +3,15 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Forecast Audit · New England ski snow | Max Lobel</title>
-<meta name="description" content="Compare ski forecasters, TV stations and resort reports for the same New England storm.">
+<meta name="description" content="Pick a morning and drive distance from Boston. Rank New England ski areas by expected snowfall and compare local and TV forecasts.">
 <link rel="canonical" href="https://maxlobel.com/weather">
 <style>
 *{box-sizing:border-box}body{background:#f6f9fb;color:#132e44;margin:0;font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}main{max-width:850px;width:92%;margin:auto}nav,footer,.tools,.line{display:flex;align-items:center;justify-content:space-between;gap:10px}nav{height:65px}a{color:inherit;text-underline-offset:4px}nav a{text-decoration:none;font-weight:600;font-size:14px}small,footer,details{font-size:13px;color:#526c7e}header{position:relative;isolation:isolate;background:linear-gradient(#c9e4f7,#f9fcff);overflow:hidden;border-radius:20px;padding:29px 30px 60px}svg{position:absolute;bottom:0;left:0;width:100%;height:100%;z-index:-1}h1{font-size:clamp(32px,6vw,55px);letter-spacing:-.06em;line-height:1.12;margin:5px 0 10px}header b{font-size:11px;letter-spacing:.16em;text-transform:uppercase}p{margin:5px 0}button,select{font:inherit;cursor:pointer;color:inherit;background:transparent;border:0;min-height:42px;font-weight:550;font-size:14px}select{border:1px solid #c6d5de;padding:0 10px;border-radius:10px;background:#fff}button[aria-pressed=true]{background:white;box-shadow:0 1px 4px #213b5526;border-radius:8px}button:hover{color:#0764b3}.tabs{background:#e6edf2;border-radius:11px;padding:3px;display:flex}.tabs button{padding:0 17px}.tools{margin:22px 0 15px}.line{margin-bottom:12px;flex-wrap:wrap}.line strong{font-size:16px}.sheet{border:1px solid #dce6ed;overflow:hidden;border-radius:15px;background:white}table{width:100%;border-collapse:collapse;table-layout:fixed}th,td{border-bottom:1px solid #e4ebef;text-align:center;padding:12px 4px}tr:last-child td{border:0}th{background:#eff4f8;font-size:13px;font-weight:600;color:#405b71}th:first-child,td:first-child{width:39%;text-align:left;padding-left:20px}th button{font-size:13px;min-height:32px;padding:0;color:inherit}th[aria-sort=descending]{color:#025eaf}td{font-size:18px;font-weight:650;letter-spacing:-.025em}td:first-child{font-size:16px;font-weight:600}td small{margin-left:7px;font-size:11px;font-weight:500;letter-spacing:.04em}td span{display:inline-block;padding:5px 6px;min-width:65px;border-radius:8px}.dry{color:#75899a;font-weight:400}.light{background:#e3f3ff;color:#095e9e}.medium{background:#b6ddfb;color:#023f79}.deep{background:#065ca9;color:white}.fine{margin:12px 0 18px;color:#526c7e;font-size:13px}details{padding:16px 0;border-block:1px solid #d6e2e9}summary{font-weight:650;cursor:pointer}details p{margin-top:14px}footer{padding:24px 0 48px}#stale{font-size:14px;color:#8b420d}#historyDay{max-width:170px}.line select{font-size:13px}button:focus-visible,select:focus-visible{outline:3px solid #0077b5}
 @media(max-width:580px){header{padding:22px 16px 62px}header p{font-size:14px;max-width:230px}header svg{height:72%}.tabs button{font-size:13px;padding:0 10px}select{font-size:13px;padding:0 5px}th,td{padding:9px 1px}td{font-size:15px}th:first-child,td:first-child{width:37%;padding-left:11px}td:first-child{font-size:14px}td small{display:block;margin:0}td span{min-width:0;padding:5px;width:93%}th button,th{font-size:12px}.tools{gap:5px;flex-wrap:wrap}nav small,footer{font-size:12px}}
-.compare{margin:22px 0 24px}.compare h2,.outlook h2{font-size:21px;letter-spacing:-.04em;margin:0}.compare .line{margin-bottom:14px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}.group{background:white;border:1px solid #d8e4ee;border-radius:15px;overflow:hidden;min-width:0}.group h3{font-size:13px;padding:11px 17px;background:#edf2f6;margin:0}.pair .group:first-child h3{background:#ddf2ef;color:#0e5b54}.pair .group:last-child h3{background:#deedff;color:#164b83}.call,.missing{padding:14px 17px}.call+.call{border-top:1px solid #e7edf2}.call div{display:flex;gap:6px;justify-content:space-between;font-size:14px}.call a{font-weight:600;text-decoration:none}.call a:hover{text-decoration:underline}.call small{white-space:nowrap;font-size:12px}.call strong{display:block;font-size:21px;letter-spacing:-.035em;margin:5px 0 1px;line-height:1.2}.call p,.missing{font-size:13px;color:#51667a;margin:5px 0 0}.group details{padding:12px 17px;border-bottom:0}.group details .call{padding:13px 0}.group details .call div{font-size:14px;color:#132e44}.group details .call strong{color:#132e44}.compare .group{margin-top:10px}.compare .pair .group{margin:0}.compare select{color:#163e64;font-size:16px;max-width:100%}.compare .fine{line-height:1.5}.outlook{padding-top:20px;border-top:1px solid #d3dee6}.outlook .tools{margin-top:10px}.compare .line div small{display:block}.compare .line div{margin-right:auto}.compare a{color:#124e81} @media(max-width:570px){.pair{gap:7px}.call,.group details,.group h3{padding:11px 9px}.call div{display:block;font-size:13px}.call small{display:block;margin-top:2px}.call strong{font-size:18px}.call p{font-size:12px}.group h3{font-size:12px}.compare .line div{width:100%}.compare select{width:100%}.compare{margin-top:16px}.pair .group h3{min-height:56px;display:flex;align-items:center}.group details .call div{font-size:13px}}</style></head>
+.compare{margin:22px 0 24px}.compare h2,.outlook h2{font-size:21px;letter-spacing:-.04em;margin:0}.compare .line{margin-bottom:14px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}.group{background:white;border:1px solid #d8e4ee;border-radius:15px;overflow:hidden;min-width:0}.group h3{font-size:13px;padding:11px 17px;background:#edf2f6;margin:0}.pair .group:first-child h3{background:#ddf2ef;color:#0e5b54}.pair .group:last-child h3{background:#deedff;color:#164b83}.call,.missing{padding:14px 17px}.call+.call{border-top:1px solid #e7edf2}.call div{display:flex;gap:6px;justify-content:space-between;font-size:14px}.call a{font-weight:600;text-decoration:none}.call a:hover{text-decoration:underline}.call small{white-space:nowrap;font-size:12px}.call strong{display:block;font-size:21px;letter-spacing:-.035em;margin:5px 0 1px;line-height:1.2}.call p,.missing{font-size:13px;color:#51667a;margin:5px 0 0}.group details{padding:12px 17px;border-bottom:0}.group details .call{padding:13px 0}.group details .call div{font-size:14px;color:#132e44}.group details .call strong{color:#132e44}.compare .group{margin-top:10px}.compare .pair .group{margin:0}.compare select{color:#163e64;font-size:16px;max-width:100%}.compare .fine{line-height:1.5}.outlook{padding-top:20px;border-top:1px solid #d3dee6}.outlook .tools{margin-top:10px}.compare .line div small{display:block}.compare .line div{margin-right:auto}.compare a{color:#124e81} @media(max-width:570px){.pair{gap:7px}.call,.group details,.group h3{padding:11px 9px}.call div{display:block;font-size:13px}.call small{display:block;margin-top:2px}.call strong{font-size:18px}.call p{font-size:12px}.group h3{font-size:12px}.compare .line div{width:100%}.compare select{width:100%}.compare{margin-top:16px}.pair .group h3{min-height:56px;display:flex;align-items:center}.group details .call div{font-size:13px}}.modes{display:flex;margin:17px 0 19px;border-bottom:1px solid #d3e0e9;gap:24px}.modes button{border-bottom:3px solid transparent;color:#516c80;padding:0 1px;font-weight:650}.modes button[aria-pressed=true]{background:transparent;box-shadow:none;border-color:#146399;border-radius:0;color:#095784}.outlook{padding:0;border:0}#week{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:6px;margin:10px 0 14px}#week button{border:1px solid #d7e2e9;border-radius:12px;background:#fff;font-size:13px;line-height:1.3;padding:9px 0;min-width:0}#week button b{display:block;font-size:21px;letter-spacing:-.03em}#week button[aria-pressed=true]{background:#123956;color:white;border-color:#123956}#week button:hover{border-color:#1c567d}.filters{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:16px}.filters select{max-width:52%}#topline{font-size:21px;letter-spacing:-.035em;line-height:1.22;margin:0 0 6px}.skirow{display:grid;grid-template-columns:26px 1fr auto auto;align-items:center;gap:15px;padding:14px 18px;border-bottom:1px solid #e4ebef}.skirow:last-child{border:0}.skirow:first-child{background:#edf7ff}.num{color:#577186;text-align:center;font-weight:600;font-size:14px}.skirow h3{margin:0;font-size:17px;letter-spacing:-.025em}.skirow h3 small{font-size:12px;font-weight:500;letter-spacing:0}.route{display:inline-block;color:#476782;font-size:13px;text-decoration:none;padding:3px 0}.route:hover{text-decoration:underline}.skirow strong{font-size:24px;letter-spacing:-.055em;text-align:right}.skirow button{color:#0b5a8e;font-size:13px;padding:0 5px}.skirow button:hover{text-decoration:underline}.measure{height:5px;border-radius:9px;background:#e2ecf3;margin-top:5px;width:100px;overflow:hidden}.measure div{background:#237cba;height:100%;border-radius:9px}#ranked{margin-top:12px}#week[hidden],.filters[hidden],.modes[hidden]{display:none}#source{overflow-wrap:anywhere}.subhead{display:flex;align-items:center;justify-content:space-between;gap:6px}#caption{font-size:12px}#note{margin:5px 0 0}.routes{font-size:12px;color:#51667a;margin:12px 0 16px}#stale{margin-bottom:7px}
+@media(max-width:570px){.modes{gap:0;justify-content:space-between;margin:10px 0 15px}.modes button{font-size:13px}.skirow{padding:11px 7px;grid-template-columns:18px 1fr auto auto;gap:7px}.skirow h3{font-size:15px}.skirow h3 small{font-size:11px}.skirow strong{font-size:21px}.skirow button{font-size:12px;padding:0 2px}.measure{width:54px}.num,.route{font-size:12px}#week{gap:3px}#week button{font-size:11px;border-radius:9px}#week button b{font-size:18px}.subhead b{font-size:14px}#caption{font-size:11px}.filters select{font-size:13px}#topline{font-size:19px}}</style></head>
 <body><main><nav><a href="/#projects">← Max Lobel</a><small>Forecast Audit</small></nav>
-<header><b>New England &nbsp; / &nbsp; Ski report</b><h1>Who’s calling for snow?</h1><p>Local forecasters and TV stations, side by side.</p>
+<header><b>New England &nbsp; / &nbsp; Ski report</b><h1>Where should I ski?</h1><p>Find the most fresh snow within driving distance of Boston.</p>
 <svg viewBox="0 0 850 200" preserveAspectRatio="none" aria-hidden="true">
 <circle cx="735" cy="59" r="28" fill="#fff9dd"/>
 <path fill="#b0cee3" d="M0 180L90 156 150 163 211 143 267 157 360 124 443 145 544 99 577 110 641 76 682 96 756 64 850 103V200H0"/>
@@ -19,21 +20,33 @@
 <path fill="#416e97" d="M0 168L81 162 133 169 202 158 280 177 333 171 408 183 518 163 630 179 757 138 850 145V200H0"/>
 <path fill="#183f63" d="M0 183L77 177 155 187 288 190 412 185 461 194 580 186 678 166 730 168 812 139 850 126V200H0"/>
 </svg></header>
-<section class="compare">
+<div class="modes" id="modes"><button id="rank" aria-pressed="true">Most snow</button><button id="compare" aria-pressed="false">Forecasters</button><button id="past" aria-pressed="false">Past snowfall</button></div>
+<section class="compare" id="comparison" hidden>
 <div class="line"><div><h2>December 28 &amp; 29, 2026</h2><small>Nor’easter · Forecasts collected through Dec 27</small></div>
 <select id="mountain" aria-label="Choose a ski area"></select></div>
 <div id="comparisons" aria-live="polite"></div>
 <p class="fine">This storm comparison was compiled by hand. Links open the original sources, some of which update in place. Regional outlooks cover a wider area than the selected mountain. Different elevations and time periods make a single accuracy ranking misleading.</p>
-</section><section class="outlook"><h2>Daily model forecast</h2><small>GFS snowfall estimates for 16 ski areas</small>
-<div class="tools"><div class="tabs"><button id="next" aria-pressed="true">Forecast</button><button id="past" aria-pressed="false">Past GFS</button></div>
-<select id="state" aria-label="Filter mountains by state"><option value="">All states</option></select></div>
-<div id="stale" role="status"></div><div class="line"><strong id="title">Loading snowfall…</strong><select hidden id="historyDay" aria-label="Snowfall period ending"></select><small id="caption"></small></div>
-<div class="sheet"><table aria-label="New England mountain snowfall in inches"><thead id="head"></thead><tbody id="body"></tbody></table></div>
+</section><section id="outlook" class="outlook">
+<div id="forecast">
+<div class="subhead"><b>Pick a ski morning</b><small id="caption"></small></div>
+<div id="week" aria-label="Ski mornings"></div>
+<div class="filters" id="filters">
+<select id="radius" aria-label="Maximum driving distance from Boston"><option value="">Any drive from Boston</option><option value="100">Within 100 miles</option><option value="150">Within 150 miles</option><option value="200">Within 200 miles</option></select>
+<select id="state" aria-label="State"><option value="">All states</option></select></div>
+<div id="stale" role="status"></div>
+<h2 id="topline" aria-live="polite">Loading snowfall…</h2>
 <p class="fine" id="note"></p>
+<div class="sheet" id="ranked"></div>
+<p class="routes">Tap a distance for directions. Compare opens the Dec 28 and 29 storm reports. Check lift and road conditions before leaving.</p>
+</div>
+<div id="history" hidden>
+<div class="line"><strong>GFS vs. NOAA estimates</strong><select id="historyDay" aria-label="Snowfall period ending"></select></div>
+<div class="sheet"><table aria-label="New England mountain snowfall in inches"><thead><tr><th>Mountain</th><th>GFS</th><th>NOAA</th><th>Gap</th></tr></thead><tbody id="body"></tbody></table></div>
+<p class="fine">Snowfall in inches for the 24 hours ending at 12 UTC. NOAA estimates are regional, not measurements at the lifts.</p></div>
 <details><summary>Where do the numbers come from?</summary>
-<p>Each column covers 24 hours ending at 12 UTC, which is 7 am Eastern in winter and 8 am in summer. The first forecast can include hours that have already passed. The snowiest morning across all mountains sets the initial sort order. A blank dash means missing data. Trace means less than half an inch.</p>
+<p>Each morning covers 24 hours ending at 12 UTC, which is 7 am Eastern in winter and 8 am in summer. The first forecast can include hours that have already passed. The snowiest morning across all mountains sets the initial sort order. A blank dash means missing data. Trace means less than 0.05 inches. Equal displayed totals share a rank. Longer range forecasts are less certain.</p><p>Mileage is an approximate one way driving distance from central Boston to the road near each ski area’s forecast point. Parking lots and actual routes vary. Routing by <a href="https://project-osrm.org/">OSRM</a> with data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p>
 <p>Forecasts use the GFS global model via <a href="https://open-meteo.com/en/docs">Open Meteo</a>. Local elevation, wind and terrain can change snowfall dramatically within a model grid cell. Nearby areas may share a forecast. Check the resort for lift status and trail conditions.</p>
-<p>“Past GFS” compares the <a href="https://open-meteo.com/en/docs/previous-runs-api">archived forecast</a> for each hour made about 48 hours ahead with <a href="https://www.nohrsc.noaa.gov/snowfall/">NOAA’s gridded snowfall estimate</a> over the same day. These hourly forecasts can come from different runs. NOAA estimates can change as reports arrive. These are area estimates, not resort measurements. The gap is the absolute difference before rounding.</p>
+<p>“Past snowfall” compares the <a href="https://open-meteo.com/en/docs/previous-runs-api">archived forecast</a> for each hour made about 48 hours ahead with <a href="https://www.nohrsc.noaa.gov/snowfall/">NOAA’s gridded snowfall estimate</a> over the same day. These hourly forecasts can come from different runs. NOAA estimates can change as reports arrive. These are area estimates, not resort measurements. The gap is the absolute difference before rounding.</p>
 <p id="source"></p></details></section><footer><a href="/weather/airports.html">Airport temperature study</a><a href="/weather/snow.json">Snow data</a></footer></main><script>
 (()=>{
 const names=['Jay Peak','Stowe','Sugarbush','Killington','Mount Snow','Loon','Cannon','Wildcat','Bretton Woods','Sunday River','Sugarloaf','Saddleback','Wachusett','Jiminy Peak','Mohawk Mountain','Yawgoo Valley'];
@@ -106,51 +119,101 @@ function cell(n,detail=false){
  const shade=detail?'':n>=6?'deep':n>=3?'medium':n>=.5?'light':'dry';
  return '<td><span class="'+shade+'">'+amount(n,detail)+'</span></td>';
 }
-let report,historyMode=false,sort=0,days=[];
+let report,days=[],active,mode='rank',expired=false;
+const url=new URL(location.href);
+const morning=d=>new Date(d+'T12:00Z');
+function routes(){
+ const limit=+$('radius').value;
+ return report.sites.map(([name,state],i)=>({i,name,state,miles:report.drives?.[name]?.[1]}))
+ .filter(r=>(!$('state').value||$('state').value===r.state)&&(!limit||r.miles<=limit));
+}
+function ranked(d){
+ return routes().map(r=>({...r,n:report.outlook[d][r.i]}))
+ .sort((a,b)=>(b.n??-1)-(a.n??-1)||(a.miles??Infinity)-(b.miles??Infinity)||a.name.localeCompare(b.name));
+}
+function snow(n){return !val(n)?'—':n===0?'0″':n<.05?'Trace':n.toFixed(1).replace(/\.0$/,'')+'″'}
+function replaceURL(){
+ if(mode!=='compare')url.searchParams.delete('ski');
+ if(active)url.searchParams.set('day',active);
+ for(const key of ['state','radius']){
+  if($(key).value)url.searchParams.set(key,$(key).value);else url.searchParams.delete(key)
+ }
+ if(mode==='past')url.searchParams.set('past','1');else url.searchParams.delete('past');
+ window.history.replaceState(null,'',url);
+}
+function switchTo(m){
+ mode=m;
+ for(const key of ['rank','compare','past'])$(key).setAttribute('aria-pressed',String(key===m));
+ $('comparison').hidden=m!=='compare';
+ $('outlook').hidden=m==='compare';
+ $('forecast').hidden=m!=='rank';
+ $('history').hidden=m!=='past';
+ if(m==='compare')url.searchParams.set('ski',$('mountain').value);
+ if(report&&m!=='compare')render();
+ replaceURL();
+}
+function compare(id){
+ $('mountain').value=String(id);$('mountain').onchange();
+ switchTo('compare');$('modes').scrollIntoView({block:'start'});$('mountain').focus({preventScroll:true});
+}
 function render(){
- const state=$('state').value;
- const h=report.history.find(o=>o.date===$('historyDay').value);
- const past=historyMode&&h;
- $('past').setAttribute('aria-pressed',String(!!past));
- $('next').setAttribute('aria-pressed',String(!past));
- $('historyDay').hidden=!past;
- const hour=new Date((past?h.date:days[0])+'T12:00Z').toLocaleString('en-US',{timeZone:'America/New_York',hour:'numeric'}).toLowerCase().replace(' ','');
- $('title').textContent=past?'24 hours ending at '+hour+' ET':'New snow by '+hour+' ET';
- $('caption').textContent=past?'':'Updated '+local(report.updated)+' ET';
- $('note').textContent=past?'Inches of snow. NOAA estimates snowfall near the mountain. Gap shows how far the forecast missed.':'Inches over each 24 hours. Tap a morning to sort. The first period is already underway.';
- $('source').innerHTML=past?'<a href="'+h.url+'">NOAA data for '+summary(h.date)+' (NetCDF)</a>':'';
- const cols=past?['Forecast','NOAA','Gap']:days.map(d=>dateLabel(d));
- $('head').innerHTML='<tr><th scope="col">Mountain</th>'+cols.map((c,i)=>past?'<th scope="col">'+c+'</th>':'<th scope="col" aria-sort="'+(i===sort?'descending':'none')+'"><button data-col="'+i+'" aria-label="Sort by '+summary(days[i])+'">'+c+(i===sort?' ↓':'')+'</button></th>').join('')+'</tr>';
- const rows=report.sites.map(([name,region],i)=>{
-  const a=past?h.forecast[i]:null,b=past?h.amount[i]:null;
-  const values=past?[a,b,val(a)&&val(b)?Math.abs(a-b):null]:days.map(d=>report.outlook[d][i]);
-  return {name,region,values,key:values[past?1:sort]??-1};
- }).filter(r=>!state||r.region===state).sort((a,b)=>b.key-a.key||a.name.localeCompare(b.name));
- $('body').innerHTML=rows.map(r=>'<tr><td>'+r.name+'<small>'+r.region+'</small></td>'+r.values.map(n=>cell(n,!!past)).join('')+'</tr>').join('');
+ if(mode==='past'){
+  const h=report.history.find(h=>h.date===$('historyDay').value);
+  if(!h)return;
+  $('source').innerHTML='<a href="'+h.url+'">NOAA snowfall data for '+summary(h.date)+' (NetCDF)</a>';
+  $('body').innerHTML=report.sites.map(([name,state],i)=>({name,state,a:h.forecast[i],b:h.amount[i]})).sort((a,b)=>(b.b??-1)-(a.b??-1)).map(r=>'<tr><td>'+r.name+'<small>'+r.state+'</small></td>'+[r.a,r.b,val(r.a)&&val(r.b)?Math.abs(r.a-r.b):null].map(n=>cell(n,true)).join('')+'</tr>').join('');
+  return;
+ }
+ $('source').innerHTML='';
+ if(expired)return;
+ const list=ranked(active),first=list.find(r=>val(r.n)),peak=first?.n||0;
+ $('week').innerHTML=days.map(d=>'<button data-day="'+d+'" aria-label="'+summary(d)+'" aria-pressed="'+(active===d)+'">'+dateLabel(d,{weekday:'short'})+'<b>'+morning(d).getUTCDate()+'</b></button>').join('');
+ const time=morning(active).toLocaleString('en-US',{timeZone:'America/New_York',hour:'numeric'}).toLowerCase();
+ const ties=list.filter(r=>val(r.n)&&snow(r.n)===snow(peak));
+ $('topline').textContent=!list.length?'No mountains match these filters':!first?'Snowfall data unavailable':peak<.5?'Less than half an inch expected':ties.length>1?ties.length+' mountains lead with '+snow(peak):first.name+' leads with '+snow(peak);
+ $('note').textContent='GFS model · 24 hours ending '+summary(active)+' at '+time+' ET.'+(morning(active)-Date.now()<86400000?' Includes hours already past.':morning(active)-Date.now()>72*3600000?' Early outlook. Totals can change.':'');
+ $('ranked').hidden=!list.length;
+ $('ranked').innerHTML=list.map((r,i)=>{
+  const destination=encodeURIComponent(r.name+' ski area, '+r.state);
+  const rank=val(r.n)?list.findIndex(t=>snow(t.n)===snow(r.n))+1:'';
+  return '<div class="skirow"><span class="num">'+rank+'</span><div><h3>'+r.name+' <small>'+r.state+'</small></h3><a class="route" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&origin=Boston%2C+MA&destination='+destination+'&travelmode=driving">'+(r.miles?'~'+r.miles+' mi':'Route')+' from Boston ↗</a></div><strong>'+snow(r.n)+'<div class="measure"><div style="width:'+(val(r.n)?100*r.n/Math.max(peak,1):0)+'%"></div></div></strong><button data-ski="'+r.i+'" aria-label="Compare forecasters for '+r.name+' for the December 28 and 29 storm">Compare ›</button></div>';
+ }).join('');
 }
-function init(data){
- report=data;
- days=Object.keys(report.outlook).sort().filter(d=>Date.parse(d+'T12:00Z')>Date.now());
- const stale=Date.now()-Date.parse(data.updated)>14*3600000;
- if(!days.length){if(!report.history.length) throw Error();days=Object.keys(report.outlook).sort();historyMode=true;$('next').disabled=true;$('stale').textContent='Forecast expired. Check back for the next refresh.'}
- else if(stale)$('stale').textContent='The forecast is delayed. Check the update time below.';
- const peaks=days.map(d=>Math.max(...report.outlook[d]));
- sort=peaks.indexOf(Math.max(...peaks));
- for(const s of [...new Set(data.sites.map(r=>r[1]))].sort())$('state').add(new Option(s,s));
- for(const h of report.history)$('historyDay').add(new Option(summary(h.date),h.date));
- $('past').disabled=!report.history.length;
- $('state').onchange=$('historyDay').onchange=render;
- $('next').onclick=()=>{historyMode=false;render()};
- $('past').onclick=()=>{historyMode=true;render()};
- $('head').onclick=e=>{
-  if(e.target.dataset.col===undefined)return;
-  sort=Number(e.target.dataset.col);render();
-  $('head').querySelector('[aria-sort="descending"] button').focus({preventScroll:true});
- };
- render();
+function init(d){
+ report=d;
+ days=Object.keys(d.outlook).sort().filter(k=>morning(k)>Date.now());
+ expired=!days.length;
+ $('caption').textContent='Updated '+local(d.updated)+' ET';
+ for(const s of [...new Set(d.sites.map(r=>r[1]))].sort())$('state').add(new Option(s,s));
+ for(const key of ['state','radius']){
+  const value=url.searchParams.get(key);
+  if(value&&Array.from($(key).options).some(o=>o.value===value))$(key).value=value;
+  $(key).onchange=()=>{render();replaceURL()};
+ }
+ for(const h of d.history)$('historyDay').add(new Option(summary(h.date),h.date));
+ $('past').disabled=!d.history.length;
+ $('historyDay').onchange=render;
+ if(expired){
+  $('topline').textContent='Forecast expired. Please check back after the next update.';
+  $('filters').hidden=true;
+ }else{
+  if(Date.now()-Date.parse(d.updated)>14*3600000)$('stale').textContent='Delayed update. Check the forecast time.';
+  active=days.includes(url.searchParams.get('day'))?url.searchParams.get('day'):days.reduce((best,k)=>(ranked(k)[0]?.n??-1)>(ranked(best)[0]?.n??-1)?k:best);
+ }
+ switchTo(mode);
 }
+$('week').onclick=e=>{
+ const d=e.target.closest('button')?.dataset.day;
+ if(days.includes(d)){active=d;render();replaceURL();$('week').querySelector('[aria-pressed=true]').focus({preventScroll:true})}
+};
+$('ranked').onclick=e=>{if(e.target.dataset.ski!==undefined)compare(+e.target.dataset.ski)};
+$('past').disabled=true;
+for(const key of ['rank','compare','past'])$(key).onclick=()=>switchTo(key);
+$('mountain').addEventListener('change',()=>url.searchParams.set('ski',$('mountain').value));
+switchTo(url.searchParams.has('ski')?'compare':url.searchParams.has('past')?'past':'rank');
 fetch('/weather/snow.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(init).catch(()=>{
- $('title').textContent='Snow report unavailable';
+ $('topline').textContent='Snow report unavailable';
  $('note').innerHTML='<a href="/weather">Try loading again</a>';
+ $('filters').hidden=true;
 });
 </script></body></html>
