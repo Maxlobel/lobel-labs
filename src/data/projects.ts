@@ -20,6 +20,18 @@ export type Project = {
 };
 export const projects: Project[] = [
   {
+    slug: "forecast-audit",
+    title: "Forecast Audit",
+    category: "Personal project · Weather analytics",
+    status: "Beta",
+    summary: "Which forecast came closest? Compare three weather models and an experimental blend against airport readings across New England.",
+    problem: "A weather app changes its forecast throughout the day. How accurate was the prediction you saw two days ago?",
+    contribution: "Matched archived temperature forecasts to airport observations and tested a blend that corrects for recent errors.",
+    current: "Six stations with 24, 48 and 72 hour comparisons, daily data downloads and a Boston storm report.",
+    tools: ["JavaScript", "Open Meteo", "Iowa Mesonet"],
+    href: "/weather",
+  },
+  {
     slug: "apres-boston",
     title: "Après Boston",
     category: "Personal project · Community",

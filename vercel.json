@@ -13,6 +13,10 @@
   ],
   "rewrites": [
     {
+      "source": "/weather",
+      "destination": "/weather/index.html"
+    },
+    {
       "source": "/projects/the-cure-club",
       "destination": "/projects/the-cure-club/index.html"
     },
@@ -25,7 +29,7 @@
       "destination": "/projects/clockmeister/index.html"
     },
     {
-      "source": "/((?!api/|assets/|projects/the-cure-club/|projects/apres-boston/|projects/clockmeister/).*)",
+      "source": "/((?!api/|weather/|assets/|projects/the-cure-club/|projects/apres-boston/|projects/clockmeister/).*)",
       "destination": "/index.html"
     }
   ],
