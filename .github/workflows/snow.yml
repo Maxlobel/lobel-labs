@@ -1,0 +1,26 @@
+name: Mountain snowfall
+on:
+  schedule:
+    - cron: '35 10,17,23 * * *'
+  workflow_dispatch:
+  push:
+    paths: ['scripts/snow.py', '.github/workflows/snow.yml']
+permissions:
+  contents: write
+concurrency: mountain-reports
+jobs:
+  snow:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m pip install requests netCDF4 numpy
+      - run: python scripts/snow.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/weather/snow.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh mountain snowfall"
+          git pull --rebase origin main
+          git push origin HEAD:main
