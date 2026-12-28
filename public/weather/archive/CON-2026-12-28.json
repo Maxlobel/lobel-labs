@@ -1,0 +1,37 @@
+{
+  "station": "CON",
+  "coords": [
+    43.2027,
+    -71.5023
+  ],
+  "url": "https://api.weather.gov/gridpoints/GYX/35,30/forecast/hourly",
+  "updateTime": "2026-12-27T18:17:05+00:00",
+  "generatedAt": "2026-12-28T00:23:25+00:00",
+  "captured": "2026-12-28T00:23:25.755Z",
+  "forecasts": [
+    {
+      "valid": "2026-12-28T18:00:00.000Z",
+      "temperatureF": 40
+    },
+    {
+      "valid": "2026-12-29T18:00:00.000Z",
+      "temperatureF": 40
+    },
+    {
+      "valid": "2026-12-30T18:00:00.000Z",
+      "temperatureF": 33
+    },
+    {
+      "valid": "2026-12-31T18:00:00.000Z",
+      "temperatureF": 36
+    },
+    {
+      "valid": "2027-01-01T18:00:00.000Z",
+      "temperatureF": 36
+    },
+    {
+      "valid": "2027-01-02T18:00:00.000Z",
+      "temperatureF": 33
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "station": "PWM",
+  "coords": [
+    43.6425,
+    -70.3044
+  ],
+  "url": "https://api.weather.gov/gridpoints/GYX/71,57/forecast/hourly",
+  "updateTime": "2026-12-27T18:17:05+00:00",
+  "generatedAt": "2026-12-28T00:23:24+00:00",
+  "captured": "2026-12-28T00:23:24.914Z",
+  "forecasts": [
+    {
+      "valid": "2026-12-28T18:00:00.000Z",
+      "temperatureF": 42
+    },
+    {
+      "valid": "2026-12-29T18:00:00.000Z",
+      "temperatureF": 44
+    },
+    {
+      "valid": "2026-12-30T18:00:00.000Z",
+      "temperatureF": 36
+    },
+    {
+      "valid": "2026-12-31T18:00:00.000Z",
+      "temperatureF": 35
+    },
+    {
+      "valid": "2027-01-01T18:00:00.000Z",
+      "temperatureF": 36
+    },
+    {
+      "valid": "2027-01-02T18:00:00.000Z",
+      "temperatureF": 33
+    }
+  ]
+}
