@@ -33,7 +33,7 @@ function buildPortfolios(records){
   byOwner.get(path.root).push(path);
  }
  return [...byOwner].map(([name,paths])=>({name,paths,count:uniquePlaces(paths).length})).sort((a,b)=>
-  Number(a.name==='Ownership unknown')-Number(b.name==='Ownership unknown')||b.count-a.count||a.name.localeCompare(b.name));
+  (['Local or individual owner','Ownership unknown'].indexOf(a.name)+1)-(['Local or individual owner','Ownership unknown'].indexOf(b.name)+1)||b.count-a.count||a.name.localeCompare(b.name));
 }
 function matchesPath(x){
  const p=x.p, firm=params.get('firm'), area=params.get('area'), category=params.get('category'), type=params.get('type'), q=clean($('query').value);
@@ -64,7 +64,10 @@ function render(){
  $('list').innerHTML=visible.map(g=>{
   const places=uniquePlaces(g.paths), names=places.map(p=>p.name), preview=names.slice(0,3).join(' · '), rest=names.length-3;
   const isOpen=scoped||openOwners.has(g.name);
-  return '<details class="owner" data-owner="'+esc(g.name)+'" '+(isOpen?'open':'')+'><summary><div class="owner-text"><h2>'+esc(g.name)+'</h2><span class="preview">'+esc(preview)+(rest>0?' · +'+rest:'')+'</span></div><span class="chevron" aria-hidden="true"></span></summary><div class="portfolio">'+tree(g.paths)+'</div></details>';
+  const groupName=g.name==='Local or individual owner'?'Local and individual owners':g.name;
+  const groupNote=g.name==='Local or individual owner'?'<p class="group-note">Independent owners grouped for privacy. These businesses do not necessarily share an owner.</p>':'';
+  const pending=g.paths.every(x=>['s','seller'].includes(x.edges[0]?.rel))?' <span class="badge" data-rel="s">Pending sale</span>':'';
+  return '<details class="owner" data-owner="'+esc(g.name)+'" '+(isOpen?'open':'')+'><summary><div class="owner-text"><h2>'+esc(groupName)+pending+'</h2><span class="preview">'+esc(preview)+(rest>0?' · +'+rest:'')+'</span></div><span class="chevron" aria-hidden="true"></span></summary><div class="portfolio">'+groupNote+tree(g.paths)+'</div></details>';
  }).join('')||'<p class="empty">No matching owners or businesses. Try a different name.</p>';
  if(scoped&&!visible.length)$('context').textContent='No matches';
  else if(scoped)$('context').textContent=[params.get('firm'),params.get('area'),params.get('category'),params.get('type')&&labels[params.get('type')]].filter(Boolean).join(' · ')||'Search results';
