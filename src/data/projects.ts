@@ -20,6 +20,18 @@ export type Project = {
 };
 export const projects: Project[] = [
   {
+    slug: "who-owns-boston",
+    title: "Who Owns Boston?",
+    category: "Personal project · Local research",
+    status: "Beta",
+    summary: "Search Boston businesses and buildings to see who owns them, who invested and where the paper trail ends.",
+    problem: "Which companies are behind familiar names in Boston?",
+    contribution: "Connected places and brands to dated sources and mapped individual properties.",
+    current: "A searchable directory of selected records across Greater Boston.",
+    tools: ["Leaflet", "OpenStreetMap", "JavaScript"],
+    href: "/who-owns-boston",
+  },
+  {
     slug: "forecast-audit",
     title: "Forecast Audit",
     category: "Personal project · Skiing",

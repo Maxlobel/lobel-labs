@@ -1,5 +1,6 @@
 import {
   ArrowUpRight,
+  MapPin,
   CloudSun,
   Fish,
   Mountain,
@@ -10,7 +11,7 @@ import {
 import { projects } from "@/data/projects";
 import { site } from "@/lib/site";
 import { Button } from "@/components/ui/button";
-const icons = [CloudSun, Mountain, Fish, Code2, Clock3];
+const icons = [MapPin, CloudSun, Mountain, Fish, Code2, Clock3];
 export default function ProjectsSection() {
   return (
     <section
