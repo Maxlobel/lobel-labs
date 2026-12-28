@@ -1,0 +1,25 @@
+name: Record New England forecasts
+on:
+  schedule:
+    - cron: '19 16 * * *'
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/weather.yml', 'scripts/weather.mjs']
+permissions:
+  contents: write
+concurrency: weather-archive
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/weather.mjs
+      - name: Save dated public data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/weather/archive
+          git diff --cached --quiet && exit 0
+          git commit -m "Archive New England forecast snapshots"
+          git push origin HEAD:main
