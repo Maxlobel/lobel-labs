@@ -11,10 +11,10 @@ concurrency: mountain-reports
 jobs:
   snow:
     runs-on: ubuntu-latest
-    timeout-minutes: 6
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - run: python -m pip install requests netCDF4 numpy
+      - run: python -m pip install requests netCDF4 numpy beautifulsoup4
       - run: python scripts/snow.py
       - run: |
           git config user.name "github-actions[bot]"

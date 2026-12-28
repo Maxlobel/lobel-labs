@@ -23,7 +23,7 @@ def models(past):
     r=get(f"https://{host}.open-meteo.com/v1/forecast",
           latitude=','.join(str(s[2]) for s in sites),longitude=','.join(str(s[3]) for s in sites),
           hourly=field,models="gfs_global",timezone="UTC",precipitation_unit="inch",
-          start_date=date(anchor-5*day if past else anchor),end_date=date(anchor if past else anchor+7*day))
+          start_date=date(anchor-19*day if past else anchor),end_date=date(anchor if past else anchor+7*day))
     result=r.json()
     assert len(result)==len(sites)
     rows=[]
@@ -77,7 +77,8 @@ if not drives and not old.get("routingAttempted"):
         print('::warning::Routing unavailable',repr(err))
 try:
     prev=models(True)
-    for i in range(4):
+    for i in range(18):
+        if i>=5 and any(h["date"]==date(anchor-i*day) for h in hist):continue
         t=anchor-i*day
         try:
             real,url=observed(t)
@@ -89,4 +90,47 @@ try:
 except Exception as e:print('::warning::Forecast archive',repr(e))
 hist.sort(key=lambda h:h['date'],reverse=True)
 print('Matched dates:',len(hist))
-path.write_text(json.dumps(dict(sites=sites,drives=drives,routingAttempted=True,updated=now.isoformat(),outlook=outlook,history=hist[:30]),allow_nan=False,indent=1)+'\n')
+# Keep the source reporting date. Do not renew it when a page is fetched again.
+from bs4 import BeautifulSoup
+from zoneinfo import ZoneInfo
+import re, time
+today=now.astimezone(ZoneInfo("America/New_York")).date()
+bases=old.get("bases",{})
+def keep(name,lo,hi,dt,link):
+    if not 0 <= (today-dt).days <= 2 or not 0<int(lo)<=int(hi or lo)<=300:return
+    record=dict(low=int(lo),high=int(hi or lo),date=dt.isoformat(),link=link)
+    if bases.get(name,{}).get("date","")<=record["date"]:bases[name]=record
+def soup(link):
+    res=requests.get(link,timeout=7,headers={'User-Agent':'ForecastAudit (https://maxlobel.com/weather)'})
+    res.raise_for_status()
+    return BeautifulSoup(res.content,'html.parser')
+nh="https://www.skinh.com/conditions?resortType=AL"
+try:
+    doc=soup(nh)
+    for block in doc.select('h3,h2'):
+        label=block.get_text(" ",strip=True)
+        for name,st,*_ in sites:
+            if st!='NH' or not label.startswith(name):continue
+            for parent in block.parents:
+                raw=' '.join(parent.stripped_strings)
+                if raw.count('Last Updated')>1:break
+                m=re.search(r'Base:\s*(\d+)(?:\s*[-–]\s*(\d+))?\s*["″].*?Last Updated:\s*(\d+\.\d+\.\d+)',raw)
+                if m:
+                    keep(name,*m.groups()[:2],datetime.strptime(m[3],'%m.%d.%Y').date(),nh)
+                    break
+except Exception as err:print('Ski NH',repr(err))
+slugs='jay-peak-resort stowe-mountain-resort sugarbush-resort killington-resort mount-snow-resort loon-mountain-resort cannon-mountain wildcat-mountain bretton-woods sunday-river sugarloaf saddleback-mountain-resort wachusett-mountain-ski-area jiminy-peak-mountain-resort mohawk-mountain-ski-area yawgoo-valley-ski-area'.split()
+states=dict(VT='vermont',ME='maine',MA='massachusetts',CT='connecticut',RI='rhode-island',NH='new-hampshire')
+for (name,st,*_),slug in zip(sites,slugs):
+    if st=='NH' and bases.get(name,{}).get("link")==nh and bases[name]["date"]>=(today-timedelta(days=1)).isoformat():continue
+    link='https://snocountry.com/snow-report/'+states[st]+'/'+slug+'/'
+    try:
+        time.sleep(1)
+        raw=' '.join(soup(link).stripped_strings)
+        m=re.search(r'Base Depth\s*(\d+)(?:\s*[-–]\s*(\d+))?\s*["″]',raw,re.I)
+        d=re.search(r'Updated on:\s*(\d+/\d+/\d+)',raw,re.I)
+        if m and d:keep(name,m[1],m[2],datetime.strptime(d[1],'%m/%d/%Y').date(),link)
+    except Exception as err:print(name,repr(err))
+bases={n:r for n,r in bases.items() if (today-datetime.fromisoformat(r["date"]).date()).days<=2}
+
+path.write_text(json.dumps(dict(sites=sites,bases=bases,drives=drives,routingAttempted=True,updated=now.isoformat(),outlook=outlook,history=hist[:30]),allow_nan=False,indent=1)+'\n')
