@@ -23,7 +23,7 @@ def models(past):
     r=get(f"https://{host}.open-meteo.com/v1/forecast",
           latitude=','.join(str(s[2]) for s in sites),longitude=','.join(str(s[3]) for s in sites),
           hourly=field,models="gfs_global",timezone="UTC",precipitation_unit="inch",
-          start_date=date(anchor-5*day if past else anchor),end_date=date(anchor if past else anchor+3*day))
+          start_date=date(anchor-5*day if past else anchor),end_date=date(anchor if past else anchor+7*day))
     result=r.json()
     assert len(result)==len(sites)
     rows=[]
@@ -55,8 +55,26 @@ path=Path('public/weather/snow.json')
 old=json.loads(path.read_text()) if path.exists() else {}
 hist=old.get('history',[]) if old.get('sites')==sites else []
 live=models(False)
-outlook={date(anchor+i*day):totals(live,anchor+i*day) for i in range(1,4)}
-assert all(any(n is not None for n in row) for row in outlook.values())
+outlook={date(anchor+i*day):totals(live,anchor+i*day) for i in range(1,8)}
+outlook={d:r for d,r in outlook.items() if any(n is not None for n in r)}
+assert len(outlook)>=3
+# One route matrix for the Boston trip planner. Cache permanently by ski area.
+drives=old.get("drives",{})
+if not drives and not old.get("routingAttempted"):
+    try:
+        coords='-71.0589,42.3601;'+';'.join(f'{lon},{lat}' for _,_,lat,lon in sites)
+        res=requests.get('https://router.project-osrm.org/table/v1/driving/'+coords,
+            params={'sources':'0','annotations':'duration,distance'},timeout=20,
+            headers={'User-Agent':'ForecastAudit/1.0 (https://maxlobel.com/weather)'})
+        res.raise_for_status()
+        table=res.json()
+        for i,(name,*_) in enumerate(sites,1):
+            seconds=table["durations"][0][i]
+            meters=table["distances"][0][i]
+            if seconds and meters and 1200<seconds<26000:
+                drives[name]=[round(seconds/900)*15,round(meters/1609.344)]
+    except Exception as err:
+        print('::warning::Routing unavailable',repr(err))
 try:
     prev=models(True)
     for i in range(4):
@@ -71,4 +89,4 @@ try:
 except Exception as e:print('::warning::Forecast archive',repr(e))
 hist.sort(key=lambda h:h['date'],reverse=True)
 print('Matched dates:',len(hist))
-path.write_text(json.dumps(dict(sites=sites,updated=now.isoformat(),outlook=outlook,history=hist[:30]),allow_nan=False,indent=1)+'\n')
+path.write_text(json.dumps(dict(sites=sites,drives=drives,routingAttempted=True,updated=now.isoformat(),outlook=outlook,history=hist[:30]),allow_nan=False,indent=1)+'\n')
