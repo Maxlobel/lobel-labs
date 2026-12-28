@@ -50,28 +50,44 @@ function buildTree(paths){
  }
  return [...nodes.values()].sort((a,b)=>Number(a.leaf)-Number(b.leaf)||a.name.localeCompare(b.name));
 }
+function sharedRoots(p,root){
+ const peers=[...new Set(pathsFor(p).map(x=>x.root))].filter(n=>n!==root&&!groupedOwner(n));
+ return peers.length?'<small class="peers">Other documented connections: '+esc(peers.join(', '))+'</small>':'';
+}
 function tree(paths){
  return '<ul class="tree">'+buildTree(paths).map(n=>{
   const tag=badge(n.edge?.rel||'u');
-  if(n.leaf)return '<li><a class="place" href="'+path('place',n.p.id)+'"><span><strong>'+esc(n.name)+'</strong><small>'+esc([cats[n.p.category],n.p.area].filter(Boolean).join(' · '))+'</small></span><span class="leaf-end">'+tag+'<span class="arrow" aria-hidden="true">›</span></span></a></li>';
-  return '<li><details class="branch" open><summary><span class="branch-name">'+esc(n.name)+'</span>'+tag+'</summary>'+tree(n.paths)+'</details></li>';
+  if(n.leaf)return '<li><a class="place" href="'+path('place',n.p.id)+'"><span><strong>'+esc(n.name)+'</strong><small>'+esc([cats[n.p.category],n.p.area].filter(Boolean).join(' · '))+'</small>'+sharedRoots(n.p,n.paths[0].root)+'</span><span class="leaf-end">'+tag+'<span class="arrow" aria-hidden="true">›</span></span></a></li>';
+  return '<li><details class="branch" open><summary><span class="branch-name">'+esc(n.name)+'</span>'+tag+'<span class="branch-count">'+uniquePlaces(n.paths).length+' '+(uniquePlaces(n.paths).length===1?'record':'records')+'</span></summary>'+tree(n.paths)+'</details></li>';
  }).join('')+'</ul>';
+}
+const groupedOwner=n=>['Local or individual owner','Ownership unknown'].includes(n);
+function footprint(g,matched){
+ const max=Math.max(1,...portfolios.filter(x=>!groupedOwner(x.name)).map(x=>x.count));
+ const count=groupedOwner(g.name)?matched:g.count;
+ const label=matched!==g.count&&!groupedOwner(g.name)?matched+' of '+g.count+' connections':count+' '+(groupedOwner(g.name)?'records':count===1?'connection':'connections');
+ if(groupedOwner(g.name))return '<div class="footprint grouped"><span class="connection-count">'+esc(label)+'</span></div>';
+ return '<div class="footprint"><div class="scale" aria-hidden="true"><span style="width:'+(count/max*100)+'%"></span></div><span class="connection-count">'+esc(label)+'</span></div>';
+}
+function companyPreview(places){
+ const names=places.map(p=>p.name), limit=5, extra=names.length-limit;
+ return '<div class="preview company-chips">'+names.slice(0,limit).map(n=>'<span class="company-chip">'+esc(n)+'</span>').join('')+(extra>0?'<span class="company-chip more">+'+extra+'</span>':'')+'</div>';
 }
 function render(){
  const q=$('query').value.trim(), scoped=!!(q||params.get('firm')||params.get('area')||params.get('category')||params.get('type'));
  const visible=portfolios.map(g=>({...g,paths:g.paths.filter(matchesPath)})).filter(g=>g.paths.length);
  shown=uniquePlaces(visible.flatMap(g=>g.paths));
  $('list').innerHTML=visible.map(g=>{
-  const places=uniquePlaces(g.paths), names=places.map(p=>p.name), preview=names.slice(0,3).join(' · '), rest=names.length-3;
+  const places=uniquePlaces(g.paths);
   const isOpen=scoped||openOwners.has(g.name);
   const groupName=g.name==='Local or individual owner'?'Local and individual owners':g.name;
   const groupNote=g.name==='Local or individual owner'?'<p class="group-note">Independent owners grouped for privacy. These businesses do not necessarily share an owner.</p>':'';
   const pending=g.paths.every(x=>['s','seller'].includes(x.edges[0]?.rel))?' <span class="badge" data-rel="s">Pending sale</span>':'';
-  return '<details class="owner" data-owner="'+esc(g.name)+'" '+(isOpen?'open':'')+'><summary><div class="owner-text"><h2>'+esc(groupName)+pending+'</h2><span class="preview">'+esc(preview)+(rest>0?' · +'+rest:'')+'</span></div><span class="chevron" aria-hidden="true"></span></summary><div class="portfolio">'+groupNote+tree(g.paths)+'</div></details>';
+  return '<details class="owner" data-owner="'+esc(g.name)+'" '+(isOpen?'open':'')+'><summary><div class="owner-text"><h2>'+esc(groupName)+pending+'</h2>'+footprint(g,places.length)+companyPreview(places)+'</div><span class="chevron" aria-hidden="true"></span></summary><div class="portfolio">'+groupNote+tree(g.paths)+'</div></details>';
  }).join('')||'<p class="empty">No matching owners or businesses. Try a different name.</p>';
  if(scoped&&!visible.length)$('context').textContent='No matches';
  else if(scoped)$('context').textContent=[params.get('firm'),params.get('area'),params.get('category'),params.get('type')&&labels[params.get('type')]].filter(Boolean).join(' · ')||'Search results';
- else $('context').textContent='Owners & investors';
+ else $('context').textContent='Owners & investors · by connections';
  if(params.get('firm')||params.get('area')||params.get('category')||params.get('type')){
   const a=document.createElement('a');a.href='#';a.textContent=' Clear';$('context').append(a);
  }
