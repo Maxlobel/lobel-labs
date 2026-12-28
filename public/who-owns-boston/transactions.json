@@ -1,0 +1,262 @@
+{
+  "reviewed": "2026-12-28",
+  "deals": [
+    {
+      "id": 42,
+      "usdBillions": 0.332,
+      "date": "2021-07",
+      "type": "Property purchase",
+      "source": "https://www.bisnow.com/boston/news/multifamily/kkr-buys-seaport-residential-tower-from-crescent-heights-for-332m-109528",
+      "scope": "boston",
+      "parties": [
+        "KKR"
+      ],
+      "detail": "Whole property purchase price; not KKR's equity contribution.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": 76,
+      "usdBillions": 0.2345,
+      "date": "2021-12-14",
+      "type": "Joint property purchase",
+      "source": "https://www.skanska.com/group/en/media/press-releases/2021/skanska-divests-the-office-building-two-drydock-in-boston-usa-for-usd-234.5m-about-sek-2.0-billion",
+      "scope": "boston",
+      "parties": [
+        "KKR",
+        "Synergy"
+      ],
+      "detail": "Whole joint acquisition price; each buyer’s contribution undisclosed.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": 44,
+      "usdBillions": 0.26,
+      "date": "2026-10-27",
+      "type": "Foreclosure auction price",
+      "source": "https://www.bisnow.com/news/boston/office/rockpoint-holds-onto-downtown-office-tower-during-auction-for-260m",
+      "scope": "boston",
+      "parties": [
+        "Rockpoint"
+      ],
+      "detail": "Auction transaction price, not net investment or current value.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": 48,
+      "usdBillions": 0.171,
+      "date": "2024-04-09",
+      "type": "Joint property purchase",
+      "source": "https://certares.com/news/certares-acquires-the-390-room-hilton-boston-back-bay/",
+      "scope": "boston",
+      "parties": [
+        "Certares",
+        "Belcourt Capital"
+      ],
+      "detail": "Whole joint acquisition price; each buyer’s contribution undisclosed.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": 50,
+      "usdBillions": 0.1166,
+      "date": "2022-08",
+      "type": "Property purchase",
+      "source": "https://www.bisnow.com/news/boston/hotel/international-hospitality-group-acquired-historic-back-bay-hotel-for-1166m-114382",
+      "scope": "boston",
+      "parties": [
+        "Electra America Hospitality"
+      ],
+      "detail": "Reported deed price; financing and individual equity contributions undisclosed.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": 49,
+      "usdBillions": 0.0584,
+      "date": "2026-10-27",
+      "type": "Property purchase",
+      "source": "https://bankerandtradesman.com/bostons-hyatt-centric-hotel-trades-for-58-4m/",
+      "scope": "boston",
+      "parties": [
+        "EOS Investors"
+      ],
+      "detail": "Reported deed price. Lender contribution undisclosed.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": 87,
+      "usdBillions": 0.1525,
+      "date": "2015-10-15",
+      "type": "Property purchase",
+      "source": "https://www.bostonglobe.com/business/2015/10/15/swedish-firm-buys-seaport-apartments/3zFkR4xUULvJ4SLORVv4LM/story.html",
+      "scope": "boston",
+      "parties": [
+        "Akelius"
+      ],
+      "detail": "Reported deed price, historical acquisition.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": 88,
+      "usdBillions": 0.0165,
+      "date": "2015-10-15",
+      "type": "Property purchase",
+      "source": "https://www.bostonglobe.com/business/2015/10/15/swedish-firm-buys-seaport-apartments/3zFkR4xUULvJ4SLORVv4LM/story.html",
+      "scope": "boston",
+      "parties": [
+        "Akelius"
+      ],
+      "detail": "Reported deed price, historical acquisition.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": 106,
+      "usdBillions": 1.7,
+      "date": "2022-12-01",
+      "type": "Real estate sale and leaseback",
+      "source": "https://investors.wynnresorts.com/news-releases/news-release-details/wynn-completes-previously-announced-17-billion-encore-boston",
+      "scope": "other",
+      "parties": [
+        "Realty Income"
+      ],
+      "detail": "Everett, outside Boston. Casino operator is separate from building owner.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": 40,
+      "usdBillions": 3.4,
+      "date": "2021-03",
+      "type": "Regional portfolio acquisition",
+      "source": "https://www.blackstone.com/news/press/blackstone-real-estate-completes-acquisition-of-premier-lab-office-portfolio-from-brookfield-fund/",
+      "scope": "other",
+      "parties": [
+        "Blackstone"
+      ],
+      "detail": "Completed portfolio acquisition; Cambridge-focused portfolio, not a Boston city figure.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": 28,
+      "usdBillions": 0.15,
+      "date": "2022-10-13",
+      "type": "Term loan facility",
+      "source": "https://www.cliffordchance.com/news/news/2022/10/clifford-chance-advises-blackrock-on-us-150-million-financing.html",
+      "scope": "company",
+      "parties": [
+        "BlackRock"
+      ],
+      "detail": "Company-wide US expansion financing, not investment in the Seaport venue. Boston allocation and current loan balance unknown.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": 28,
+      "usdBillions": 0.06,
+      "date": "2021-05-05",
+      "type": "Growth funding round",
+      "source": "https://www.prnewswire.com/news-releases/puttshack-announces-60-million-in-growth-capital-301284671.html",
+      "scope": "company",
+      "parties": [
+        "Promethean Investments"
+      ],
+      "detail": "Round led by Promethean; individual contribution and Boston allocation unknown.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": 27,
+      "usdBillions": 0.1,
+      "date": "2026-07-22",
+      "type": "Total growth equity commitment",
+      "source": "https://www.level99.com/blog/level99-expands-growth-equity-commitment-from-act-iii-holdings-to-100-million",
+      "scope": "company",
+      "parties": [
+        "Act III Holdings"
+      ],
+      "detail": "Commitment for nationwide expansion, not all deployed; Boston allocation unknown.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": 0,
+      "usdBillions": 11.3,
+      "date": "2020-12-15",
+      "type": "Dunkin’ Brands acquisition",
+      "source": "https://inspirebrands.com/inspire-brands-completes-acquisition-of-dunkin-brands/",
+      "scope": "company",
+      "parties": [
+        "Roark Capital"
+      ],
+      "detail": "Inspire Brands acquired Dunkin’ and Baskin-Robbins. Includes debt; Roark’s contribution and Boston allocation unknown.",
+      "checked": "2026-12-28",
+      "relatedIds": [
+        5
+      ]
+    },
+    {
+      "id": 25,
+      "usdBillions": 0.65,
+      "date": "2026-07-16",
+      "type": "Series D funding round",
+      "source": "https://about.wonder.com/news/details/2026/Wonder-Announces-650-Million-Series-D-Round-at-a-9-Billion-Pre-Money-Valuation/default.aspx",
+      "scope": "company",
+      "parties": [
+        "Accel",
+        "GV",
+        "NEA"
+      ],
+      "detail": "Total round from multiple investors; individual shares and Watertown allocation undisclosed.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": 60,
+      "usdBillions": 0.575,
+      "date": "2026-03-31",
+      "type": "Series G funding round",
+      "source": "https://www.whoop.com/us/en/press-center/whoop-announces-series-g-funding/",
+      "scope": "company",
+      "parties": [
+        "Collaborative Fund",
+        "Qatar Investment Authority",
+        "Mubadala"
+      ],
+      "detail": "Boston-headquartered company, global expansion funding. Individual shares and Boston allocation unknown.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": 54,
+      "usdBillions": 17,
+      "date": "2022-02-15",
+      "type": "Joint company acquisition",
+      "source": "https://www.athenahealth.com/about/press-releases/athenahealth-acquired-by-hellman-and-friedman-and-bain-capital",
+      "scope": "company",
+      "parties": [
+        "Bain Capital",
+        "Hellman & Friedman"
+      ],
+      "detail": "Watertown-based company with national business; each buyer’s equity and local allocation unknown.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": 59,
+      "usdBillions": 2.8,
+      "date": "2022-02-22",
+      "type": "Announced acquisition equity value",
+      "source": "https://www.sec.gov/Archives/edgar/data/1580156/000119312522047535/d304266dex991.htm",
+      "scope": "company",
+      "parties": [
+        "Veritas Capital"
+      ],
+      "detail": "Implied equity value of national company; local allocation unknown.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": 36,
+      "usdBillions": 6.1,
+      "date": "2025-08",
+      "type": "Whole franchise sale valuation",
+      "source": "https://www.nba.com/news/chisholm-group-celtics-ownership",
+      "scope": "company",
+      "parties": [
+        "Sixth Street"
+      ],
+      "detail": "Chisholm-led ownership group; not Sixth Street’s individual investment or Boston real estate value.",
+      "checked": "2026-12-28"
+    }
+  ]
+}

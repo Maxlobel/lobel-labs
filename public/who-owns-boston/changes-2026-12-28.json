@@ -1,0 +1,130 @@
+[
+  {
+    "id": 28,
+    "name": "Puttshack (Seaport)",
+    "owner": "BlackRock",
+    "old": {
+      "child": "Puttshack (Seaport)",
+      "owner": "BlackRock",
+      "rel": "p",
+      "confidence": "Reported",
+      "source": 0
+    },
+    "newRelationship": "d",
+    "source": "https://www.cliffordchance.com/news/news/2022/10/clifford-chance-advises-blackrock-on-us-150-million-financing.html",
+    "date": "2026-12-28",
+    "reason": "Funds managed by BlackRock provided a company-level term loan facility, not proof of ownership. Boston allocation and current balance are not disclosed."
+  },
+  {
+    "id": 28,
+    "name": "Puttshack (Seaport)",
+    "owner": "Promethean Investments",
+    "old": {
+      "child": "Puttshack (Seaport)",
+      "owner": "Promethean Investments",
+      "rel": "p",
+      "confidence": "Reported",
+      "source": 0
+    },
+    "newRelationship": "v",
+    "source": "https://www.prnewswire.com/news-releases/puttshack-announces-60-million-in-growth-capital-301284671.html",
+    "date": "2026-12-28",
+    "reason": "Led a company-wide growth funding round. Current equity ownership and control not established."
+  },
+  {
+    "id": 27,
+    "name": "Level99",
+    "owner": "Act III Holdings",
+    "old": {
+      "child": "Level99",
+      "owner": "Act III Holdings",
+      "rel": "c",
+      "confidence": "Confirmed",
+      "source": 0
+    },
+    "newRelationship": "p",
+    "source": "https://www.level99.com/blog/level99-expands-growth-equity-commitment-from-act-iii-holdings-to-100-million",
+    "date": "2026-12-28",
+    "reason": "Growth equity commitment establishes backing, not majority control."
+  },
+  {
+    "id": 48,
+    "name": "Hilton Boston Back Bay",
+    "owner": "Certares",
+    "old": {
+      "child": "Hilton Boston Back Bay",
+      "owner": "Certares",
+      "rel": "c",
+      "confidence": "Confirmed",
+      "source": 0
+    },
+    "newRelationship": "p",
+    "source": "https://certares.com/news/certares-acquires-the-390-room-hilton-boston-back-bay/",
+    "date": "2026-12-28",
+    "reason": "Joint acquisition; individual ownership percentage and control not disclosed."
+  },
+  {
+    "id": 48,
+    "name": "Hilton Boston Back Bay",
+    "owner": "Belcourt Capital",
+    "old": {
+      "child": "Hilton Boston Back Bay",
+      "owner": "Belcourt Capital",
+      "rel": "c",
+      "confidence": "Confirmed",
+      "source": 0
+    },
+    "newRelationship": "p",
+    "source": "https://certares.com/news/certares-acquires-the-390-room-hilton-boston-back-bay/",
+    "date": "2026-12-28",
+    "reason": "Joint acquisition; individual ownership percentage and control not disclosed."
+  },
+  {
+    "id": 54,
+    "name": "athenahealth",
+    "owner": "Bain Capital",
+    "old": {
+      "child": "athenahealth",
+      "owner": "Bain Capital",
+      "rel": "c",
+      "confidence": "Confirmed",
+      "source": 0
+    },
+    "newRelationship": "p",
+    "source": "https://www.athenahealth.com/about/press-releases/athenahealth-acquired-by-hellman-and-friedman-and-bain-capital",
+    "date": "2026-12-28",
+    "reason": "Joint acquisition; individual ownership percentage and control not disclosed."
+  },
+  {
+    "id": 54,
+    "name": "athenahealth",
+    "owner": "Hellman & Friedman",
+    "old": {
+      "child": "athenahealth",
+      "owner": "Hellman & Friedman",
+      "rel": "c",
+      "confidence": "Confirmed",
+      "source": 0
+    },
+    "newRelationship": "p",
+    "source": "https://www.athenahealth.com/about/press-releases/athenahealth-acquired-by-hellman-and-friedman-and-bain-capital",
+    "date": "2026-12-28",
+    "reason": "Joint acquisition; individual ownership percentage and control not disclosed."
+  },
+  {
+    "id": 50,
+    "owner": "Oxford Properties Group",
+    "newRelationship": "d",
+    "source": "https://www.jll.com/en-us/newsroom/electra-america-hospitality-group-acquires-historic-hotel",
+    "date": "2026-12-28",
+    "reason": "JLL identifies lender separately from buyer."
+  },
+  {
+    "id": 49,
+    "owner": "Beacon Bank",
+    "newRelationship": "d",
+    "source": "https://www.beaconbank.com/about-us/newsroom/news/new-relationship-with-eos-investors-includes-financing-boston-hotel-acquisition",
+    "date": "2026-12-28",
+    "reason": "Bank announcement identifies financing, not ownership."
+  }
+]
