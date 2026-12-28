@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Forecast Audit · New England ski snow | Max Lobel</title>
-<meta name="description" content="Compare predicted snowfall by morning at 16 New England ski areas. Check earlier forecasts against NOAA snow estimates.">
+<meta name="description" content="Compare ski forecasters, TV stations and resort reports for the same New England storm.">
 <link rel="canonical" href="https://maxlobel.com/weather">
 <style>
 *{box-sizing:border-box}body{background:#f6f9fb;color:#132e44;margin:0;font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}main{max-width:850px;width:92%;margin:auto}nav,footer,.tools,.line{display:flex;align-items:center;justify-content:space-between;gap:10px}nav{height:65px}a{color:inherit;text-underline-offset:4px}nav a{text-decoration:none;font-weight:600;font-size:14px}small,footer,details{font-size:13px;color:#526c7e}header{position:relative;isolation:isolate;background:linear-gradient(#c9e4f7,#f9fcff);overflow:hidden;border-radius:20px;padding:29px 30px 60px}svg{position:absolute;bottom:0;left:0;width:100%;height:100%;z-index:-1}h1{font-size:clamp(32px,6vw,55px);letter-spacing:-.06em;line-height:1.12;margin:5px 0 10px}header b{font-size:11px;letter-spacing:.16em;text-transform:uppercase}p{margin:5px 0}button,select{font:inherit;cursor:pointer;color:inherit;background:transparent;border:0;min-height:42px;font-weight:550;font-size:14px}select{border:1px solid #c6d5de;padding:0 10px;border-radius:10px;background:#fff}button[aria-pressed=true]{background:white;box-shadow:0 1px 4px #213b5526;border-radius:8px}button:hover{color:#0764b3}.tabs{background:#e6edf2;border-radius:11px;padding:3px;display:flex}.tabs button{padding:0 17px}.tools{margin:22px 0 15px}.line{margin-bottom:12px;flex-wrap:wrap}.line strong{font-size:16px}.sheet{border:1px solid #dce6ed;overflow:hidden;border-radius:15px;background:white}table{width:100%;border-collapse:collapse;table-layout:fixed}th,td{border-bottom:1px solid #e4ebef;text-align:center;padding:12px 4px}tr:last-child td{border:0}th{background:#eff4f8;font-size:13px;font-weight:600;color:#405b71}th:first-child,td:first-child{width:39%;text-align:left;padding-left:20px}th button{font-size:13px;min-height:32px;padding:0;color:inherit}th[aria-sort=descending]{color:#025eaf}td{font-size:18px;font-weight:650;letter-spacing:-.025em}td:first-child{font-size:16px;font-weight:600}td small{margin-left:7px;font-size:11px;font-weight:500;letter-spacing:.04em}td span{display:inline-block;padding:5px 6px;min-width:65px;border-radius:8px}.dry{color:#75899a;font-weight:400}.light{background:#e3f3ff;color:#095e9e}.medium{background:#b6ddfb;color:#023f79}.deep{background:#065ca9;color:white}.fine{margin:12px 0 18px;color:#526c7e;font-size:13px}details{padding:16px 0;border-block:1px solid #d6e2e9}summary{font-weight:650;cursor:pointer}details p{margin-top:14px}footer{padding:24px 0 48px}#stale{font-size:14px;color:#8b420d}#historyDay{max-width:170px}.line select{font-size:13px}button:focus-visible,select:focus-visible{outline:3px solid #0077b5}
 @media(max-width:580px){header{padding:22px 16px 62px}header p{font-size:14px;max-width:230px}header svg{height:72%}.tabs button{font-size:13px;padding:0 10px}select{font-size:13px;padding:0 5px}th,td{padding:9px 1px}td{font-size:15px}th:first-child,td:first-child{width:37%;padding-left:11px}td:first-child{font-size:14px}td small{display:block;margin:0}td span{min-width:0;padding:5px;width:93%}th button,th{font-size:12px}.tools{gap:5px;flex-wrap:wrap}nav small,footer{font-size:12px}}
-</style></head>
+.compare{margin:22px 0 24px}.compare h2,.outlook h2{font-size:21px;letter-spacing:-.04em;margin:0}.compare .line{margin-bottom:14px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}.group{background:white;border:1px solid #d8e4ee;border-radius:15px;overflow:hidden;min-width:0}.group h3{font-size:13px;padding:11px 17px;background:#edf2f6;margin:0}.pair .group:first-child h3{background:#ddf2ef;color:#0e5b54}.pair .group:last-child h3{background:#deedff;color:#164b83}.call,.missing{padding:14px 17px}.call+.call{border-top:1px solid #e7edf2}.call div{display:flex;gap:6px;justify-content:space-between;font-size:14px}.call a{font-weight:600;text-decoration:none}.call a:hover{text-decoration:underline}.call small{white-space:nowrap;font-size:12px}.call strong{display:block;font-size:21px;letter-spacing:-.035em;margin:5px 0 1px;line-height:1.2}.call p,.missing{font-size:13px;color:#51667a;margin:5px 0 0}.group details{padding:12px 17px;border-bottom:0}.group details .call{padding:13px 0}.group details .call div{font-size:14px;color:#132e44}.group details .call strong{color:#132e44}.compare .group{margin-top:10px}.compare .pair .group{margin:0}.compare select{color:#163e64;font-size:16px;max-width:100%}.compare .fine{line-height:1.5}.outlook{padding-top:20px;border-top:1px solid #d3dee6}.outlook .tools{margin-top:10px}.compare .line div small{display:block}.compare .line div{margin-right:auto}.compare a{color:#124e81} @media(max-width:570px){.pair{gap:7px}.call,.group details,.group h3{padding:11px 9px}.call div{display:block;font-size:13px}.call small{display:block;margin-top:2px}.call strong{font-size:18px}.call p{font-size:12px}.group h3{font-size:12px}.compare .line div{width:100%}.compare select{width:100%}.compare{margin-top:16px}.pair .group h3{min-height:56px;display:flex;align-items:center}.group details .call div{font-size:13px}}</style></head>
 <body><main><nav><a href="/#projects">← Max Lobel</a><small>Forecast Audit</small></nav>
-<header><b>New England &nbsp; / &nbsp; Ski report</b><h1>Where’s the snow?</h1><p>Compare fresh snow before you pick a mountain.</p>
+<header><b>New England &nbsp; / &nbsp; Ski report</b><h1>Who’s calling for snow?</h1><p>Local forecasters and TV stations, side by side.</p>
 <svg viewBox="0 0 850 200" preserveAspectRatio="none" aria-hidden="true">
 <circle cx="735" cy="59" r="28" fill="#fff9dd"/>
 <path fill="#b0cee3" d="M0 180L90 156 150 163 211 143 267 157 360 124 443 145 544 99 577 110 641 76 682 96 756 64 850 103V200H0"/>
@@ -19,7 +19,13 @@
 <path fill="#416e97" d="M0 168L81 162 133 169 202 158 280 177 333 171 408 183 518 163 630 179 757 138 850 145V200H0"/>
 <path fill="#183f63" d="M0 183L77 177 155 187 288 190 412 185 461 194 580 186 678 166 730 168 812 139 850 126V200H0"/>
 </svg></header>
-<div class="tools"><div class="tabs"><button id="next" aria-pressed="true">Forecast</button><button id="past" aria-pressed="false">How close?</button></div>
+<section class="compare">
+<div class="line"><div><h2>December 28 &amp; 29, 2026</h2><small>Nor’easter · Forecasts collected through Dec 27</small></div>
+<select id="mountain" aria-label="Choose a ski area"></select></div>
+<div id="comparisons" aria-live="polite"></div>
+<p class="fine">This storm comparison was compiled by hand. Links open the original sources, some of which update in place. Regional outlooks cover a wider area than the selected mountain. Different elevations and time periods make a single accuracy ranking misleading.</p>
+</section><section class="outlook"><h2>Daily model forecast</h2><small>GFS snowfall estimates for 16 ski areas</small>
+<div class="tools"><div class="tabs"><button id="next" aria-pressed="true">Forecast</button><button id="past" aria-pressed="false">Past GFS</button></div>
 <select id="state" aria-label="Filter mountains by state"><option value="">All states</option></select></div>
 <div id="stale" role="status"></div><div class="line"><strong id="title">Loading snowfall…</strong><select hidden id="historyDay" aria-label="Snowfall period ending"></select><small id="caption"></small></div>
 <div class="sheet"><table aria-label="New England mountain snowfall in inches"><thead id="head"></thead><tbody id="body"></tbody></table></div>
@@ -27,8 +33,64 @@
 <details><summary>Where do the numbers come from?</summary>
 <p>Each column covers 24 hours ending at 12 UTC, which is 7 am Eastern in winter and 8 am in summer. The first forecast can include hours that have already passed. The snowiest morning across all mountains sets the initial sort order. A blank dash means missing data. Trace means less than half an inch.</p>
 <p>Forecasts use the GFS global model via <a href="https://open-meteo.com/en/docs">Open Meteo</a>. Local elevation, wind and terrain can change snowfall dramatically within a model grid cell. Nearby areas may share a forecast. Check the resort for lift status and trail conditions.</p>
-<p>“How close?” compares the <a href="https://open-meteo.com/en/docs/previous-runs-api">archived forecast</a> for each hour made about 48 hours ahead with <a href="https://www.nohrsc.noaa.gov/snowfall/">NOAA’s gridded snowfall estimate</a> over the same day. These hourly forecasts can come from different runs. NOAA estimates can change as reports arrive. These are area estimates, not resort measurements. The gap is the absolute difference before rounding.</p>
-<p id="source"></p></details><footer><a href="/weather/airports.html">Airport temperature study</a><a href="/weather/snow.json">Snow data</a></footer></main><script>
+<p>“Past GFS” compares the <a href="https://open-meteo.com/en/docs/previous-runs-api">archived forecast</a> for each hour made about 48 hours ahead with <a href="https://www.nohrsc.noaa.gov/snowfall/">NOAA’s gridded snowfall estimate</a> over the same day. These hourly forecasts can come from different runs. NOAA estimates can change as reports arrive. These are area estimates, not resort measurements. The gap is the absolute difference before rounding.</p>
+<p id="source"></p></details></section><footer><a href="/weather/airports.html">Airport temperature study</a><a href="/weather/snow.json">Snow data</a></footer></main><script>
+(()=>{
+const names=['Jay Peak','Stowe','Sugarbush','Killington','Mount Snow','Loon','Cannon','Wildcat','Bretton Woods','Sunday River','Sugarloaf','Saddleback','Wachusett','Jiminy Peak','Mohawk Mountain','Yawgoo Valley'];
+const vt=[0,1,2,3,4],nh=[5,6,7,8],me=[9,10,11],south=[12,13,14,15],north=[...vt,...nh,...me];
+const links={"ab":"https://jaypeakresort.com/skiing-riding/snow-report-maps/weather-tim-kelley","dave":"https://westernmassweather.com/weathernut-reports/daves-daily-report-at-853-am-on-december-27-2026/","cf1":"https://wx1box.org/2026/12/","g":"https://snowology.com/261226-storm/","ss":"https://fairbanksmuseum.org/eye-on-the-sky/","l":"https://opensnow.com/dailysnow/newengland/post/45830","ee2":"https://www.wcax.com/2026/12/26/first-alert-weather-day-monday-tuesday-due-possible-heavy-wet-snow-noreaster/","i":"https://weather.com/2026/12/27/sports-recreation/ski/new-york-new-england-ski-resorts-fresh-powder","d":"https://www.wmur.com/article/wmur-weather-videocast-evening-122726/74799409","r":"https://www.wmtw.com/article/noreaster-arrives-in-maine-on-monday-bringing-another-round-of-hazards/74797823","dg3":"https://krdo.com/cnn-weather-environment/2026/12/27/noreaster-to-renew-rain-snow-and-wind-threats-in-wake-of-christmas-week-storm/","ca1":"https://www.boston25news.com/weather/christmas-eve-weather-alert-heavy-rain-strong-winds-possible-flooding-mass/TDNB3M3ZZBGRJD3QTIZDCJIB7I/?outputType=amp","ca":"https://www.cbsnews.com/boston/news/monday-storm-boston-massachusetts-flooding/","t2":"https://www.nbcboston.com/news/local/noreaster-travel-storm-wind-quiet-sunday-weather-week/4068788/","ce":"https://www.nbcconnecticut.com/weather-news/dry-sunday-flooding-and-windy-conditions-expected-with-monday-noreaster/3809000/","cj3":"https://www.bostonglobe.com/2026/12/27/metro/noreaster-new-england-rain-snow-storm/","ag":"https://www.mountsnow.com/the-mountain/mountain-conditions/weather-report","mm":"https://digital.jaypeakresort.com/conditions/","mm1":"https://killington.com/mountain-report?page=6661&season=summer","ah":"https://www.cannonmt.com/mountain-report","ah1":"https://www.brettonwoods.com/snow-trail-report/","de":"https://deeparrival.com/news/vermont-green-mountains-winter-storm-december-28-29-2026/","al":"https://snowbrains.com/snowbrains-forecast-christmas-eve-rain-turns-to-snow-friday-in-the-northeast/","t":"https://unofficialnetworks.com/noreaster-snow-forecast-northeast-ski-resorts/","earlier":"https://westernmassweather.com/weathernut-reports/daves-daily-report-at-907-am-on-december-26-2026/","latest":"https://www.wcax.com/2026/12/27/first-alert-weather-day-monday-tuesday-with-possibility-heavy-wet-and-some-wind/","whdh":"https://whdh.com/weather-blog/nasty-noreaster-arrives-monday/"};
+const rows=[];
+function call(sites,group,author,amount,scope,source,day=27){
+ rows.push({sites,group,author,amount,scope,source,day});
+}
+call([0],0,'Tim Kelley','About 12″','Jay Peak by Tuesday morning if snow averages half an inch per hour. More possible later.','ab',25);
+call([4],0,'Dave Hayes','4 to 12″','Southern Greens above roughly 1,500 to 2,000 feet. Heavy, wet snow.','dave');
+call([13],0,'Dave Hayes','1 to 4″','Northern Berkshire high terrain. Rain could mix in.','dave');
+call([12,13],0,'Rob Macedo · WX1BOX','Snow or ice possible','North central and northwest Massachusetts. Depends on the storm track.','cf1');
+call([4],0,'Dave Hayes · earlier','Over 12″ possible','Earlier outlook flagged Mount Snow as a possible exception to a 5 to 10 inch regional forecast.','earlier',26);
+call([13],0,'Dave Hayes · earlier','2 to 5″','Earlier range for the northern Berkshires.','earlier',26);
+call(north,0,'Snowology','Changeover risk','Northeast ski areas. Wind and a switch between rain and snow could matter more than totals. Public preview only.','g',26);
+call([...vt,...nh],0,'Eye on the Sky','Rain to snow','Regional outlook for Vermont and New Hampshire. Snow showers ease Tuesday afternoon.','ss');
+call(north,0,'Jay Cordeira · OpenSnow','Early outlook','Northern and eastern New England. Early models put the chance of at least 6 inches anywhere from 10% to 70% across the region.','l',22);
+call(vt,1,'WCAX · Dave Busch','Snow more likely up high','Newer update allows more rain. WCAX favors the Adirondacks for the biggest totals, with potential for all snow in the Greens.','latest',26);
+call(vt,1,'WCAX · earlier','6 to 16″','Mountain range for Monday and Tuesday. The higher totals favor higher elevations.','ee2',26);
+call(vt,1,'The Weather Channel','12″ or more possible','Green Mountains. Highest totals could be near Killington and Stowe.','i');
+call(nh,1,'WMUR · Marissa Vigevani','About 6″','Highest White Mountain peaks, Monday into Tuesday. Lower slopes could see less.','d');
+call([...me,...nh],1,'WMTW · Ann Badowsky','4 to 8″','Higher elevations in Maine and New Hampshire. Locally higher totals possible.','r');
+call(me,1,'The Weather Channel','Over 12″ possible','Interior Maine. Sunday River, Sugarloaf and Saddleback are on the watch list.','i');
+call(north,1,'CNN Weather','Over 12″ possible','Highest elevations across the Northeast. A switch to rain could cut totals.','dg3');
+call(north,1,'Boston 25','Snow at elevation','Accumulating snow in the high terrain of northern New England.','ca1');
+call(south,1,'WBZ · CBS Boston','Mostly rain','Southern New England. Snow is possible at higher elevations.','ca');
+call(south,1,'NBC Boston · Sydney Welch','Heavy rain','Southern New England from Monday afternoon into Tuesday morning.','t2');
+call([12,13],1,'7News · WHDH','Wind and rain','Boston area broadcast. Strongest impacts expected Monday afternoon into evening.','whdh');
+call([14],1,'NBC Connecticut · Alexis Clemons','Rain and wind','Connecticut. Heaviest impacts Monday afternoon.','ce');
+call(south,0,'Dave Epstein · Boston Globe','Mostly rain','Little snow for most of southern New England. Worcester hills in the 40s.','cj3');
+call([4],2,'Mount Snow','6 to 10″','Heavy snow before ice and rain move in. Highest totals near the summit.','ag');
+call([0],2,'Jay Peak','12″ or more','Monday night into early Wednesday, with some rain possible.','mm');
+call([3],2,'Killington','Several inches to over 12″','Monday into Tuesday. The resort gave a wide range.','mm1');
+call([6],2,'Cannon','About 4″','Snow on the ground by Tuesday morning after an afternoon of rain.','ah');
+call([8],2,'Bretton Woods','Summit snow','Monday outlook. Snow and mixed precipitation, with accumulation likely up high.','ah1');
+call([3],3,'Deep Arrival · Rolando Herrera','9 to 17″','Killington through Monday night, then another inch or two possible Tuesday.','de');
+call(nh,3,'SnowBrains','Upper slopes favored','Early outlook for the Whites. A closer track could bring rain higher up the mountain.','al',23);
+for(const [i,amount] of [[3,'12 to 20″'],[2,'10 to 18″'],[10,'10 to 16″'],[4,'8 to 14″'],[9,'3 to 7″'],[8,'3 to 6″']])
+ call([i],4,'NWS via Unofficial Networks',amount,'Point near '+names[i]+' for Monday and Monday night only. Tuesday excluded.','t');
+const picker=document.getElementById('mountain'),output=document.getElementById('comparisons');
+const states=['VT','VT','VT','VT','VT','NH','NH','NH','NH','ME','ME','ME','MA','MA','CT','RI'];
+for(const [i,name] of names.entries())picker.add(new Option(name+' · '+states[i],i));
+const initial=Number(new URLSearchParams(location.search).get('ski')??4);
+picker.value=String(names[initial]?initial:4);
+const titles=['Local & ski forecasters','TV weather','Resort reports','Other coverage','National Weather Service'];
+function line(r){
+ return '<div class="call"><div><a rel="noopener" target="_blank" href="'+links[r.source]+'">'+r.author+' ↗</a><small>Dec '+r.day+'</small></div><strong>'+r.amount+'</strong><p>'+r.scope+'</p></div>';
+}
+function draw(){
+ const id=Number(picker.value),groups=titles.map((title,i)=>rows.filter(r=>r.sites.includes(id)&&r.group===i));
+ const box=(i,n=99)=>'<section class="group"><h3>'+titles[i]+'</h3>'+(groups[i].length?groups[i].slice(0,n).map(line).join(''):'<p class="missing">No verified local forecast in this collection.</p>')+(groups[i].length>n?'<details><summary>Show '+(groups[i].length-n)+' more</summary>'+groups[i].slice(n).map(line).join('')+'</details>':'')+'</section>';
+ output.innerHTML='<div class="pair">'+box(0,2)+box(1,3)+'</div>'+[2,4,3].filter(i=>groups[i].length).map(i=>box(i)).join('');
+}
+picker.onchange=()=>{const u=new URL(location.href);u.searchParams.set('ski',picker.value);window.history.replaceState(null,'',u);draw()};draw();
+})();
+</script><script>
 const $=id=>document.getElementById(id);
 const dateLabel=(d,opt={month:'short',day:'numeric'})=>new Date(d+'T12:00Z').toLocaleDateString('en-US',{timeZone:'UTC',...opt});
 const summary=d=>dateLabel(d,{weekday:'short',month:'short',day:'numeric'});
