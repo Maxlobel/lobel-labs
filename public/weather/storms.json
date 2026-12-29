@@ -136,9 +136,9 @@
     ]
    },
    {
-    "station": "WCAX",
-    "by": "Gunnar Consol",
-    "type": "TV weather",
+    "station": "Climavision via WCAX",
+    "by": "",
+    "type": "Model",
     "date": "2026-12-27",
     "url": "https://www.wcax.com/2026/12/28/town-by-town-snowfall-forecast-with-bullseye-over-adirondacks-monday-into-tuesdays-noreaster/",
     "notes": [
@@ -162,36 +162,53 @@
       ],
       "amount": "12–18″",
       "scope": "Mountain forecast for Killington Peak, not a resort measurement."
+     },
+     {
+      "sites": [
+       "Stowe"
+      ],
+      "amount": "8–10″",
+      "scope": "Stowe · Resort model projection."
+     },
+     {
+      "sites": [
+       "Mount Snow"
+      ],
+      "amount": "8–10″",
+      "scope": "Mount Snow · Resort model projection."
+     },
+     {
+      "sites": [
+       "Loon"
+      ],
+      "amount": "2–4″",
+      "scope": "Loon · Resort model projection."
+     },
+     {
+      "sites": [
+       "Cannon"
+      ],
+      "amount": "4–6″",
+      "scope": "Cannon · Resort model projection."
+     },
+     {
+      "sites": [
+       "Wildcat"
+      ],
+      "amount": "8–10″",
+      "scope": "Wildcat · Resort model projection."
+     },
+     {
+      "sites": [
+       "Bretton Woods"
+      ],
+      "amount": "4–6″",
+      "scope": "Bretton Woods · Resort model projection."
      }
     ],
-    "values": {
-     "Stowe": [
-      8,
-      10
-     ],
-     "Mount Snow": [
-      8,
-      10
-     ],
-     "Loon": [
-      2,
-      4
-     ],
-     "Cannon": [
-      4,
-      6
-     ],
-     "Wildcat": [
-      8,
-      10
-     ],
-     "Bretton Woods": [
-      4,
-      6
-     ]
-    },
     "time": "21:28",
-    "note": "Climavision · Mon through Tue"
+    "note": "Climavision model published by WCAX · Original Monday through Tuesday projection.",
+    "primary": false
    },
    {
     "station": "WCAX",
@@ -651,8 +668,8 @@
     "station": "Henry’s Weather Channel",
     "by": "",
     "type": "Local & ski forecasters",
-    "date": null,
-    "url": "https://henrysweatherc1.goodbarber.app/",
+    "date": "2026-12-27",
+    "url": "https://cmsphoto.ww-cdn.com/resizeapi/cea2b4767500bf2edfd76fb754504a7dd088ffc7/750/-1/",
     "notes": [
      {
       "sites": [
@@ -667,16 +684,13 @@
        "Bretton Woods",
        "Sunday River",
        "Sugarloaf",
-       "Saddleback",
-       "Wachusett",
-       "Jiminy Peak",
-       "Mohawk Mountain",
-       "Yawgoo Valley"
+       "Saddleback"
       ],
-      "amount": "Total unverified",
-      "scope": ""
+      "amount": "Elevation snow map",
+      "scope": "Monday into Tuesday · Regional bands only. No resort totals labeled."
      }
-    ]
+    ],
+    "primary": false
    },
    {
     "station": "WMTW",
@@ -719,6 +733,213 @@
       ],
       "amount": "Snow to mix",
       "scope": "White Mountains and Maine · Changeover early Tuesday."
+     }
+    ]
+   },
+   {
+    "station": "Climavision via WCAX",
+    "by": "",
+    "type": "Model",
+    "date": "2026-12-28",
+    "url": "https://www.wcax.com/2026/12/28/town-by-town-snowfall-forecast-with-bullseye-over-adirondacks-monday-into-tuesdays-noreaster/",
+    "notes": [
+     {
+      "sites": [
+       "Jay Peak"
+      ],
+      "amount": "4–6″",
+      "scope": "Jay Peak · Mountain point."
+     },
+     {
+      "sites": [
+       "Sugarbush"
+      ],
+      "amount": "8–10″",
+      "scope": "Sugarbush · Mountain point."
+     },
+     {
+      "sites": [
+       "Killington"
+      ],
+      "amount": "8–10″",
+      "scope": "Killington Peak · Mountain point."
+     },
+     {
+      "sites": [
+       "Stowe"
+      ],
+      "amount": "10–12″",
+      "scope": "Stowe Mountain · Resort model projection."
+     },
+     {
+      "sites": [
+       "Mount Snow"
+      ],
+      "amount": "4–6″",
+      "scope": "Mount Snow · Resort model projection."
+     },
+     {
+      "sites": [
+       "Loon"
+      ],
+      "amount": "1–2″",
+      "scope": "Loon Mountain · Resort model projection."
+     },
+     {
+      "sites": [
+       "Cannon"
+      ],
+      "amount": "6–8″",
+      "scope": "Cannon Mountain · Resort model projection."
+     },
+     {
+      "sites": [
+       "Wildcat"
+      ],
+      "amount": "8–10″",
+      "scope": "Wildcat Mountain · Resort model projection."
+     },
+     {
+      "sites": [
+       "Bretton Woods"
+      ],
+      "amount": "2–4″",
+      "scope": "Bretton Woods · Resort model projection."
+     }
+    ],
+    "note": "Climavision model update published by WCAX · Dec 28 at midnight through Dec 29 at 11 PM ET. Revision time unavailable.",
+    "primary": false
+   },
+   {
+    "station": "WMUR",
+    "by": "Mike Haddad & Jacqueline Thomas",
+    "type": "TV weather",
+    "date": "2026-12-28",
+    "time": "17:19",
+    "url": "https://www.wmur.com/article/noreaster-nh-weather-forecast-122826/74804471",
+    "notes": [
+     {
+      "sites": [
+       "Loon",
+       "Cannon",
+       "Wildcat",
+       "Bretton Woods"
+      ],
+      "amount": "Over 6″ possible",
+      "scope": "Highest White Mountain peaks only. More than a foot possible on the highest terrain."
+     }
+    ],
+    "primary": false
+   },
+   {
+    "station": "WPTZ",
+    "by": "Andrew Grautski",
+    "type": "TV weather",
+    "date": "2026-12-28",
+    "time": "13:04",
+    "url": "https://www.mynbc5.com/article/mostly-rain-monday-afternoon-widespread-flip-to-snow-overnight-12-28-26/74804764",
+    "notes": [
+     {
+      "sites": [
+       "Jay Peak",
+       "Stowe",
+       "Sugarbush",
+       "Killington",
+       "Mount Snow"
+      ],
+      "amount": "Several inches",
+      "scope": "Vermont regional outlook through late Tuesday. Rain turns to snow after midnight."
+     }
+    ],
+    "primary": false
+   },
+   {
+    "station": "Boston 25",
+    "by": "Frank O’Laughlin",
+    "type": "TV weather",
+    "date": "2026-12-28",
+    "time": "12:03",
+    "url": "https://www.boston25news.com/news/local/winter-storm-threatens-parts-northern-new-england-with-up-10-inches-snow/34J3OFGC3FAALCBWEU5DNADPXA/?outputType=amp",
+    "notes": [
+     {
+      "sites": [
+       "Jay Peak",
+       "Stowe",
+       "Sugarbush",
+       "Killington"
+      ],
+      "amount": "Up to 8″",
+      "scope": "NWS advisory · Central and northern Vermont. Up to 10″ locally above 1,500 feet in the Greens."
+     },
+     {
+      "sites": [
+       "Loon",
+       "Cannon",
+       "Wildcat",
+       "Bretton Woods"
+      ],
+      "amount": "3–6″",
+      "scope": "NWS advisory · Northern NH, plus sleet and ice."
+     },
+     {
+      "sites": [
+       "Sunday River",
+       "Sugarloaf",
+       "Saddleback"
+      ],
+      "amount": "3–6″",
+      "scope": "NWS advisory · Western and northern Maine, snow and sleet combined."
+     }
+    ],
+    "primary": false
+   },
+   {
+    "station": "WMTW",
+    "by": "Emily Pike",
+    "type": "TV weather",
+    "date": "2026-12-28",
+    "time": "14:03",
+    "url": "https://www.wmtw.com/article/winter-weather-advisory-in-effect-for-heavy-wet-snow-monday/74799170",
+    "notes": [
+     {
+      "sites": [
+       "Sunday River",
+       "Sugarloaf",
+       "Saddleback",
+       "Bretton Woods",
+       "Wildcat"
+      ],
+      "amount": "2–7″",
+      "scope": "Advisory covering Coös and parts of Oxford, Franklin and Somerset counties. Sleet also possible."
+     }
+    ],
+    "primary": false
+   },
+   {
+    "station": "Skiology Matt · Snowology",
+    "by": "",
+    "type": "Local & ski forecasters",
+    "date": "2026-12-27",
+    "url": "https://snowology.com/261227-storm2/",
+    "primary": false,
+    "notes": [
+     {
+      "sites": [
+       "Jay Peak",
+       "Stowe",
+       "Sugarbush",
+       "Killington",
+       "Mount Snow",
+       "Loon",
+       "Cannon",
+       "Wildcat",
+       "Bretton Woods",
+       "Sunday River",
+       "Sugarloaf",
+       "Saddleback"
+      ],
+      "amount": "Snow to rain risk",
+      "scope": "Update 2 · Warm air could bring rain at lower elevations while snow continues higher up."
      }
     ]
    }
@@ -1085,6 +1306,200 @@
     "date": "2026-12-16",
     "url": "https://whdh.com/weather-blog/temp-drop-wind-increase-ahead/",
     "note": "Greens, Whites & Maine mountains · Several inches"
+   },
+   {
+    "station": "WPTZ",
+    "by": "Tyler Jankoski",
+    "type": "TV weather",
+    "date": "2026-12-15",
+    "time": "18:34",
+    "url": "https://www.mynbc5.com/article/ski-area-snow-forecast-through-wednesday-night-12-15-26/74713046",
+    "notes": [
+     {
+      "sites": [
+       "Jay Peak"
+      ],
+      "amount": "7–11″",
+      "scope": "Jay Peak"
+     },
+     {
+      "sites": [
+       "Stowe"
+      ],
+      "amount": "7–11″",
+      "scope": "Stowe"
+     },
+     {
+      "sites": [
+       "Smugglers’ Notch"
+      ],
+      "amount": "7–11″",
+      "scope": "Smugglers' Notch"
+     },
+     {
+      "sites": [
+       "Bolton Valley"
+      ],
+      "amount": "6–10″",
+      "scope": "Bolton Valley"
+     },
+     {
+      "sites": [
+       "Mad River Glen"
+      ],
+      "amount": "6–10″",
+      "scope": "Mad River Glen"
+     },
+     {
+      "sites": [
+       "Sugarbush"
+      ],
+      "amount": "5–9″",
+      "scope": "Sugarbush"
+     },
+     {
+      "sites": [
+       "Middlebury"
+      ],
+      "amount": "4–8″",
+      "scope": "Middlebury"
+     },
+     {
+      "sites": [
+       "Pico"
+      ],
+      "amount": "4–8″",
+      "scope": "Pico"
+     },
+     {
+      "sites": [
+       "Killington"
+      ],
+      "amount": "3–7″",
+      "scope": "Killington"
+     },
+     {
+      "sites": [
+       "Burke Mountain"
+      ],
+      "amount": "3–7″",
+      "scope": "Burke"
+     },
+     {
+      "sites": [
+       "Mount Snow"
+      ],
+      "amount": "2–6″",
+      "scope": "Mount Snow"
+     },
+     {
+      "sites": [
+       "Bromley"
+      ],
+      "amount": "2–6″",
+      "scope": "Bromley"
+     },
+     {
+      "sites": [
+       "Stratton"
+      ],
+      "amount": "2–6″",
+      "scope": "Stratton"
+     },
+     {
+      "sites": [
+       "Haystack"
+      ],
+      "amount": "2–6″",
+      "scope": "Haystack"
+     },
+     {
+      "sites": [
+       "Okemo"
+      ],
+      "amount": "2–6″",
+      "scope": "Okemo"
+     },
+     {
+      "sites": [
+       "Magic Mountain"
+      ],
+      "amount": "0–3″",
+      "scope": "Magic"
+     },
+     {
+      "sites": [
+       "Saskadena"
+      ],
+      "amount": "0–2″",
+      "scope": "Saskadena"
+     },
+     {
+      "sites": [
+       "Quechee"
+      ],
+      "amount": "0–2″",
+      "scope": "Quechee"
+     },
+     {
+      "sites": [
+       "Cannon"
+      ],
+      "amount": "10–14″",
+      "scope": "Cannon"
+     },
+     {
+      "sites": [
+       "Bretton Woods"
+      ],
+      "amount": "8–12″",
+      "scope": "Bretton Woods"
+     },
+     {
+      "sites": [
+       "Loon"
+      ],
+      "amount": "3–7″",
+      "scope": "Loon"
+     },
+     {
+      "sites": [
+       "Waterville Valley"
+      ],
+      "amount": "3–7″",
+      "scope": "Waterville Valley"
+     },
+     {
+      "sites": [
+       "Tenney"
+      ],
+      "amount": "2–6″",
+      "scope": "Tenney"
+     },
+     {
+      "sites": [
+       "Mount Sunapee"
+      ],
+      "amount": "0–3″",
+      "scope": "Mount Sunapee"
+     },
+     {
+      "sites": [
+       "Dartmouth"
+      ],
+      "amount": "0–3″",
+      "scope": "Dartmouth"
+     },
+     {
+      "sites": [
+       "Whaleback"
+      ],
+      "amount": "0–3″",
+      "scope": "Whaleback"
+     }
+    ],
+    "primary": false,
+    "note": "Highest lift served point only · Dec 16 at 1 AM through Dec 17 at 1 AM ET."
    }
   ]
  }
