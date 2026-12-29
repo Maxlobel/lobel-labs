@@ -4,22 +4,23 @@
 <title>Who owns Boston? | Max Lobel</title>
 <meta name="description" content="Trace ownership and investment in Boston businesses, brands and buildings. Explore sources by firm or neighborhood.">
 <link rel="stylesheet" href="/who-owns-boston/style.css">
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
 <script defer src="/who-owns-boston/app.js"></script>
-<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 </head><body>
 <header><a href="/#projects">← Max Lobel</a><a href="#method">Method</a></header>
 <main>
 <div id="intro"><h1>Who owns Boston?</h1></div>
 <section id="explore">
-<div class="search"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="query" type="search" aria-label="Business, investor, address or neighborhood" placeholder="Search a place, firm or address" autocomplete="off"></div>
-<nav id="modes" aria-label="View"></nav><div id="feature"></div><nav id="tabs" aria-label="Browse by category"></nav><div class="toolbar"><div id="context" aria-live="polite"></div></div>
+<div class="search"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="query" type="search" aria-label="Business, investor, address or neighborhood" placeholder="Place, firm, address or neighborhood" autocomplete="off"><button id="erase" type="button" aria-label="Clear search" hidden>×</button></div>
+<nav id="modes" aria-label="View"></nav>
+<div class="toolbar"><label id="categories"><select id="tabs" aria-label="Category"></select></label><div id="context" role="status"></div></div>
+<div id="scope"></div><div id="feature"></div>
 <div id="atlas" hidden><div id="map" aria-label="Map of selected locations"><p>Loading map…</p></div><div id="legend"></div><p id="map-note" class="fine"></p></div>
 <section id="comparison" hidden></section>
-<div id="list" aria-label="Owners and portfolios"></div>
+<div id="list" aria-label="Owners and portfolios"><p class="empty">Loading directory…</p></div>
+<noscript>Enable JavaScript to search the directory. <a href="https://properties.boston.gov/">Boston Property Lookup ↗</a></noscript>
 
 </section>
-<article id="detail" hidden></article>
+<article id="detail" hidden tabindex="-1"></article>
 </main>
 </body></html>
 

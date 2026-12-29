@@ -8,7 +8,7 @@
         "owner": "Inspire Brands",
         "rel": "c",
         "confidence": "Confirmed",
-        "source": 0
+        "source": 1
       },
       {
         "child": "Inspire Brands",
@@ -23,6 +23,11 @@
         "url": "https://www.roarkcapital.com/portfolio",
         "period": null,
         "checked": "2026-12-28"
+      },
+      {
+        "url": "https://inspirebrands.com/inspire-brands-completes-acquisition-of-dunkin-brands/",
+        "period": "2020-12-15",
+        "checked": "2026-12-29"
       }
     ],
     "category": 0,
@@ -153,7 +158,7 @@
         "owner": "Inspire Brands",
         "rel": "c",
         "confidence": "Confirmed",
-        "source": 0
+        "source": 1
       },
       {
         "child": "Inspire Brands",
@@ -168,6 +173,11 @@
         "url": "https://www.roarkcapital.com/portfolio",
         "period": null,
         "checked": "2026-12-28"
+      },
+      {
+        "url": "https://inspirebrands.com/inspire-brands-completes-acquisition-of-dunkin-brands/",
+        "period": "2020-12-15",
+        "checked": "2026-12-29"
       }
     ],
     "category": 0,
@@ -401,6 +411,11 @@
         "url": "https://www.yahoo.com/news/chain-serving-mexican-street-food-095737878.html",
         "period": "2025",
         "checked": "2026-12-28"
+      },
+      {
+        "url": "https://ir.redrobin.com/governance/board-of-directors",
+        "period": null,
+        "checked": "2026-12-29"
       }
     ],
     "category": 0,
@@ -423,6 +438,11 @@
         "url": "https://www.yahoo.com/news/chain-serving-mexican-street-food-095737878.html",
         "period": "2025",
         "checked": "2026-12-28"
+      },
+      {
+        "url": "https://ir.redrobin.com/governance/board-of-directors",
+        "period": null,
+        "checked": "2026-12-29"
       }
     ],
     "category": 0,
@@ -445,6 +465,11 @@
         "url": "https://www.yahoo.com/news/chain-serving-mexican-street-food-095737878.html",
         "period": "2025",
         "checked": "2026-12-28"
+      },
+      {
+        "url": "https://ir.redrobin.com/governance/board-of-directors",
+        "period": null,
+        "checked": "2026-12-29"
       }
     ],
     "category": 0,
@@ -467,6 +492,11 @@
         "url": "https://www.yahoo.com/news/chain-serving-mexican-street-food-095737878.html",
         "period": "2025",
         "checked": "2026-12-28"
+      },
+      {
+        "url": "https://www.bostonglobe.com/2024/10/24/business/bgood-restaurant-closes/",
+        "period": "2024-10-24",
+        "checked": "2026-12-29"
       }
     ],
     "category": 0,
@@ -489,6 +519,11 @@
         "url": "https://www.yahoo.com/news/chain-serving-mexican-street-food-095737878.html",
         "period": "2025",
         "checked": "2026-12-28"
+      },
+      {
+        "url": "https://ir.redrobin.com/governance/board-of-directors",
+        "period": null,
+        "checked": "2026-12-29"
       }
     ],
     "category": 0,
@@ -1131,7 +1166,7 @@
         "owner": "BioMed Realty",
         "rel": "c",
         "confidence": "Confirmed",
-        "source": 0
+        "source": 1
       },
       {
         "child": "BioMed Realty",
@@ -1146,6 +1181,16 @@
         "url": "https://www.nmrk.com/insights/press-releases/newmark-completes-sale-of-601-congress-in-boston-massachusetts",
         "period": "2021",
         "checked": "2026-12-28"
+      },
+      {
+        "url": "https://www.biospace.com/biomed-realty-acquires-flagship-property-in-boston-s-seaport-district",
+        "period": "2021-01-06",
+        "checked": "2026-12-29"
+      },
+      {
+        "url": "https://www.blackstone.com/news/press/blackstone-real-estate-completes-acquisition-of-premier-lab-office-portfolio-from-brookfield-fund/",
+        "period": "2020-12-14",
+        "checked": "2026-12-29"
       }
     ],
     "area": "Seaport",
@@ -1888,7 +1933,7 @@
         "owner": "IVI RMA",
         "rel": "c",
         "confidence": "Confirmed",
-        "source": 0
+        "source": 1
       }
     ],
     "sources": [
@@ -1896,6 +1941,11 @@
         "url": "https://rmanetwork.com/blog/boston-ivf-trio/",
         "period": "2024-01-31",
         "checked": "2026-12-28"
+      },
+      {
+        "url": "https://investor.wedbush.com/wedbush/article/bizwire-2024-1-31-ivi-rma-completes-acquisition-of-north-american-operations-of-eugin-group-including-boston-ivf-and-trio",
+        "period": "2024-01-31",
+        "checked": "2026-12-29"
       }
     ],
     "category": 6,
@@ -2520,6 +2570,11 @@
         "url": "https://finance.yahoo.com/real-estate/articles/jones-street-closes-senior-construction-130000751.html",
         "period": "2026-12-15",
         "checked": "2026-12-28"
+      },
+      {
+        "url": "https://www.connectcre.com/stories/jones-street-completes-financing-for-class-a-multifamily-in-south-boston/",
+        "period": "2026-12-15",
+        "checked": "2026-12-29"
       }
     ],
     "area": "South Boston",
