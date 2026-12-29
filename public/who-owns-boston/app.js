@@ -99,6 +99,21 @@ function sector(p){
  if([4,5].includes(p.category))return p.city==='Boston'?2:9;
  return [1,5,5,3,2,2,4,6,7][p.category];
 }
+function comparison(tab, scoped){
+ const panel=$('comparison');
+ const deals=finance.deals.filter(d=>d.scope==='boston'&&shown.some(p=>p.id===d.id))
+  .sort((a,b)=>b.usdBillions-a.usdBillions);
+ panel.hidden=deals.length<2;
+ if(panel.hidden){panel.innerHTML='';return}
+ const rows=deals.map(d=>{
+  const p=shown.find(x=>x.id===d.id);
+  const kind=d.parties.length>1?'Joint purchase':d.type.includes('auction')?'Auction':'Purchase';
+  return '<a class="compareRow" href="'+path('place',p.id)+'"><span class="buyer">'+esc(d.parties.join(' + '))+'</span><b>'+dollar(d.usdBillions)+'</b><small>'+esc(p.name)+' · '+kind+' · '+esc(d.date.slice(0,4))+'</small><span class="track" aria-hidden="true"><i style="width:'+100*d.usdBillions*1000/localScale()+'%"></i></span></a>';
+ });
+ const compact=!tab&&!scoped;
+ panel.innerHTML='<h2>Boston property sales</h2><p>Full sale prices · Buyer contributions unknown</p>'+rows.slice(0,compact?3:rows.length).join('')+
+  (compact&&rows.length>3?'<a class="allSales" href="#browse=Boston+property">Compare all '+rows.length+' sales →</a>':'');
+}
 const visited=new Set();
 function render(){
  const q=$('query').value.trim(), scoped=!!(q||params.get('firm')||params.get('area')||params.get('category')||params.get('type'));
@@ -110,6 +125,7 @@ function render(){
  }).join('');
  const visible=portfolios.map(g=>({...g,key:tab+'|'+g.name,paths:g.paths.filter(x=>(!tab||sector(x.p)===tab)&&matchesPath(x))})).filter(g=>g.paths.length);
  shown=uniquePlaces(visible.flatMap(g=>g.paths));
+ comparison(tab,scoped);
  const rank=g=>groupedOwner(g.name)?5:lenderOnly(g)?4:g.paths.every(x=>['seller','s'].includes(rootRel(x)))?3:tab===2?0:g.name==='Roark Capital'?-1:g.paths.some(x=>['c','l'].includes(rootRel(x)))?0:1;
  visible.sort((a,b)=>rank(a)-rank(b)||(tab===2?largestLocal(b)-largestLocal(a):0)||a.name.localeCompare(b.name));
  if(!scoped&&visible.length&&!visited.has(tab)){openOwners.add(visible[0].key);visited.add(tab)}
@@ -128,7 +144,7 @@ function render(){
   shown.sort((a,b)=>Number(exact(b))-Number(exact(a))||a.name.localeCompare(b.name));
   $('list').innerHTML=shown.length?'<div class="section-list">'+shown.map(result).join('')+'</div>':'<p class="empty">No entry found. Coverage is incomplete. Try a shorter name or <a href="'+mail+encodeURIComponent(q)+'">suggest a place</a>.</p>';
  }else $('list').innerHTML=visible.map(ownerCard).join('');
- $('context').textContent=scoped?[params.get('firm')||params.get('area')||'',shown.length+' '+(shown.length===1?'result':'results')].filter(Boolean).join(' · '):shown.length+' entries · '+shown.filter(p=>p.status==='u').length+' unknown';
+ $('context').textContent=scoped?[params.get('firm')||params.get('area')||'',shown.length+' '+(shown.length===1?'result':'results')].filter(Boolean).join(' · '):shown.length+' entries · '+shown.filter(p=>p.status==='u').length+' ownership unknown';
 
  if(scoped){const clear=document.createElement('a');clear.href='#';clear.textContent=' Clear';$('context').append(clear)}
  const mapMode=params.get('view')==='map';$('atlas').hidden=!mapMode;
@@ -206,6 +222,6 @@ function profile(p){
  (p.links.length? p.sources.map((s,i)=>p.links.some(l=>l.source===i)||i===p.researchSource?'':'<section class="additional-source"><p>Additional research source</p>'+evidence(s,true)+'</section>').join(''):'')+'<p><a href="'+mail+encodeURIComponent(p.name)+'">Report a correction</a></p>'
 }
 function method(){
- return '<h1>How we check ownership</h1><p>This December 2026 directory began with a search for investor holdings. It mixes individual properties, portfolios, businesses and brands. Each counts once. Unknown counts refer only to these entries. No citywide estimate is possible.</p><h2>Reading the dollar amounts</h2><p>Boston property transactions are historical prices for whole properties located in Boston. They may include joint buyers and debt; they do not establish invested equity or current value. The opening example is an editorial selection. Boston property sorts firms by their largest listed transaction. Counts cover distinct entries. A place can have multiple connections. The same joint deal can appear under multiple participants; never add those amounts. The small bars share a scale based on the largest documented Boston property deal. Company acquisitions, financing rounds, commitments, and deals outside Boston appear separately and are not ranked. A company-level amount is not a Boston allocation. Unknown is not zero. We do not use global assets under management as a proxy for Boston investment.</p><h2>How to read the map</h2><p>Pins mark approximate locations. Chains, portfolios and addresses without reliable coordinates stay in the list. An area can represent a Boston neighborhood or a separate municipality. Search an owner to isolate its records.</p><h2>Relationships</h2><p>Control means majority ownership or a source naming the owner. Minority / undisclosed stake means an investment whose control is not established. Growth or venture funding records a financing round. Neither establishes control. Lenders provide debt financing and are shown separately from owners. The loan amount does not establish equity ownership. Pending sales need closing evidence. Local or public groups family, independent and publicly traded owners. We omit private names. Unknown means the available records do not establish an owner.</p><h2>Evidence</h2><p>Confirmed means a participant or primary record documents that event. Reported means secondary coverage. Likely means indirect evidence. We have held back tax mailing matches for further review. A lender, manager or tax contact alone cannot establish ownership.</p><p>Dates beside sources refer to an event or reporting period where known. The review date records when we checked the evidence, not a guarantee of present ownership. Please send a record name, a supporting document and its date.</p><a href="'+mail+'">Send a correction</a>';
+ return '<h1>How we check ownership</h1><p>This December 2026 directory began with a search for investor holdings. It mixes individual properties, portfolios, businesses and brands. Each counts once. Unknown counts refer only to these entries. No citywide estimate is possible.</p><h2>Reading the dollar amounts</h2><p>Boston property transactions are historical prices for whole properties located in Boston. They may include joint buyers and debt; they do not establish invested equity or current value. The opening example is an editorial selection. Boston property sorts firms by their largest listed transaction. Counts cover distinct entries. A place can have multiple connections. The same joint deal can appear under multiple participants; never add those amounts. Each bar starts at zero and uses the largest listed Boston property sale as its maximum. The comparison shows each transaction once, including joint buyers together. Historical prices are in nominal dollars. They do not measure the current size of each portfolio. Company acquisitions, financing rounds, commitments, and deals outside Boston appear separately and are not ranked. A company-level amount is not a Boston allocation. Unknown is not zero. We do not use global assets under management as a proxy for Boston investment.</p><h2>How to read the map</h2><p>Pins mark approximate locations. Chains, portfolios and addresses without reliable coordinates stay in the list. An area can represent a Boston neighborhood or a separate municipality. Search an owner to isolate its records.</p><h2>Relationships</h2><p>Control means majority ownership or a source naming the owner. Minority / undisclosed stake means an investment whose control is not established. Growth or venture funding records a financing round. Neither establishes control. Lenders provide debt financing and are shown separately from owners. The loan amount does not establish equity ownership. Pending sales need closing evidence. Local or public groups family, independent and publicly traded owners. We omit private names. Unknown means the available records do not establish an owner.</p><h2>Evidence</h2><p>Confirmed means a participant or primary record documents that event. Reported means secondary coverage. Likely means indirect evidence. We have held back tax mailing matches for further review. A lender, manager or tax contact alone cannot establish ownership.</p><p>Dates beside sources refer to an event or reporting period where known. The review date records when we checked the evidence, not a guarantee of present ownership. Please send a record name, a supporting document and its date.</p><a href="'+mail+'">Send a correction</a>';
 }
 

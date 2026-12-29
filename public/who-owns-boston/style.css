@@ -166,3 +166,17 @@ article{margin-top:24px}article h2{margin:24px 0 10px}article p{margin:12px 0}ar
 .related{display:flex;flex-wrap:wrap;gap:8px 16px;margin-bottom:20px}
 .related a{padding:6px 0}
 @media(max-width:480px){.owner>summary{padding:15px 13px}.owner[open]>.portfolio{padding:0 12px 12px}.headline h2{font-size:19px}.preview{font-size:13px}.portfolio .tree{margin-left:0}.branch>summary{font-size:13px}}
+#comparison{padding:16px 18px 4px;margin-bottom:16px;background:#edf4ee;border:1px solid #d6e6db;border-radius:14px}
+#comparison h2{font-size:19px;letter-spacing:-.03em}
+#comparison p{font-size:12px;color:#4b6659;margin:2px 0 5px}
+.compareRow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:baseline;color:#162e29;padding:10px 0;text-decoration:none}
+.compareRow:hover .buyer{text-decoration:underline}
+.buyer{font-size:15px;font-weight:650;line-height:1.3}
+.compareRow b{font-size:18px;letter-spacing:-.035em;font-variant-numeric:tabular-nums;color:#0c6047}
+.compareRow small,.track{grid-column:1/-1}
+.compareRow small{font-size:12px;color:#496457}
+.track,.track i{display:block;height:7px;border-radius:4px}
+.track{margin-top:4px;background:#d8e6db}
+.track i{background:#16765a}
+.allSales{display:block;font-size:13px;font-weight:650;padding:12px 0;text-decoration:none}
+@media(max-width:420px){#comparison{padding:13px 14px 3px}.compareRow{padding:8px 0}}
