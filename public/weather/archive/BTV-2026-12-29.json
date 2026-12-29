@@ -1,0 +1,37 @@
+{
+  "station": "BTV",
+  "coords": [
+    44.4719,
+    -73.1533
+  ],
+  "url": "https://api.weather.gov/gridpoints/BTV/91,57/forecast/hourly",
+  "updateTime": "2026-12-28T20:39:40+00:00",
+  "generatedAt": "2026-12-29T00:37:46+00:00",
+  "captured": "2026-12-29T00:37:46.766Z",
+  "forecasts": [
+    {
+      "valid": "2026-12-29T18:00:00.000Z",
+      "temperatureF": 33
+    },
+    {
+      "valid": "2026-12-30T18:00:00.000Z",
+      "temperatureF": 28
+    },
+    {
+      "valid": "2026-12-31T18:00:00.000Z",
+      "temperatureF": 28
+    },
+    {
+      "valid": "2027-01-01T18:00:00.000Z",
+      "temperatureF": 29
+    },
+    {
+      "valid": "2027-01-02T18:00:00.000Z",
+      "temperatureF": 26
+    },
+    {
+      "valid": "2027-01-03T18:00:00.000Z",
+      "temperatureF": 26
+    }
+  ]
+}

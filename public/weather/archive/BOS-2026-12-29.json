@@ -1,0 +1,37 @@
+{
+  "station": "BOS",
+  "coords": [
+    42.3606,
+    -71.0098
+  ],
+  "url": "https://api.weather.gov/gridpoints/BOX/73,101/forecast/hourly",
+  "updateTime": "2026-12-28T21:55:24+00:00",
+  "generatedAt": "2026-12-29T00:19:21+00:00",
+  "captured": "2026-12-29T00:37:46.012Z",
+  "forecasts": [
+    {
+      "valid": "2026-12-29T18:00:00.000Z",
+      "temperatureF": 47
+    },
+    {
+      "valid": "2026-12-30T18:00:00.000Z",
+      "temperatureF": 38
+    },
+    {
+      "valid": "2026-12-31T18:00:00.000Z",
+      "temperatureF": 40
+    },
+    {
+      "valid": "2027-01-01T18:00:00.000Z",
+      "temperatureF": 42
+    },
+    {
+      "valid": "2027-01-02T18:00:00.000Z",
+      "temperatureF": 39
+    },
+    {
+      "valid": "2027-01-03T18:00:00.000Z",
+      "temperatureF": 37
+    }
+  ]
+}
