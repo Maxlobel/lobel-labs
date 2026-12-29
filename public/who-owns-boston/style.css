@@ -141,3 +141,28 @@ article{margin-top:24px}article h2{margin:24px 0 10px}article p{margin:12px 0}ar
 .sector .owner h2{font-size:18px}
 .toolbar{padding:14px 2px 4px}
 .search{margin-top:18px}
+#tabs{display:flex;gap:20px;overflow:auto;scrollbar-width:none;border-bottom:1px solid var(--line);margin-top:10px}
+#tabs a{color:#51665b;text-decoration:none;white-space:nowrap;font-size:14px;padding:11px 0;border-bottom:2px solid transparent}
+#tabs a[aria-current]{border-color:var(--green);font-weight:700;color:var(--green)}
+.toolbar{padding:12px 0;font-size:12px}
+#list>.owner{border:1px solid var(--line);background:white;border-radius:13px;margin-bottom:10px}
+#list>.owner[open]{border-color:#aec7b9}
+.headline,.pair,.sale{display:flex;align-items:center;gap:8px;width:100%}
+.headline h2{flex:1;font-size:21px}
+.headline small{color:#466458;font-size:12px}
+.owner[open]>.portfolio{padding:0 16px 14px}
+.portfolio .tree{padding:0 0 0 15px;margin:0 0 0 5px;border-left:1px solid #9cbbaa}
+.portfolio .tree>li{position:relative}
+.tree>li:before{content:'';position:absolute;left:-16px;top:23px;width:12px;border-top:1px solid #9cbbaa}
+.portfolio>.tree>li>.branch,.portfolio .branch{margin:0;padding:0;background:none;border:0}
+.branch>summary{min-height:46px;justify-content:space-between;flex-wrap:nowrap}
+.branch-name{overflow-wrap:anywhere}
+.portfolio .place{display:block;padding:12px 0;min-height:46px}
+.pair strong{flex:1}
+.pair .badge,.branch .badge{flex:none;font-size:11px}
+.sale{justify-content:space-between;margin-top:6px;color:var(--green)}
+.sale b{font-size:19px}
+.place .local-bar{display:block}
+.related{display:flex;flex-wrap:wrap;gap:8px 16px;margin-bottom:20px}
+.related a{padding:6px 0}
+@media(max-width:480px){.owner>summary{padding:15px 13px}.owner[open]>.portfolio{padding:0 12px 12px}.headline h2{font-size:19px}.preview{font-size:13px}.portfolio .tree{margin-left:0}.branch>summary{font-size:13px}}
