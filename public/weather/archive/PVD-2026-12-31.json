@@ -1,0 +1,37 @@
+{
+  "station": "PVD",
+  "coords": [
+    41.7225,
+    -71.4325
+  ],
+  "url": "https://api.weather.gov/gridpoints/BOX/64,70/forecast/hourly",
+  "updateTime": "2026-12-31T21:15:29+00:00",
+  "generatedAt": "2026-12-31T21:52:24+00:00",
+  "captured": "2026-12-31T21:52:24.293Z",
+  "forecasts": [
+    {
+      "valid": "2027-01-01T18:00:00.000Z",
+      "temperatureF": 43
+    },
+    {
+      "valid": "2027-01-02T18:00:00.000Z",
+      "temperatureF": 40
+    },
+    {
+      "valid": "2027-01-03T18:00:00.000Z",
+      "temperatureF": 38
+    },
+    {
+      "valid": "2027-01-04T18:00:00.000Z",
+      "temperatureF": 37
+    },
+    {
+      "valid": "2027-01-05T18:00:00.000Z",
+      "temperatureF": 40
+    },
+    {
+      "valid": "2027-01-06T18:00:00.000Z",
+      "temperatureF": 44
+    }
+  ]
+}
