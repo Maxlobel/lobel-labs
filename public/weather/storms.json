@@ -2,7 +2,13 @@
  {
   "start": "2026-12-29",
   "end": "2026-12-30",
-  "reports": {},
+  "reports": {
+   "Pico": [
+    6,
+    6,
+    "https://picomountain.com/mountain-report?category=Competition"
+   ]
+  },
   "calls": [
    {
     "station": "WMUR",
@@ -192,6 +198,133 @@
       ],
       "amount": "1–2″ possible locally",
       "scope": "Southern Greens overnight through Wednesday morning."
+     }
+    ],
+    "primary": false
+   },
+   {
+    "station": "Killington",
+    "by": "",
+    "type": "Resorts",
+    "date": "2026-12-30",
+    "time": "17:17",
+    "url": "https://killington.com/mountain-report?page=8",
+    "notes": [
+     {
+      "sites": [
+       "Killington"
+      ],
+      "amount": "6″ reported",
+      "scope": "Wednesday afternoon update. The resort did not specify the overnight cutoff."
+     }
+    ],
+    "primary": false
+   },
+   {
+    "station": "WMTW",
+    "by": "Colleen Hurley",
+    "type": "TV weather",
+    "date": "2026-12-30",
+    "time": "13:57",
+    "url": "https://www.wmtw.com/article/few-flurries-possible-in-parts-of-maine-with-a-colder-night-ahead-dec-30-2026/74818394",
+    "notes": [
+     {
+      "sites": [
+       "Sunday River",
+       "Sugarloaf",
+       "Saddleback"
+      ],
+      "amount": "Flurries possible",
+      "scope": "Wednesday afternoon update. Accumulating snow was concentrated Downeast."
+     }
+    ],
+    "primary": false
+   },
+   {
+    "station": "WPTZ",
+    "by": "Andrew Grautski",
+    "type": "TV weather",
+    "date": "2026-12-30",
+    "time": "13:17",
+    "url": "https://www.mynbc5.com/article/staying-chilly-and-cloudy-snow-tapers-wednesday-afternoon-12-30-26/74818660",
+    "notes": [
+     {
+      "sites": [
+       "Jay Peak",
+       "Stowe",
+       "Sugarbush",
+       "Killington",
+       "Mount Snow",
+       "Loon",
+       "Cannon",
+       "Wildcat",
+       "Bretton Woods"
+      ],
+      "amount": "Snow tapering",
+      "scope": "Wednesday afternoon. Snow lingers longest in the Northeast Kingdom and New Hampshire."
+     }
+    ],
+    "primary": false
+   },
+   {
+    "station": "WMUR",
+    "by": "Kevin Skarupa",
+    "type": "TV weather",
+    "date": "2026-12-30",
+    "time": "13:05",
+    "url": "https://www.wmur.com/article/new-hampshire-weather-forecast-1229/74810416",
+    "notes": [
+     {
+      "sites": [
+       "Loon",
+       "Cannon",
+       "Wildcat",
+       "Bretton Woods"
+      ],
+      "amount": "1–3″ possible",
+      "scope": "Wednesday update for northern and western New Hampshire and higher terrain."
+     }
+    ],
+    "primary": false
+   },
+   {
+    "station": "WCAX",
+    "by": "Peter Kvietkauskas",
+    "type": "TV weather",
+    "date": "2026-12-30",
+    "time": "03:56",
+    "url": "https://www.wcax.com/2026/12/30/some-additional-powder-today-looking-quiet-heading-into-2027/",
+    "notes": [
+     {
+      "sites": [
+       "Jay Peak",
+       "Stowe",
+       "Sugarbush",
+       "Killington",
+       "Loon",
+       "Cannon",
+       "Wildcat",
+       "Bretton Woods"
+      ],
+      "amount": "A few more inches possible",
+      "scope": "Wednesday morning regional update. Showers expected to wind down by early afternoon."
+     }
+    ],
+    "primary": false
+   },
+   {
+    "station": "7News",
+    "by": "Chris Lambert",
+    "type": "TV weather",
+    "date": "2026-12-30",
+    "url": "https://whdh.com/weather-blog/am-flakes-quiet-pattern/",
+    "notes": [
+     {
+      "sites": [
+       "Wachusett"
+      ],
+      "amount": "Coating to ½″",
+      "scope": "Wednesday morning · Spotty accumulation in the Boston forecast area."
      }
     ],
     "primary": false
