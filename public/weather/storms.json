@@ -328,6 +328,26 @@
      }
     ],
     "primary": false
+   },
+   {
+    "station": "SnowBrains",
+    "by": "WeatherBrains",
+    "type": "Ski publications",
+    "date": "2026-12-28",
+    "url": "https://snowbrains.com/snowbrains-forecast-northern-vermont-leads-the-northeast-with-12-16-inches-by-wednesday-night/",
+    "primary": false,
+    "notes": [
+     {
+      "sites": [
+       "Sugarbush",
+       "Stowe",
+       "Smugglers’ Notch",
+       "Jay Peak"
+      ],
+      "amount": "2–3″",
+      "scope": "Northern Greens from Sugarbush to Jay Peak · Additional snow late Tuesday night into Wednesday."
+     }
+    ]
    }
   ]
  },
@@ -1335,6 +1355,56 @@
      }
     ],
     "primary": false
+   },
+   {
+    "station": "SnowBrains",
+    "by": "WeatherBrains",
+    "type": "Ski publications",
+    "date": "2026-12-28",
+    "url": "https://snowbrains.com/snowbrains-forecast-northern-vermont-leads-the-northeast-with-12-16-inches-by-wednesday-night/",
+    "primary": false,
+    "notes": [
+     {
+      "sites": [
+       "Sugarloaf",
+       "Wildcat"
+      ],
+      "amount": "9–11″",
+      "scope": "Sugarloaf and Wildcat · Upper slopes only, by 8 AM Tuesday."
+     },
+     {
+      "sites": [
+       "Smugglers’ Notch",
+       "Stowe",
+       "Sugarbush"
+      ],
+      "amount": "7–9″",
+      "scope": "Smugglers’ Notch, Stowe and Sugarbush · By 8 AM Tuesday. Less on lower trails."
+     },
+     {
+      "sites": [
+       "Smugglers’ Notch",
+       "Stowe",
+       "Jay Peak"
+      ],
+      "amount": "3–4″",
+      "scope": "Smugglers’ Notch, Stowe and Jay Peak · Additional daytime snow Tuesday."
+     },
+     {
+      "sites": [
+       "Cannon"
+      ],
+      "amount": "4–6″",
+      "scope": "Cannon · From Monday night through Tuesday evening."
+     },
+     {
+      "sites": [
+       "Loon"
+      ],
+      "amount": "1″ possible",
+      "scope": "Loon · Snow line could stay above the summit much of Monday night."
+     }
+    ]
    }
   ]
  },
