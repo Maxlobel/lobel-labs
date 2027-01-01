@@ -1,0 +1,37 @@
+{
+  "station": "ORH",
+  "coords": [
+    42.2673,
+    -71.8757
+  ],
+  "url": "https://api.weather.gov/gridpoints/BOX/45,92/forecast/hourly",
+  "updateTime": "2027-01-01T21:14:25+00:00",
+  "generatedAt": "2027-01-01T22:16:01+00:00",
+  "captured": "2027-01-01T22:16:02.013Z",
+  "forecasts": [
+    {
+      "valid": "2027-01-02T18:00:00.000Z",
+      "temperatureF": 33
+    },
+    {
+      "valid": "2027-01-03T18:00:00.000Z",
+      "temperatureF": 33
+    },
+    {
+      "valid": "2027-01-04T18:00:00.000Z",
+      "temperatureF": 35
+    },
+    {
+      "valid": "2027-01-05T18:00:00.000Z",
+      "temperatureF": 36
+    },
+    {
+      "valid": "2027-01-06T18:00:00.000Z",
+      "temperatureF": 42
+    },
+    {
+      "valid": "2027-01-07T18:00:00.000Z",
+      "temperatureF": 45
+    }
+  ]
+}
