@@ -20,6 +20,19 @@ export type Project = {
 };
 export const projects: Project[] = [
   {
+    slug: "framehouse",
+    title: "Framehouse",
+    category: "Creative tools · Animation",
+    status: "Beta",
+    summary: "Turn a short script into a vertical animation. Pick a story, edit five captions, add narration and export the video.",
+    problem: "How quickly can you turn a story into a watchable first cut?",
+    contribution: "Built an animation editor with reusable scenes, timing controls and browser recording.",
+    current: "Three animated templates with local version history.",
+    tools: ["Animation", "Video", "Storytelling"],
+    href: "/projects/framehouse",
+    demoHref: "/projects/framehouse",
+  },
+  {
     slug: "who-owns-boston",
     title: "Who Owns Boston?",
     category: "Personal project · Local research",

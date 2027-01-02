@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Framehouse | Animated shorts by Max Lobel</title>
+<meta name="description" content="Make a vertical animated short. Choose a story, edit the captions and save your video right in your browser.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101113;color:#f6f5ef;font:15px system-ui,sans-serif}header,main,.row,.transport{display:flex;align-items:center;justify-content:space-between;gap:12px}header{padding:18px 5%;border-bottom:1px solid #303136}header b{font-size:20px;letter-spacing:-.9px}i{display:inline-block;width:15px;height:16px;background:#c0f39c;clip-path:polygon(0 0,100% 50%,0 100%);vertical-align:-1px;margin-right:8px}a{color:inherit;text-decoration:none}header a,small,summary,output{font-size:13px;color:#b1b2b9}
+main{max-width:970px;padding:36px 30px;margin:auto;gap:7%}article{width:53%}section{width:40%;max-width:370px}canvas{display:block;border-radius:20px;width:100%;aspect-ratio:9/16;cursor:pointer;box-shadow:0 15px 60px #0005}h1{font-size:clamp(32px,4vw,52px);letter-spacing:-2px;margin:10px 0 22px;font-weight:600}button,select,input,textarea,.btn{font:inherit;color:inherit;background:#222428;border:1px solid #383a3f;border-radius:11px;padding:11px 13px;min-width:0}button,select,summary,.btn{cursor:pointer}button:hover,.btn:hover,select:hover{border-color:#c0f39c}button:disabled{opacity:.55;cursor:default}.primary{background:#c0f39c;color:#152013;font-weight:650;border:0;text-align:center}.wide{display:block;width:100%;padding:15px;margin:13px 0 8px}nav{display:grid;gap:7px;grid-template-columns:repeat(3,1fr)}nav button{padding:6px 6px 10px;font-size:13px;text-align:left}nav span{padding:5px;display:block}nav canvas{width:100%;border-radius:7px;aspect-ratio:1.5;box-shadow:none}button[aria-pressed=true]{border-color:#c0f39c;color:#c0f39c}label{display:block;color:#b1b2b9;font-size:13px;margin:17px 0 7px}textarea{width:100%;font-size:16px;line-height:1.6;resize:vertical;min-height:155px}input[type=range]{accent-color:#c0f39c;flex:1;padding:0;margin:0}.transport{margin:13px 0;font-size:13px;font-variant-numeric:tabular-nums}summary{padding:13px 0}details{border-top:1px solid #333;margin-top:16px}p{line-height:1.5;color:#bec0c4;font-size:14px}input[type=file],select{max-width:100%}output{display:block;text-align:center;min-height:20px}#download[hidden]{display:none}#tools{flex-wrap:wrap}#tools>*{flex:auto;font-size:14px}#info{color:#c0f39c;font:12px monospace;letter-spacing:1px}#progress{color:#c0f39c}
+@media(max-width:700px){main{flex-direction:column;padding:18px;gap:16px}section{width:min(100%,340px)}section canvas{max-height:50svh;width:auto;margin:auto;max-width:100%}article{width:100%;max-width:440px;display:flex;flex-direction:column}h1{font-size:30px;margin:4px 0 12px}header{padding:12px 5%}#actions{order:-1;margin-bottom:12px}#actions .wide{margin-top:0}#info{display:none}}
+</style></head><body>
+<header><b><i></i>Framehouse</b><a href="/#projects">← Max Lobel</a></header>
+<main><section>
+<canvas id="movie" width="720" height="1280" aria-label="Vertical animated preview"></canvas>
+<div class="transport"><button id="play">Play</button><input aria-label="Video position" id="seek" type="range" min="0" max="16" value="0" step=".01"><span id="time"></span><button id="sound">Sound off</button></div>
+</section><article>
+<div id="info">FIRST CUT &nbsp; / &nbsp; 9:16</div><div class="row"><h1 id="title"></h1><button id="next">New short ↗</button></div>
+<nav aria-label="Stories"></nav>
+<label for="lines">Captions · one line per scene</label>
+<textarea id="lines" rows="5" spellcheck="true"></textarea>
+<div class="row" id="tools"><select id="length" aria-label="Duration"><option value="10">10 seconds</option><option selected value="16">16 seconds</option><option value="24">24 seconds</option></select><button id="save">Save version</button><button id="reset">Reset</button></div>
+<div id="actions"><button class="primary wide" id="render">Export video</button><a id="download" class="primary wide" hidden>Save video</a><output id="progress"></output></div>
+<details><summary>Voiceover & sound</summary><p>Use your own narration or soundtrack in place of the ambient audio. Audio stays in this tab and ends with the video.</p><input type="file" accept="audio/*" id="audio"><button id="clear">Remove audio</button></details>
+<details><summary>Adapt a story with ChatGPT or Claude</summary><p>Copy the scene prompts, add your idea in your chat, then paste the five lines back into Captions.</p><button id="copy">Copy prompt</button><textarea hidden id="prompt" readonly></textarea></details>
+<details id="versions"><summary>Saved versions on this device</summary><div id="history"></div></details>
+</article></main>
+<script src="/projects/framehouse/film.js"></script>
+</body></html>
