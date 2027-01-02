@@ -1405,6 +1405,217 @@
       "scope": "Loon · Snow line could stay above the summit much of Monday night."
      }
     ]
+   },
+   {
+    "station": "WPTZ",
+    "by": "Tyler Jankoski",
+    "type": "TV weather",
+    "date": "2026-12-28",
+    "time": "17:12",
+    "url": "https://www.mynbc5.com/article/summit-snow-forecast-at-local-ski-mountains/74806079",
+    "primary": false,
+    "note": "Summit forecast spans both systems from Dec 28 at 1 PM to Dec 31 at 7 AM ET.",
+    "notes": [
+     {
+      "sites": [
+       "Stowe"
+      ],
+      "amount": "9–13″",
+      "scope": "Stowe · Highest lift served point, 66 hours ending Dec 31 at 7 AM ET."
+     },
+     {
+      "sites": [
+       "Smugglers’ Notch"
+      ],
+      "amount": "8–12″",
+      "scope": "Smugglers’ Notch · Highest lift served point, 66 hours ending Dec 31 at 7 AM ET."
+     },
+     {
+      "sites": [
+       "Jay Peak"
+      ],
+      "amount": "8–12″",
+      "scope": "Jay Peak · Highest lift served point, 66 hours ending Dec 31 at 7 AM ET."
+     },
+     {
+      "sites": [
+       "Mad River Glen"
+      ],
+      "amount": "8–12″",
+      "scope": "Mad River Glen · Highest lift served point, 66 hours ending Dec 31 at 7 AM ET."
+     },
+     {
+      "sites": [
+       "Sugarbush"
+      ],
+      "amount": "7–11″",
+      "scope": "Sugarbush · Highest lift served point, 66 hours ending Dec 31 at 7 AM ET."
+     },
+     {
+      "sites": [
+       "Pico"
+      ],
+      "amount": "7–11″",
+      "scope": "Pico · Highest lift served point, 66 hours ending Dec 31 at 7 AM ET."
+     },
+     {
+      "sites": [
+       "Killington"
+      ],
+      "amount": "7–11″",
+      "scope": "Killington · Highest lift served point, 66 hours ending Dec 31 at 7 AM ET."
+     },
+     {
+      "sites": [
+       "Bolton Valley"
+      ],
+      "amount": "6–10″",
+      "scope": "Bolton Valley · Highest lift served point, 66 hours ending Dec 31 at 7 AM ET."
+     },
+     {
+      "sites": [
+       "Middlebury"
+      ],
+      "amount": "4–8″",
+      "scope": "Middlebury · Highest lift served point, 66 hours ending Dec 31 at 7 AM ET."
+     },
+     {
+      "sites": [
+       "Stratton"
+      ],
+      "amount": "3–7″",
+      "scope": "Stratton · Highest lift served point, 66 hours ending Dec 31 at 7 AM ET."
+     },
+     {
+      "sites": [
+       "Mount Snow"
+      ],
+      "amount": "2–6″",
+      "scope": "Mount Snow · Highest lift served point, 66 hours ending Dec 31 at 7 AM ET."
+     },
+     {
+      "sites": [
+       "Okemo"
+      ],
+      "amount": "2–6″",
+      "scope": "Okemo · Highest lift served point, 66 hours ending Dec 31 at 7 AM ET."
+     },
+     {
+      "sites": [
+       "Bromley"
+      ],
+      "amount": "2–6″",
+      "scope": "Bromley · Highest lift served point, 66 hours ending Dec 31 at 7 AM ET."
+     },
+     {
+      "sites": [
+       "Haystack"
+      ],
+      "amount": "2–6″",
+      "scope": "Haystack · Highest lift served point, 66 hours ending Dec 31 at 7 AM ET."
+     },
+     {
+      "sites": [
+       "Magic Mountain"
+      ],
+      "amount": "0–3″",
+      "scope": "Magic Mountain · Highest lift served point, 66 hours ending Dec 31 at 7 AM ET."
+     },
+     {
+      "sites": [
+       "Burke Mountain"
+      ],
+      "amount": "0–3″",
+      "scope": "Burke Mountain · Highest lift served point, 66 hours ending Dec 31 at 7 AM ET."
+     },
+     {
+      "sites": [
+       "Saskadena"
+      ],
+      "amount": "0–2″",
+      "scope": "Saskadena · Highest lift served point, 66 hours ending Dec 31 at 7 AM ET."
+     },
+     {
+      "sites": [
+       "Quechee"
+      ],
+      "amount": "0–2″",
+      "scope": "Quechee · Highest lift served point, 66 hours ending Dec 31 at 7 AM ET."
+     },
+     {
+      "sites": [
+       "Bretton Woods"
+      ],
+      "amount": "0–3″",
+      "scope": "Bretton Woods · Highest lift served point, 66 hours ending Dec 31 at 7 AM ET."
+     },
+     {
+      "sites": [
+       "Cannon"
+      ],
+      "amount": "0–3″",
+      "scope": "Cannon · Highest lift served point, 66 hours ending Dec 31 at 7 AM ET."
+     },
+     {
+      "sites": [
+       "Waterville Valley"
+      ],
+      "amount": "0–3″",
+      "scope": "Waterville Valley · Highest lift served point, 66 hours ending Dec 31 at 7 AM ET."
+     },
+     {
+      "sites": [
+       "Mount Sunapee"
+      ],
+      "amount": "0–2″",
+      "scope": "Mount Sunapee · Highest lift served point, 66 hours ending Dec 31 at 7 AM ET."
+     },
+     {
+      "sites": [
+       "Loon"
+      ],
+      "amount": "0–2″",
+      "scope": "Loon · Highest lift served point, 66 hours ending Dec 31 at 7 AM ET."
+     },
+     {
+      "sites": [
+       "Dartmouth"
+      ],
+      "amount": "0–2″",
+      "scope": "Dartmouth · Highest lift served point, 66 hours ending Dec 31 at 7 AM ET."
+     },
+     {
+      "sites": [
+       "Whaleback"
+      ],
+      "amount": "Trace",
+      "scope": "Whaleback · Highest lift served point, 66 hours ending Dec 31 at 7 AM ET."
+     },
+     {
+      "sites": [
+       "Tenney"
+      ],
+      "amount": "Trace",
+      "scope": "Tenney · Highest lift served point, 66 hours ending Dec 31 at 7 AM ET."
+     }
+    ]
+   },
+   {
+    "station": "Wildcat",
+    "by": "",
+    "type": "Resorts",
+    "date": "2026-12-30",
+    "url": "https://www.boston.com/travel/skiing/2026/12/30/more-snow-yes-please-ski-resorts-rejoice-over-fresh-snow/",
+    "primary": false,
+    "notes": [
+     {
+      "sites": [
+       "Wildcat"
+      ],
+      "amount": "6–10″ reported",
+      "scope": "Wildcat officials reported Tuesday snowfall from the nor’easter. Full storm cutoff unspecified. Source: Boston.com."
+     }
+    ]
    }
   ]
  },
