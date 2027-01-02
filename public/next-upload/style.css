@@ -159,3 +159,12 @@ td:first-child,th:first-child{text-align:left}
 
 @media(max-width:780px){.bank{flex-wrap:wrap}.bank .actions{width:100%;flex-wrap:wrap}.search{flex:1}.search input{width:100%;min-width:80px}}
 @media(max-width:495px){.bank .actions .secondary{padding-inline:10px;gap:4px;font-size:13px}.search{padding:0 8px}.search input{min-width:54px}.search .ico{display:none}}
+
+@media(max-width:495px){
+  .bank .actions{display:grid;grid-template-columns:minmax(0,1fr) auto auto}
+  .search input{font-size:16px}.search input::placeholder{font-size:13px}
+  .summary h2,.story h1{overflow-wrap:anywhere}
+  .summary .actions{display:grid;grid-template-columns:auto auto}
+  .summary .actions .secondary{min-width:0}
+}
+@media(max-width:365px){.summary .actions{grid-template-columns:1fr}.bank .actions{grid-template-columns:1fr 1fr}.bank .search{grid-column:1/-1}}

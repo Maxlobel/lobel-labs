@@ -60,7 +60,7 @@ function planner(){
   <section class="hero">
     <button class="artbtn" data-do="brief" data-id="${v.id}" aria-label="View recommended brief">${thumb(v)}</button>
     <div class="summary">
-      <div class="row"><div class="meta"><strong>${icon('star')} Top pick</strong><span>${v.format}</span></div>${bookmark(v)}</div>
+      <div class="row"><div class="meta"><strong>${icon('star')} ${c.demo&&v.alpine?'Example pick':'Top pick'}</strong><span>${v.format}</span></div>${bookmark(v)}</div>
       <h2>${esc(v.title)}</h2><p>${esc(v.hook)}</p>
       <div class="actions">${btn('brief','View brief '+icon('arrow'),'primary',v.id)}${queueButton(v)}</div>
     </div>
@@ -89,6 +89,7 @@ function strategy(){
     <h3>Viewer promise</h3><p>Help ${esc(c.viewer||'viewers interested in '+c.topic)} make one decision per upload. ${esc(c.edge||'Give them a real example they can check.')}</p>
     <h3>Start with these topics</h3><p>${esc([...new Set(list.map(x=>x.subject))].slice(0,3).join(' · '))}</p>
     <h3>Next shoot</h3><p>${esc(v.title)} Allow about ${v.hours} hours over ${Math.ceil(v.hours/c.pace)} week(s). Reserve 25% for research, 50% for recording and 25% for editing and review.</p>
+    <h3>Weekly routine</h3><p>Monday, collect one viewer question and check the sources. Midweek, shoot the test and a vertical opening. On the weekend, edit, caption and publish. Review each upload after 7 and 28 days.</p>
     <h3>How ideas are ordered</h3><p>Original ideas come first. Templates favor your listed topics, time budget and concrete comparisons. The example includes ten editorial picks. These are starting points without live search or demand data.</p>
     <h3>Check the competition</h3><p>Compare three recent uploads. Look for a repeated viewer question the videos leave unanswered. Add the links and question to your brief.</p>
     <a target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=${encodeURIComponent(c.topic)}">Research on YouTube ↗</a>
@@ -291,6 +292,13 @@ dialog.addEventListener('submit',async e=>{
     viewFormat=x.format;period=x.days
     const matches=r=>r.format===viewFormat&&r.days===period
     const incoming=new Map(rows.map(row=>[row.title,result(row,viewFormat,period,id||crypto.randomUUID())]))
+    if(mode==='csv'){
+      for(const old of c.records)if(matches(old)&&incoming.has(old.title)){
+        const next=incoming.get(old.title)
+        next.id=old.id
+        next.note=old.note
+      }
+    }
     if(mode==='log'&&c.records.some(r=>r.id!==id&&matches(r)&&incoming.has(r.title)))return issue('This title already exists in this window. Edit that entry or use a different title.')
     c.records=[...incoming.values(),...c.records.filter(r=>r.id!==id&&!(matches(r)&&incoming.has(r.title)))]
     tab=2;active=null;window.scrollTo(0,0);toast('Saved '+incoming.size+' result(s)')

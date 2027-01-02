@@ -64,21 +64,44 @@ const angles=[
 export function ideas(c){
   const topics=[...new Set((c.subjects||'').split(',').map(s=>s.trim()).filter(Boolean))]
   if(!topics.length) topics.push(c.topic)
+  const listed=topics.slice()
   const extra=['the basics','gear','common mistakes','time savers','the learning curve','hidden costs','popular advice','the first month','advanced techniques','planning','resources']
   for(const x of extra) if(topics.length<10)topics.push(c.topic+' • '+x)
+  const initial=s=>s[0].toUpperCase()+s.slice(1)
   const result=[]
   angles.forEach(([kind,start,tag,effort,lead,why,proof],a)=>topics.slice(0,10).forEach((subject,b)=>{
     const format=c.format==='Both'?((a+b)%3===1?'Short':'Long form'):c.format
     const hours=format==='Short'?Math.max(1,Math.ceil(effort/2)):effort
     const demo=c.demo&&a===0
     const topic=subject.split(' • ')[0],detail=subject.split(' • ')[1]
-    const title=(detail?topic+': '+start+' '+detail:start+' '+topic)+(a===0?'?':'')
-    const [name,words,hook,reason,source]=demo?picks[b]:[title,tag.split(' '),topic+(detail?' ('+detail+')':'')+'. '+lead,why,proof]
+    const focus=detail||topic
+    const title=(detail?initial(topic)+': '+start+' '+detail:start+' '+topic)+(a===0?'?':'')
+    const openings=[
+      'If you had to choose between two options for '+focus+', what would you look at first? I’d start with the one thing the price tag leaves out.',
+      'What does '+focus+' actually cost once you count the time it takes?',
+      'Can one small change improve your results with '+focus+'? I’m going to run the same test twice.',
+      'If you’re new to '+focus+', check this before you spend a dollar.',
+      'I keep hearing the same advice about '+focus+'. I went looking for the evidence behind it.',
+      'Before you get started with '+focus+', take a minute to run these three checks.',
+      'Can you spot the premium option for '+focus+' before I show you the prices?',
+      'What happens when you track '+focus+' every day for a week, including the bad days?',
+      'You have an hour to learn about '+focus+'. Here’s how I’d spend the first ten minutes.',
+      'One point on this chart changed how I think about '+focus+'. Can you spot it?'
+    ]
+    const [name,words,hook,reason,source]=demo?picks[b]:[title,tag.split(' '),openings[a]||lead,why,proof]
     result.push({id:'i'+a+'_'+b,title:name,words,hook,why:reason,source,format,kind:demo?['Comparison','Breakdown','Breakdown','Field test','Comparison','Guide','Field test','Comparison','Guide','Comparison'][b]:kind,
-      hours,subject,art:a*10+b,alpine:demo&&[0,3,5,6,8].includes(b),
+      hours,subject,art:a*11+b,alpine:demo&&[0,3,5,6,8].includes(b),
       priority: (demo?120:0) + (hours<=c.pace?20:0) + (detail?0:18) - a*3 - b*2})
   }))
-  return result.sort((x,y)=>y.priority-x.priority)
+  const sorted=result.sort((x,y)=>y.priority-x.priority)
+  if(c.demo)return sorted
+  const front=[]
+  for(const item of sorted){
+    if(front.some(x=>x.kind===item.kind))continue
+    const alternate=sorted.find(x=>x.kind===item.kind&&listed.includes(x.subject)&&!front.some(y=>y.subject===x.subject)&&x.hours<=c.pace)
+    front.push(alternate||item)
+  }
+  return [...front,...sorted.filter(x=>!front.includes(x))]
 }
 export const checks=['Check sources, dates and permissions','Record narration and supporting footage','Cut pauses and caption the key result','Check audio, title and cover on a phone','Publish and save a vertical cut','Review the first 7 days in Studio']
 export function draft(v,c){
