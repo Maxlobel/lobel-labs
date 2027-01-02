@@ -13,6 +13,10 @@
   ],
   "rewrites": [
     {
+      "source": "/next-upload",
+      "destination": "/next-upload/index.html"
+    },
+    {
       "source": "/who-owns-boston",
       "destination": "/who-owns-boston/index.html"
     },
@@ -33,7 +37,7 @@
       "destination": "/projects/clockmeister/index.html"
     },
     {
-      "source": "/((?!api/|weather/|who-owns-boston/|assets/|projects/the-cure-club/|projects/apres-boston/|projects/clockmeister/).*)",
+      "source": "/((?!api/|next-upload/|weather/|who-owns-boston/|assets/|projects/the-cure-club/|projects/apres-boston/|projects/clockmeister/).*)",
       "destination": "/index.html"
     }
   ],

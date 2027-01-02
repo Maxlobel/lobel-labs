@@ -20,6 +20,18 @@ export type Project = {
 };
 export const projects: Project[] = [
   {
+    slug: "next-upload",
+    title: "Next Upload",
+    category: "Personal project · Creator analytics",
+    status: "Beta",
+    summary: "Plan a YouTube video, write the opening and use your channel’s results to decide what to test next.",
+    problem: "How do you choose which video to make next with limited time?",
+    contribution: "Connected an idea bank and production briefs to comparisons with a creator’s own uploads.",
+    current: "A browser based planner with CSV import and YouTube Partner Program milestones.",
+    tools: ["JavaScript", "SVG", "YouTube Analytics"],
+    href: "/next-upload",
+  },
+  {
     slug: "who-owns-boston",
     title: "Who Owns Boston?",
     category: "Personal project · Local research",
