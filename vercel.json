@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/video-value.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
       "source": "/projects/apres-boston/",
       "destination": "https://apresboston.app/",
       "permanent": true

@@ -4,7 +4,7 @@ import GlobalGlow from "@/components/GlobalGlow";
 import AboutSection, {
   ToolsTechnologiesSection,
 } from "@/components/AboutSection";
-import ProjectsSection, { FreeToolsSection } from "@/components/ProjectsSection";
+import ProjectsSection from "@/components/ProjectsSection";
 import ServicesSection from "@/components/ServicesSection";
 import InquirySection from "@/components/InquirySection";
 import Testimonials from "@/components/Testimonials";
@@ -19,7 +19,6 @@ export default function Index() {
         <AboutSection />
         <ToolsTechnologiesSection />
         <ProjectsSection />
-        <FreeToolsSection />
         <ServicesSection />
         <InquirySection />
         <Testimonials />
