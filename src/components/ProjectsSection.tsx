@@ -1,5 +1,6 @@
 import {
   ArrowUpRight,
+  Clapperboard,
   Film,
   MapPin,
   CloudSun,
@@ -12,7 +13,7 @@ import {
 import { projects } from "@/data/projects";
 import { site } from "@/lib/site";
 import { Button } from "@/components/ui/button";
-const icons = [Film, MapPin, CloudSun, Mountain, Fish, Code2, Clock3];
+const icons = [Clapperboard, Film, MapPin, CloudSun, Mountain, Fish, Code2, Clock3];
 export default function ProjectsSection() {
   return (
     <section
@@ -72,7 +73,7 @@ export default function ProjectsSection() {
                     className="w-full border-primary/25 text-primary hover:bg-primary/10"
                   >
                     <a href={p.href || `/projects/${p.slug}`}>
-                      {p.slug === "framehouse" ? "Open Framehouse" : p.slug === "forecast-audit" ? "Open Forecast Audit" : p.slug === "apres-boston"
+                      {p.slug === "next-upload" ? "Open Next Upload" : p.slug === "framehouse" ? "Open Framehouse" : p.slug === "forecast-audit" ? "Open Forecast Audit" : p.slug === "apres-boston"
                         ? "Open Après Boston"
                         : p.slug === "clockmiester"
                           ? "Open ClockMiester studio"

@@ -13,6 +13,10 @@
   ],
   "rewrites": [
     {
+      "source": "/next-upload",
+      "destination": "/next-upload/index.html"
+    },
+    {
       "source": "/projects/framehouse",
       "destination": "/projects/framehouse/index.html"
     },
@@ -37,7 +41,7 @@
       "destination": "/projects/clockmeister/index.html"
     },
     {
-      "source": "/((?!api/|weather/|who-owns-boston/|assets/|projects/framehouse/|projects/the-cure-club/|projects/apres-boston/|projects/clockmeister/).*)",
+      "source": "/((?!api/|next-upload/|weather/|who-owns-boston/|assets/|projects/framehouse/|projects/the-cure-club/|projects/apres-boston/|projects/clockmeister/).*)",
       "destination": "/index.html"
     }
   ],
